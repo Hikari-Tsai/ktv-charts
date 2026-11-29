@@ -545,6 +545,20 @@
   "v": 1,
   "voiced": 24.6
  },
+ "arashi|嵐": {
+  "checked": "2026-11-29",
+  "dropped": 6,
+  "high": 66,
+  "high_name": "F#4",
+  "low": 51,
+  "low_name": "D#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 110,
+  "status": "ok",
+  "track": "tw/1485856827",
+  "v": 1,
+  "voiced": 26.2
+ },
  "arcgoeson|にじさんじ": {
   "checked": "2026-11-27",
   "dropped": 2,
@@ -1694,6 +1708,20 @@
   "track": "jp/1605307923",
   "v": 1,
   "voiced": 27.7
+ },
+ "dearagain|広瀬香美": {
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "high": 72,
+  "high_name": "C5",
+  "low": 60,
+  "low_name": "C4",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 73,
+  "status": "ok",
+  "track": "jp/187619314",
+  "v": 1,
+  "voiced": 27.4
  },
  "dearmycrazysoulmate|iu": {
   "checked": "2026-11-13",
@@ -2879,6 +2907,20 @@
   "v": 1,
   "voiced": 27.3
  },
+ "iii|senakiryuinjustenkuwabatake": {
+  "checked": "2026-11-29",
+  "dropped": 11,
+  "high": 76,
+  "high_name": "E5",
+  "low": 55,
+  "low_name": "G3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 110,
+  "status": "ok",
+  "track": "jp/1826016096",
+  "v": 1,
+  "voiced": 27.9
+ },
  "iii|宝鐘マリンkobokanaeru": {
   "checked": "2026-11-11",
   "dropped": 3,
@@ -3340,6 +3382,20 @@
   "track": "tw/578054244",
   "v": 1,
   "voiced": 24.5
+ },
+ "keepbeingkind|emptyorio": {
+  "checked": "2026-11-29",
+  "dropped": 1,
+  "high": 62,
+  "high_name": "D4",
+  "low": 50,
+  "low_name": "D3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 59,
+  "status": "ok",
+  "track": "tw/1868290671",
+  "v": 1,
+  "voiced": 25.4
  },
  "kickback|米津玄師": {
   "checked": "2026-11-18",
@@ -4253,6 +4309,20 @@
   "v": 1,
   "voiced": 26.3
  },
+ "mybuddy|超特急": {
+  "checked": "2026-11-29",
+  "dropped": 3,
+  "high": 69,
+  "high_name": "A4",
+  "low": 56,
+  "low_name": "G#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 99,
+  "status": "ok",
+  "track": "jp/1255101951",
+  "v": 1,
+  "voiced": 27.6
+ },
  "myheartwillgoon|celinedion": {
   "checked": "2026-11-08",
   "dropped": 0,
@@ -4575,6 +4645,20 @@
   "v": 1,
   "voiced": 26.8
  },
+ "opalite|taylorswift": {
+  "checked": "2026-11-29",
+  "dropped": 1,
+  "high": 69,
+  "high_name": "A4",
+  "low": 55,
+  "low_name": "G3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 63,
+  "status": "ok",
+  "track": "tw/1838810953",
+  "v": 1,
+  "voiced": 19.6
+ },
  "orbitalperiod|星街すいせい": {
   "checked": "2026-11-27",
   "dropped": 4,
@@ -4630,6 +4714,20 @@
   "track": "tw/1568993237",
   "v": 1,
   "voiced": 21.2
+ },
+ "palette|常闇トワ": {
+  "checked": "2026-11-29",
+  "dropped": 1,
+  "high": 76,
+  "high_name": "E5",
+  "low": 62,
+  "low_name": "D4",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 74,
+  "status": "ok",
+  "track": "jp/1554815947",
+  "v": 1,
+  "voiced": 24.2
  },
  "peacemark|mechatua": {
   "checked": "2026-11-27",
@@ -4849,6 +4947,20 @@
   "v": 1,
   "voiced": 24.9
  },
+ "promise|広瀬香美": {
+  "checked": "2026-11-29",
+  "dropped": 3,
+  "high": 74,
+  "high_name": "D5",
+  "low": 58,
+  "low_name": "A#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 93,
+  "status": "ok",
+  "track": "jp/187612541",
+  "v": 1,
+  "voiced": 27.0
+ },
  "readyornot|shinee": {
   "checked": "2026-11-18",
   "dropped": 5,
@@ -4876,6 +4988,20 @@
   "track": "jp/1880605207",
   "v": 1,
   "voiced": 26.4
+ },
+ "redred|cortis": {
+  "checked": "2026-11-29",
+  "dropped": 8,
+  "high": 65,
+  "high_name": "F4",
+  "low": 50,
+  "low_name": "D3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 139,
+  "status": "ok",
+  "track": "tw/1887671067",
+  "v": 1,
+  "voiced": 28.9
  },
  "replacetobe|vachss": {
   "checked": "2026-11-27",
@@ -5451,6 +5577,20 @@
   "v": 1,
   "voiced": 20.6
  },
+ "standingnexttoyou|jungkook": {
+  "checked": "2026-11-29",
+  "dropped": 2,
+  "high": 74,
+  "high_name": "D5",
+  "low": 55,
+  "low_name": "G3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 104,
+  "status": "ok",
+  "track": "tw/1709554997",
+  "v": 1,
+  "voiced": 26.7
+ },
  "starsalign|r3habjolintsai": {
   "checked": "2026-11-21",
   "dropped": 2,
@@ -5717,6 +5857,20 @@
   "v": 1,
   "voiced": 14.7
  },
+ "testme|ちゃんみな": {
+  "checked": "2026-11-29",
+  "dropped": 5,
+  "high": 74,
+  "high_name": "D5",
+  "low": 59,
+  "low_name": "B3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 70,
+  "status": "ok",
+  "track": "jp/1866862252",
+  "v": 1,
+  "voiced": 25.2
+ },
  "thatgirl|ollymurs": {
   "checked": "2026-11-22",
   "dropped": 3,
@@ -5786,6 +5940,20 @@
   "track": "tw/576670462",
   "v": 1,
   "voiced": 24.2
+ },
+ "thenights|avicii": {
+  "checked": "2026-11-29",
+  "dropped": 3,
+  "high": 65,
+  "high_name": "F4",
+  "low": 53,
+  "low_name": "F3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 50,
+  "status": "ok",
+  "track": "tw/1440829549",
+  "v": 1,
+  "voiced": 23.5
  },
  "therose|bettemidler": {
   "checked": "2026-11-27",
@@ -5870,6 +6038,20 @@
   "track": "jp/341047975",
   "v": 1,
   "voiced": 24.9
+ },
+ "tiger|hana": {
+  "checked": "2026-11-29",
+  "dropped": 6,
+  "high": 74,
+  "high_name": "D5",
+  "low": 57,
+  "low_name": "A3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 87,
+  "status": "ok",
+  "track": "jp/1808822211",
+  "v": 1,
+  "voiced": 27.2
  },
  "tokyobon|黃明志二宮芽生": {
   "checked": "2026-11-08",
@@ -6945,6 +7127,20 @@
   "v": 1,
   "voiced": 22.7
  },
+ "うららか|daice": {
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "high": 71,
+  "high_name": "B4",
+  "low": 52,
+  "low_name": "E3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 32,
+  "status": "ok",
+  "track": "jp/6811888323",
+  "v": 1,
+  "voiced": 17.0
+ },
  "おこちゃま戦争|kradnessれをる": {
   "checked": "2026-11-18",
   "dropped": 13,
@@ -7042,6 +7238,20 @@
   "track": "jp/280271157",
   "v": 1,
   "voiced": 23.5
+ },
+ "かくれんぼ|alia": {
+  "checked": "2026-11-29",
+  "dropped": 7,
+  "high": 76,
+  "high_name": "E5",
+  "low": 61,
+  "low_name": "C#4",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 124,
+  "status": "ok",
+  "track": "jp/1453264751",
+  "v": 1,
+  "voiced": 27.7
  },
  "かもめの舟屋|瀬口侑希": {
   "checked": "2026-11-08",
@@ -7291,6 +7501,34 @@
   "v": 1,
   "voiced": 24.9
  },
+ "さらばシベリア鉄道|大滝詠一": {
+  "checked": "2026-11-29",
+  "dropped": 3,
+  "high": 64,
+  "high_name": "E4",
+  "low": 52,
+  "low_name": "E3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 57,
+  "status": "ok",
+  "track": "jp/1556260785",
+  "v": 1,
+  "voiced": 21.5
+ },
+ "さらばシベリア鉄道|太田裕美": {
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "high": 68,
+  "high_name": "G#4",
+  "low": 59,
+  "low_name": "B3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 63,
+  "status": "ok",
+  "track": "jp/1537089899",
+  "v": 1,
+  "voiced": 19.6
+ },
  "しわあわせ|vaundy": {
   "checked": "2026-11-08",
   "dropped": 2,
@@ -7514,6 +7752,20 @@
   "track": "jp/1794066813",
   "v": 1,
   "voiced": 26.1
+ },
+ "とてと|パペットスンスン": {
+  "checked": "2026-11-29",
+  "dropped": 1,
+  "high": 74,
+  "high_name": "D5",
+  "low": 60,
+  "low_name": "C4",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 62,
+  "status": "ok",
+  "track": "jp/1821143767",
+  "v": 1,
+  "voiced": 18.8
  },
  "とても素敵な六月でした|eight": {
   "checked": "2026-11-22",
@@ -8015,6 +8267,20 @@
   "v": 1,
   "voiced": 26.2
  },
+ "アイドルライフメガパック|ilife": {
+  "checked": "2026-11-29",
+  "dropped": 9,
+  "high": 77,
+  "high_name": "F5",
+  "low": 60,
+  "low_name": "C4",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 101,
+  "status": "ok",
+  "track": "jp/6802937866",
+  "v": 1,
+  "voiced": 26.5
+ },
  "アイネクライネ|米津玄師": {
   "checked": "2026-11-27",
   "dropped": 1,
@@ -8154,6 +8420,20 @@
   "track": "jp/582615520",
   "v": 1,
   "voiced": 15.9
+ },
+ "イイじゃん|mlk": {
+  "checked": "2026-11-29",
+  "dropped": 14,
+  "high": 55,
+  "high_name": "G3",
+  "low": 41,
+  "low_name": "F2",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 35,
+  "status": "ok",
+  "track": "jp/1796741289",
+  "v": 1,
+  "voiced": 8.4
  },
  "イエスタデイ|official髭男dism": {
   "checked": "2026-11-23",
@@ -8295,6 +8575,20 @@
   "v": 1,
   "voiced": 16.9
  },
+ "オトノケ|creepynuts": {
+  "checked": "2026-11-29",
+  "dropped": 20,
+  "high": 64,
+  "high_name": "E4",
+  "low": 51,
+  "low_name": "D#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 120,
+  "status": "ok",
+  "track": "jp/1771603031",
+  "v": 1,
+  "voiced": 23.3
+ },
  "オーバーライド|吉田夜世": {
   "checked": "2026-11-20",
   "dropped": 6,
@@ -8351,6 +8645,20 @@
   "v": 1,
   "voiced": 18.2
  },
+ "カリスマックス|snowman": {
+  "checked": "2026-11-29",
+  "dropped": 5,
+  "high": 74,
+  "high_name": "D5",
+  "low": 45,
+  "low_name": "A2",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 75,
+  "status": "ok",
+  "track": "jp/1831676531",
+  "v": 1,
+  "voiced": 20.1
+ },
  "カレンダーガール|中村あゆみ": {
   "checked": "2026-11-18",
   "model": "game-small-1.0.3+kim-vocal-2",
@@ -8372,6 +8680,20 @@
   "track": "jp/1754899924",
   "v": 1,
   "voiced": 27.0
+ },
+ "ガーデン|藤井風": {
+  "checked": "2026-11-29",
+  "dropped": 6,
+  "high": 61,
+  "high_name": "C#4",
+  "low": 47,
+  "low_name": "B2",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 98,
+  "status": "ok",
+  "track": "jp/1611482698",
+  "v": 1,
+  "voiced": 24.0
  },
  "キセキ|greeeen": {
   "checked": "2026-11-16",
@@ -8638,6 +8960,20 @@
   "track": "jp/1147145175",
   "v": 1,
   "voiced": 16.9
+ },
+ "サイレントイヴ|辛島美登里": {
+  "checked": "2026-11-29",
+  "dropped": 1,
+  "high": 72,
+  "high_name": "C5",
+  "low": 56,
+  "low_name": "G#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 50,
+  "status": "ok",
+  "track": "jp/1267716347",
+  "v": 1,
+  "voiced": 23.6
  },
  "サウダージ|ポルノグラフィティ": {
   "checked": "2026-11-08",
@@ -9123,6 +9459,20 @@
   "v": 1,
   "voiced": 27.0
  },
+ "ツバサ|アンダーグラフ": {
+  "checked": "2026-11-29",
+  "dropped": 1,
+  "high": 67,
+  "high_name": "G4",
+  "low": 53,
+  "low_name": "F3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 81,
+  "status": "ok",
+  "track": "jp/219640354",
+  "v": 1,
+  "voiced": 25.2
+ },
  "テオ|omoi": {
   "checked": "2026-11-28",
   "dropped": 5,
@@ -9248,6 +9598,20 @@
   "track": "jp/1417013554",
   "v": 1,
   "voiced": 25.9
+ },
+ "ドラえもん|星野源": {
+  "checked": "2026-11-29",
+  "dropped": 6,
+  "high": 61,
+  "high_name": "C#4",
+  "low": 49,
+  "low_name": "C#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 54,
+  "status": "ok",
+  "track": "jp/1348205599",
+  "v": 1,
+  "voiced": 14.7
  },
  "ドライフラワー|優里": {
   "checked": "2026-11-08",
@@ -9816,6 +10180,20 @@
   "track": "jp/1884797046",
   "v": 1,
   "voiced": 20.9
+ },
+ "プロポーズ|なとり": {
+  "checked": "2026-11-29",
+  "dropped": 4,
+  "high": 57,
+  "high_name": "A3",
+  "low": 48,
+  "low_name": "C3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 92,
+  "status": "ok",
+  "track": "jp/1815738585",
+  "v": 1,
+  "voiced": 23.3
  },
  "プロポーズ|内緒のピアス": {
   "checked": "2026-11-08",
@@ -10587,6 +10965,20 @@
   "v": 1,
   "voiced": 13.6
  },
+ "ロメオ|liplip": {
+  "checked": "2026-11-29",
+  "dropped": 5,
+  "high": 60,
+  "high_name": "C4",
+  "low": 48,
+  "low_name": "C3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 70,
+  "status": "ok",
+  "track": "jp/1537335251",
+  "v": 1,
+  "voiced": 19.6
+ },
  "ロンリーチャップリン|鈴木聖美withラッツスター": {
   "checked": "2026-11-08",
   "dropped": 1,
@@ -11133,6 +11525,20 @@
   "v": 1,
   "voiced": 26.8
  },
+ "不系舟|braska": {
+  "checked": "2026-11-29",
+  "dropped": 3,
+  "high": 72,
+  "high_name": "C5",
+  "low": 49,
+  "low_name": "C#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 78,
+  "status": "ok",
+  "track": "jp/1662069581",
+  "v": 1,
+  "voiced": 24.6
+ },
  "不要救我|徐暐翔vashhsu閻奕格": {
   "checked": "2026-11-11",
   "dropped": 3,
@@ -11272,6 +11678,20 @@
   "track": "jp/1801477598",
   "v": 1,
   "voiced": 25.1
+ },
+ "九月の雨|太田裕美": {
+  "checked": "2026-11-29",
+  "dropped": 2,
+  "high": 73,
+  "high_name": "C#5",
+  "low": 56,
+  "low_name": "G#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 53,
+  "status": "ok",
+  "track": "jp/1537088327",
+  "v": 1,
+  "voiced": 24.0
  },
  "乾杯|長渕剛": {
   "checked": "2026-11-17",
@@ -11846,6 +12266,20 @@
   "track": "jp/1535552050",
   "v": 1,
   "voiced": 21.3
+ },
+ "僕らまた|sg": {
+  "checked": "2026-11-29",
+  "dropped": 3,
+  "high": 67,
+  "high_name": "G4",
+  "low": 51,
+  "low_name": "D#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 98,
+  "status": "ok",
+  "track": "jp/1561507415",
+  "v": 1,
+  "voiced": 24.2
  },
  "優しい彗星|yoasobi": {
   "checked": "2026-11-17",
@@ -12467,6 +12901,20 @@
   "v": 1,
   "voiced": 26.4
  },
+ "千鳥|ヨルシカ": {
+  "checked": "2026-11-29",
+  "dropped": 4,
+  "high": 75,
+  "high_name": "D#5",
+  "low": 51,
+  "low_name": "D#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 71,
+  "status": "ok",
+  "track": "jp/1876728685",
+  "v": 1,
+  "voiced": 24.9
+ },
  "南国土佐を後にして|ペギー葉山": {
   "checked": "2026-11-18",
   "dropped": 0,
@@ -12600,6 +13048,20 @@
   "track": "jp/1638049033",
   "v": 1,
   "voiced": 20.9
+ },
+ "可愛くてごめん|honeyworksfeatかぴ": {
+  "checked": "2026-11-29",
+  "dropped": 6,
+  "high": 74,
+  "high_name": "D5",
+  "low": 61,
+  "low_name": "C#4",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 85,
+  "status": "ok",
+  "track": "jp/1653728090",
+  "v": 1,
+  "voiced": 21.5
  },
  "可是imissyou|陳華": {
   "checked": "2026-11-20",
@@ -13295,6 +13757,20 @@
   "v": 1,
   "voiced": 25.4
  },
+ "多摩川で恋したい|一条ゆう": {
+  "checked": "2026-11-29",
+  "dropped": 4,
+  "high": 62,
+  "high_name": "D4",
+  "low": 54,
+  "low_name": "F#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 81,
+  "status": "ok",
+  "track": "jp/6814533125",
+  "v": 1,
+  "voiced": 25.0
+ },
  "多遠都要在一起|gem鄧紫棋": {
   "checked": "2026-11-20",
   "dropped": 1,
@@ -13778,6 +14254,20 @@
   "track": "tw/6831137468",
   "v": 1,
   "voiced": 25.1
+ },
+ "失眠信|言承旭": {
+  "checked": "2026-11-29",
+  "dropped": 1,
+  "high": 66,
+  "high_name": "F#4",
+  "low": 54,
+  "low_name": "F#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 66,
+  "status": "ok",
+  "track": "tw/6838707914",
+  "v": 1,
+  "voiced": 27.3
  },
  "奇跡の地球|桑田佳祐mrchildren": {
   "checked": "2026-11-15",
@@ -14565,6 +15055,20 @@
   "v": 1,
   "voiced": 23.5
  },
+ "廻廻奇譚|eve": {
+  "checked": "2026-11-29",
+  "dropped": 4,
+  "high": 74,
+  "high_name": "D5",
+  "low": 55,
+  "low_name": "G3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 122,
+  "status": "ok",
+  "track": "jp/1533208085",
+  "v": 1,
+  "voiced": 28.7
+ },
  "弄壞|fenix": {
   "checked": "2026-11-20",
   "dropped": 0,
@@ -14999,6 +15503,20 @@
   "v": 1,
   "voiced": 28.0
  },
+ "恋しさとせつなさと心強さと|篠原涼子withtkomuro": {
+  "checked": "2026-11-29",
+  "dropped": 6,
+  "high": 74,
+  "high_name": "D5",
+  "low": 59,
+  "low_name": "B3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 74,
+  "status": "ok",
+  "track": "jp/1536884614",
+  "v": 1,
+  "voiced": 24.2
+ },
  "恋するフォーチュンクッキー|akb48": {
   "checked": "2026-11-27",
   "dropped": 2,
@@ -15166,6 +15684,20 @@
   "track": "jp/142542806",
   "v": 1,
   "voiced": 24.9
+ },
+ "悲しみは雪のように|浜田省吾": {
+  "checked": "2026-11-29",
+  "dropped": 5,
+  "high": 62,
+  "high_name": "D4",
+  "low": 52,
+  "low_name": "E3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 59,
+  "status": "ok",
+  "track": "jp/1537349840",
+  "v": 1,
+  "voiced": 21.9
  },
  "悲恋傷ひれんしょう|真木ことみ": {
   "checked": "2026-11-27",
@@ -15778,6 +16310,20 @@
   "track": "tw/1538265736",
   "v": 1,
   "voiced": 23.4
+ },
+ "慟哭|工藤静香": {
+  "checked": "2026-11-29",
+  "dropped": 2,
+  "high": 70,
+  "high_name": "A#4",
+  "low": 56,
+  "low_name": "G#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 74,
+  "status": "ok",
+  "track": "jp/261579674",
+  "v": 1,
+  "voiced": 26.0
  },
  "慢冷|梁靜茹": {
   "checked": "2026-11-13",
@@ -17521,6 +18067,20 @@
   "v": 1,
   "voiced": 10.9
  },
+ "歌舞伎町の女王|椎名林檎": {
+  "checked": "2026-11-29",
+  "dropped": 3,
+  "high": 71,
+  "high_name": "B4",
+  "low": 58,
+  "low_name": "A#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 78,
+  "status": "ok",
+  "track": "jp/1485676884",
+  "v": 1,
+  "voiced": 24.6
+ },
  "歲月如歌|陳奕迅": {
   "checked": "2026-11-14",
   "dropped": 2,
@@ -18481,6 +19041,20 @@
   "v": 1,
   "voiced": 21.1
  },
+ "独りんぼエンヴィー|koyorifeat初音ミク": {
+  "checked": "2026-11-29",
+  "dropped": 2,
+  "high": 71,
+  "high_name": "B4",
+  "low": 59,
+  "low_name": "B3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 60,
+  "status": "ok",
+  "track": "jp/1753841293",
+  "v": 1,
+  "voiced": 21.1
+ },
  "猫日|suisfromヨルシカ": {
   "checked": "2026-11-18",
   "dropped": 1,
@@ -19175,6 +19749,20 @@
   "v": 1,
   "voiced": 22.9
  },
+ "秒針を噛む|ずっと真夜中でいいのに": {
+  "checked": "2026-11-29",
+  "dropped": 8,
+  "high": 73,
+  "high_name": "C#5",
+  "low": 56,
+  "low_name": "G#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 102,
+  "status": "ok",
+  "track": "jp/1481464176",
+  "v": 1,
+  "voiced": 25.4
+ },
  "稻香|周杰倫": {
   "checked": "2026-11-21",
   "dropped": 2,
@@ -19748,6 +20336,20 @@
   "track": "tw/6818489413",
   "v": 1,
   "voiced": 25.7
+ },
+ "花|中孝介": {
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "high": 66,
+  "high_name": "F#4",
+  "low": 59,
+  "low_name": "B3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 16,
+  "status": "ok",
+  "track": "jp/1536310224",
+  "v": 1,
+  "voiced": 12.3
  },
  "花|藤井風": {
   "checked": "2026-11-11",
@@ -21500,6 +22102,20 @@
   "track": "jp/258926443",
   "v": 1,
   "voiced": 23.8
+ },
+ "魔法にかけられて|saucydog": {
+  "checked": "2026-11-29",
+  "dropped": 4,
+  "high": 76,
+  "high_name": "E5",
+  "low": 62,
+  "low_name": "D4",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 71,
+  "status": "ok",
+  "track": "jp/1839481499",
+  "v": 1,
+  "voiced": 22.8
  },
  "魔法の絨毯|川崎鷹也": {
   "checked": "2026-11-27",
