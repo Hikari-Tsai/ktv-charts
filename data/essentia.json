@@ -9767,6 +9767,13 @@
   },
   "track": "jp/1536479348"
  },
+ "comet|星街すいせい": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/1585332939"
+ },
  "complicated|avrillavigne": {
   "binary": {
    "danceability": 0.827,
@@ -13466,6 +13473,13 @@
    "Rock---Soft Rock": 0.011
   },
   "track": "tw/6831071728"
+ },
+ "episodex|ado": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/1781190972"
  },
  "error|cillia": {
   "binary": {
@@ -45213,6 +45227,80 @@
   },
   "track": "jp/296503575"
  },
+ "whatawonderfulworld|louisarmstrong": {
+  "binary": {
+   "danceability": 0.007,
+   "gender": 0.384,
+   "mood_acoustic": 0.952,
+   "mood_aggressive": 0.0,
+   "mood_electronic": 0.009,
+   "mood_happy": 0.441,
+   "mood_party": 0.005,
+   "mood_relaxed": 0.971,
+   "mood_sad": 0.931,
+   "voice_instrumental": 0.894
+  },
+  "checked": "2026-12-06",
+  "instrument": {
+   "acousticguitar": 0.068,
+   "bass": 0.078,
+   "cello": 0.03,
+   "classicalguitar": 0.033,
+   "drums": 0.137,
+   "electricguitar": 0.061,
+   "flute": 0.039,
+   "guitar": 0.117,
+   "oboe": 0.045,
+   "orchestra": 0.024,
+   "piano": 0.419,
+   "strings": 0.053,
+   "synthesizer": 0.025,
+   "violin": 0.057,
+   "voice": 0.1
+  },
+  "model": "discogs-effnet-1",
+  "moodtheme": {
+   "adventure": 0.032,
+   "ballad": 0.091,
+   "christmas": 0.171,
+   "documentary": 0.024,
+   "drama": 0.047,
+   "emotional": 0.031,
+   "film": 0.059,
+   "holiday": 0.029,
+   "love": 0.111,
+   "meditative": 0.041,
+   "melancholic": 0.027,
+   "melodic": 0.045,
+   "relaxing": 0.052,
+   "romantic": 0.072,
+   "sad": 0.026
+  },
+  "status": "ok",
+  "style": {
+   "Classical---Neo-Classical": 0.028,
+   "Folk, World, & Country---Country": 0.061,
+   "Folk, World, & Country---Folk": 0.034,
+   "Folk, World, & Country---Honky Tonk": 0.028,
+   "Folk, World, & Country---Pacific": 0.027,
+   "Jazz---Easy Listening": 0.098,
+   "Pop---Ballad": 0.31,
+   "Pop---Chanson": 0.183,
+   "Pop---Light Music": 0.117,
+   "Pop---Music Hall": 0.034,
+   "Pop---Vocal": 0.339,
+   "Rock---Beat": 0.027,
+   "Rock---Doo Wop": 0.05,
+   "Rock---Lounge": 0.042,
+   "Rock---Pop Rock": 0.097,
+   "Rock---Rock & Roll": 0.061,
+   "Rock---Yé-Yé": 0.116,
+   "Stage & Screen---Musical": 0.034,
+   "Stage & Screen---Soundtrack": 0.062,
+   "Stage & Screen---Theme": 0.028
+  },
+  "track": "tw/1440787254"
+ },
  "whatmakesyoubeautiful|onedirection": {
   "binary": {
    "danceability": 0.94,
@@ -48247,6 +48335,13 @@
   },
   "track": "jp/1030659363"
  },
+ "あたしを彼女にしたいなら|コレサワ": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/1063702346"
+ },
  "あとひとつ|funkymonkeybabys": {
   "binary": {
    "danceability": 0.614,
@@ -48690,6 +48785,13 @@
    "Stage & Screen---Soundtrack": 0.063
   },
   "track": "tw/1494399118"
+ },
+ "あの鐘を鳴らすのはあなた|和田アキ子": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/1568021069"
  },
  "あばれ太鼓|坂本冬美": {
   "binary": {
@@ -58459,6 +58561,13 @@
   },
   "track": "jp/985156221"
  },
+ "アップルパイ|backnumber": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/1451577952"
+ },
  "アポステリオリ|mrsgreenapple": {
   "binary": {
    "danceability": 0.906,
@@ -64971,6 +65080,13 @@
   },
   "track": "jp/1858168846"
  },
+ "セーラー服と機関銃|薬師丸ひろ子": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/1653048124"
+ },
  "ソラゴト|明透": {
   "binary": {
    "danceability": 0.142,
@@ -65192,6 +65308,13 @@
    "Stage & Screen---Soundtrack": 0.062
   },
   "track": "jp/1665044886"
+ },
+ "ゾンビゾンビゾンビ|星街すいせい": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/6820056554"
  },
  "タイムパラドックス|vaundy": {
   "binary": {
@@ -69188,6 +69311,13 @@
    "Reggae---Reggae-Pop": 0.044
   },
   "track": "tw/1538265738"
+ },
+ "ヒトガタ|himehina": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/1503482221"
  },
  "ヒバナ|deco27": {
   "binary": {
@@ -82213,6 +82343,13 @@
   },
   "track": "jp/103823282"
  },
+ "人生の扉|竹内まりや": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/1541673423"
+ },
  "人生的歌|黃乙玲": {
   "binary": {
    "danceability": 0.129,
@@ -87097,6 +87234,20 @@
   },
   "track": "jp/1723932449"
  },
+ "冬のファンタジー|カズン": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/1537115093"
+ },
+ "冬のリヴィエラ|森進一": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/793557284"
+ },
  "分かっちゃいないね|monet": {
   "binary": {
    "danceability": 0.968,
@@ -89538,6 +89689,80 @@
    "Stage & Screen---Soundtrack": 0.01
   },
   "track": "jp/103900931"
+ },
+ "十七歲|劉德華": {
+  "binary": {
+   "danceability": 0.068,
+   "gender": 0.27,
+   "mood_acoustic": 0.834,
+   "mood_aggressive": 0.001,
+   "mood_electronic": 0.004,
+   "mood_happy": 0.404,
+   "mood_party": 0.084,
+   "mood_relaxed": 0.635,
+   "mood_sad": 0.622,
+   "voice_instrumental": 0.99
+  },
+  "checked": "2026-12-06",
+  "instrument": {
+   "accordion": 0.053,
+   "acousticguitar": 0.354,
+   "bass": 0.291,
+   "drums": 0.299,
+   "electricguitar": 0.18,
+   "electricpiano": 0.08,
+   "flute": 0.037,
+   "guitar": 0.297,
+   "keyboard": 0.205,
+   "percussion": 0.054,
+   "piano": 0.226,
+   "saxophone": 0.081,
+   "synthesizer": 0.197,
+   "violin": 0.065,
+   "voice": 0.08
+  },
+  "model": "discogs-effnet-1",
+  "moodtheme": {
+   "ballad": 0.125,
+   "christmas": 0.07,
+   "corporate": 0.028,
+   "energetic": 0.053,
+   "funny": 0.043,
+   "happy": 0.101,
+   "love": 0.257,
+   "meditative": 0.026,
+   "melancholic": 0.026,
+   "melodic": 0.102,
+   "motivational": 0.034,
+   "relaxing": 0.03,
+   "romantic": 0.046,
+   "upbeat": 0.041,
+   "uplifting": 0.027
+  },
+  "status": "ok",
+  "style": {
+   "Children's---Nursery Rhymes": 0.08,
+   "Electronic---Disco Polo": 0.018,
+   "Electronic---Euro House": 0.017,
+   "Folk, World, & Country---Folk": 0.159,
+   "Folk, World, & Country---Volksmusik": 0.075,
+   "Funk / Soul---Contemporary R&B": 0.019,
+   "Funk / Soul---Soul": 0.046,
+   "Funk / Soul---Swingbeat": 0.029,
+   "Hip Hop---RnB/Swing": 0.033,
+   "Pop---Ballad": 0.049,
+   "Pop---Bubblegum": 0.038,
+   "Pop---Europop": 0.075,
+   "Pop---Light Music": 0.05,
+   "Pop---Novelty": 0.023,
+   "Pop---Parody": 0.02,
+   "Pop---Schlager": 0.112,
+   "Pop---Vocal": 0.102,
+   "Rock---Alternative Rock": 0.023,
+   "Rock---Folk Rock": 0.019,
+   "Rock---Pop Rock": 0.044
+  },
+  "track": "tw/892787154"
  },
  "十戒|中森明菜": {
   "binary": {
@@ -94644,6 +94869,13 @@
    "Rock---Yé-Yé": 0.027
   },
   "track": "tw/1048869748"
+ },
+ "声をきかせて|bigbang": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/1445118460"
  },
  "壱雫空|mygo": {
   "binary": {
@@ -107817,6 +108049,13 @@
   },
   "track": "jp/289049578"
  },
+ "恋におちてfallinlove|徳永英明": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/1445286319"
+ },
  "恋のバカンス|ザピーナッツ": {
   "binary": {
    "danceability": 0.289,
@@ -108260,6 +108499,13 @@
    "Rock---Symphonic Rock": 0.046
   },
   "track": "jp/1780907436"
+ },
+ "恋人がサンタクロース|松任谷由実": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/1436009955"
  },
  "恋人ごっこ|マカロニえんぴつ": {
   "binary": {
@@ -123653,6 +123899,13 @@
   },
   "track": "jp/1536186630"
  },
+ "本と彗星|mrsgreenapple": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/6808173138"
+ },
  "机さする|青木遥": {
   "binary": {
    "danceability": 0.614,
@@ -138231,6 +138484,80 @@
   },
   "track": "tw/1537908359"
  },
+ "純友誼|徐佳瑩": {
+  "binary": {
+   "danceability": 0.685,
+   "gender": 0.897,
+   "mood_acoustic": 0.587,
+   "mood_aggressive": 0.004,
+   "mood_electronic": 0.212,
+   "mood_happy": 0.258,
+   "mood_party": 0.165,
+   "mood_relaxed": 0.94,
+   "mood_sad": 0.701,
+   "voice_instrumental": 0.972
+  },
+  "checked": "2026-12-06",
+  "instrument": {
+   "acousticguitar": 0.113,
+   "bass": 0.287,
+   "drummachine": 0.038,
+   "drums": 0.27,
+   "electricguitar": 0.252,
+   "electricpiano": 0.074,
+   "guitar": 0.216,
+   "keyboard": 0.148,
+   "percussion": 0.072,
+   "piano": 0.369,
+   "saxophone": 0.023,
+   "strings": 0.037,
+   "synthesizer": 0.191,
+   "violin": 0.059,
+   "voice": 0.111
+  },
+  "model": "discogs-effnet-1",
+  "moodtheme": {
+   "background": 0.062,
+   "ballad": 0.052,
+   "christmas": 0.06,
+   "corporate": 0.054,
+   "emotional": 0.049,
+   "energetic": 0.064,
+   "happy": 0.078,
+   "inspiring": 0.052,
+   "love": 0.109,
+   "melodic": 0.051,
+   "motivational": 0.047,
+   "positive": 0.051,
+   "relaxing": 0.048,
+   "romantic": 0.076,
+   "sad": 0.045
+  },
+  "status": "ok",
+  "style": {
+   "Electronic---Dance-pop": 0.046,
+   "Electronic---Downtempo": 0.065,
+   "Electronic---Synth-pop": 0.036,
+   "Electronic---Trip Hop": 0.035,
+   "Funk / Soul---Contemporary R&B": 0.05,
+   "Funk / Soul---Neo Soul": 0.102,
+   "Funk / Soul---Rhythm & Blues": 0.026,
+   "Funk / Soul---Soul": 0.078,
+   "Hip Hop---RnB/Swing": 0.102,
+   "Pop---Ballad": 0.175,
+   "Pop---Indie Pop": 0.046,
+   "Pop---J-pop": 0.093,
+   "Pop---K-pop": 0.134,
+   "Pop---Vocal": 0.037,
+   "Rock---Acoustic": 0.036,
+   "Rock---Alternative Rock": 0.042,
+   "Rock---Dream Pop": 0.058,
+   "Rock---Ethereal": 0.031,
+   "Rock---Indie Rock": 0.05,
+   "Rock---Pop Rock": 0.036
+  },
+  "track": "tw/6835774368"
+ },
  "細雪|五木ひろし": {
   "binary": {
    "danceability": 0.015,
@@ -138304,6 +138631,13 @@
    "Stage & Screen---Theme": 0.027
   },
   "track": "jp/270405388"
+ },
+ "終わりなき旅|mrchildren": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/1374940057"
  },
  "終身美麗|鄭秀文": {
   "binary": {
@@ -148591,6 +148925,13 @@
   },
   "track": "jp/1558066648"
  },
+ "銀河鉄道999|ゴダイゴ": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/1574274118"
+ },
  "長く短い祭|椎名林檎": {
   "binary": {
    "danceability": 0.988,
@@ -150366,6 +150707,13 @@
    "Stage & Screen---Soundtrack": 0.01
   },
   "track": "tw/352569303"
+ },
+ "雪だるまつくろう|神田沙也加稲葉菜月諸星すみれ": {
+  "checked": "2026-12-06",
+  "model": "discogs-effnet-1",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "jp/1753806117"
  },
  "雪の華|中島美嘉": {
   "binary": {

@@ -1245,6 +1245,20 @@
   "v": 1,
   "voiced": 27.1
  },
+ "brb|ローレンイロアス": {
+  "checked": "2026-12-06",
+  "dropped": 4,
+  "high": 71,
+  "high_name": "B4",
+  "low": 50,
+  "low_name": "D3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 102,
+  "status": "ok",
+  "track": "jp/1890098971",
+  "v": 1,
+  "voiced": 29.3
+ },
  "breakfree|arianagrande": {
   "checked": "2026-11-14",
   "dropped": 0,
@@ -1328,6 +1342,20 @@
   "track": "tw/1627575769",
   "v": 1,
   "voiced": 24.0
+ },
+ "buzzlove|voltaction": {
+  "checked": "2026-12-06",
+  "dropped": 4,
+  "high": 73,
+  "high_name": "C#5",
+  "low": 54,
+  "low_name": "F#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 79,
+  "status": "ok",
+  "track": "jp/1843930336",
+  "v": 1,
+  "voiced": 27.0
  },
  "bàinàykhôngđểđidiễn|anhtúatus": {
   "checked": "2026-11-09",
@@ -1638,6 +1666,20 @@
   "track": "jp/1536479348",
   "v": 1,
   "voiced": 25.9
+ },
+ "comet|星街すいせい": {
+  "checked": "2026-12-06",
+  "dropped": 8,
+  "high": 71,
+  "high_name": "B4",
+  "low": 56,
+  "low_name": "G#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 82,
+  "status": "ok",
+  "track": "jp/1585332939",
+  "v": 1,
+  "voiced": 24.5
  },
  "complicated|avrillavigne": {
   "checked": "2026-11-12",
@@ -2212,6 +2254,28 @@
   "track": "tw/363506752",
   "v": 1,
   "voiced": 25.2
+ },
+ "endlesslove|dianarosslionelrichie": {
+  "checked": "2026-12-06",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "reason": "few_notes",
+  "status": "none",
+  "track": "tw/1440842122",
+  "v": 1
+ },
+ "episodex|ado": {
+  "checked": "2026-12-06",
+  "dropped": 10,
+  "high": 73,
+  "high_name": "C#5",
+  "low": 53,
+  "low_name": "F3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 117,
+  "status": "ok",
+  "track": "jp/1781190972",
+  "v": 1,
+  "voiced": 26.5
  },
  "error|cillia": {
   "checked": "2026-11-18",
@@ -3509,6 +3573,20 @@
   "v": 1,
   "voiced": 25.6
  },
+ "isthislove|xg": {
+  "checked": "2026-12-06",
+  "dropped": 5,
+  "high": 72,
+  "high_name": "C5",
+  "low": 58,
+  "low_name": "A#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 92,
+  "status": "ok",
+  "track": "jp/1799016412",
+  "v": 1,
+  "voiced": 26.3
+ },
  "istill|milet": {
   "checked": "2026-11-18",
   "dropped": 0,
@@ -4362,6 +4440,20 @@
   "track": "jp/1694852214",
   "v": 1,
   "voiced": 16.6
+ },
+ "lovemetender|elvispresley": {
+  "checked": "2026-12-06",
+  "dropped": 1,
+  "high": 52,
+  "high_name": "E3",
+  "low": 45,
+  "low_name": "A2",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 30,
+  "status": "ok",
+  "track": "tw/674507904",
+  "v": 1,
+  "voiced": 24.8
  },
  "loversagain|exile": {
   "checked": "2026-11-08",
@@ -7279,6 +7371,20 @@
   "v": 1,
   "voiced": 25.2
  },
+ "whatawonderfulworld|louisarmstrong": {
+  "checked": "2026-12-06",
+  "dropped": 0,
+  "high": 62,
+  "high_name": "D4",
+  "low": 48,
+  "low_name": "C3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 33,
+  "status": "ok",
+  "track": "tw/1440787254",
+  "v": 1,
+  "voiced": 19.7
+ },
  "whatmakesyoubeautiful|onedirection": {
   "checked": "2026-11-08",
   "dropped": 4,
@@ -7813,6 +7919,20 @@
   "track": "jp/1030659363",
   "v": 1
  },
+ "あたしを彼女にしたいなら|コレサワ": {
+  "checked": "2026-12-06",
+  "dropped": 7,
+  "high": 66,
+  "high_name": "F#4",
+  "low": 57,
+  "low_name": "A3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 78,
+  "status": "ok",
+  "track": "jp/1063702346",
+  "v": 1,
+  "voiced": 20.3
+ },
  "あなただけ見つめてる|大黒摩季": {
   "checked": "2026-11-27",
   "dropped": 4,
@@ -7826,6 +7946,20 @@
   "track": "jp/1490814550",
   "v": 1,
   "voiced": 24.7
+ },
+ "あなたのキスを数えましょうyouweremine|小柳ゆき": {
+  "checked": "2026-12-06",
+  "dropped": 1,
+  "high": 73,
+  "high_name": "C#5",
+  "low": 61,
+  "low_name": "C#4",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 64,
+  "status": "ok",
+  "track": "jp/285608818",
+  "v": 1,
+  "voiced": 27.6
  },
  "あなたの夜が明けるまで|傘村トータ": {
   "checked": "2026-11-30",
@@ -7868,6 +8002,34 @@
   "track": "tw/1494399118",
   "v": 1,
   "voiced": 19.3
+ },
+ "あの鐘を鳴らすのはあなた|和田アキ子": {
+  "checked": "2026-12-06",
+  "dropped": 2,
+  "high": 70,
+  "high_name": "A#4",
+  "low": 58,
+  "low_name": "A#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 40,
+  "status": "ok",
+  "track": "jp/1568021069",
+  "v": 1,
+  "voiced": 23.4
+ },
+ "あばれ太鼓|坂本冬美": {
+  "checked": "2026-12-06",
+  "dropped": 1,
+  "high": 71,
+  "high_name": "B4",
+  "low": 55,
+  "low_name": "G3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 50,
+  "status": "ok",
+  "track": "jp/1440771140",
+  "v": 1,
+  "voiced": 23.7
  },
  "あぶく|ヨルシカ": {
   "checked": "2026-11-25",
@@ -8009,6 +8171,20 @@
   "v": 1,
   "voiced": 22.7
  },
+ "うぇいびー|三枝明那": {
+  "checked": "2026-12-06",
+  "dropped": 4,
+  "high": 71,
+  "high_name": "B4",
+  "low": 59,
+  "low_name": "B3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 91,
+  "status": "ok",
+  "track": "jp/1752790005",
+  "v": 1,
+  "voiced": 25.5
+ },
  "うっせぇわ|ado": {
   "checked": "2026-12-02",
   "dropped": 3,
@@ -8072,6 +8248,20 @@
   "status": "none",
   "track": "jp/1601145994",
   "v": 1
+ },
+ "おもいで酒|小林幸子": {
+  "checked": "2026-12-06",
+  "dropped": 1,
+  "high": 71,
+  "high_name": "B4",
+  "low": 51,
+  "low_name": "D#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 51,
+  "status": "ok",
+  "track": "jp/299045015",
+  "v": 1,
+  "voiced": 23.9
  },
  "おもかげ|miletaimer幾田りら": {
   "checked": "2026-11-18",
@@ -8376,6 +8566,14 @@
   "track": "jp/103834101",
   "v": 1,
   "voiced": 25.7
+ },
+ "さそり座の女|美川憲一": {
+  "checked": "2026-12-06",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "reason": "few_notes",
+  "status": "none",
+  "track": "jp/6762841817",
+  "v": 1
  },
  "さみしいひと|理芽": {
   "checked": "2026-11-18",
@@ -9353,6 +9551,20 @@
   "v": 1,
   "voiced": 26.4
  },
+ "アカシア|bumpofchicken": {
+  "checked": "2026-12-06",
+  "dropped": 6,
+  "high": 74,
+  "high_name": "D5",
+  "low": 58,
+  "low_name": "A#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 98,
+  "status": "ok",
+  "track": "jp/1762949834",
+  "v": 1,
+  "voiced": 26.1
+ },
  "アカシアの雨がやむとき|西田佐知子": {
   "checked": "2026-11-20",
   "dropped": 0,
@@ -9394,6 +9606,20 @@
   "track": "jp/985156221",
   "v": 1,
   "voiced": 25.6
+ },
+ "アップルパイ|backnumber": {
+  "checked": "2026-12-06",
+  "dropped": 3,
+  "high": 67,
+  "high_name": "G4",
+  "low": 54,
+  "low_name": "F#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 57,
+  "status": "ok",
+  "track": "jp/1451577952",
+  "v": 1,
+  "voiced": 15.4
  },
  "アマン|菅原洋一シルビア": {
   "checked": "2026-11-26",
@@ -9660,6 +9886,20 @@
   "track": "jp/1719566849",
   "v": 1,
   "voiced": 24.2
+ },
+ "カゲロウデイズ|じんfeat初音ミク": {
+  "checked": "2026-12-06",
+  "dropped": 3,
+  "high": 74,
+  "high_name": "D5",
+  "low": 56,
+  "low_name": "G#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 39,
+  "status": "ok",
+  "track": "jp/980466755",
+  "v": 1,
+  "voiced": 15.9
  },
  "カタオモイ|aimer": {
   "checked": "2026-11-18",
@@ -10215,6 +10455,14 @@
   "v": 1,
   "voiced": 24.5
  },
+ "シクラメンのかほり|布施明": {
+  "checked": "2026-12-06",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "reason": "few_notes",
+  "status": "none",
+  "track": "jp/979130087",
+  "v": 1
+ },
  "シネマ|ayase": {
   "checked": "2026-11-23",
   "dropped": 2,
@@ -10481,6 +10729,20 @@
   "v": 1,
   "voiced": 27.5
  },
+ "セーラー服と機関銃|薬師丸ひろ子": {
+  "checked": "2026-12-06",
+  "dropped": 2,
+  "high": 70,
+  "high_name": "A#4",
+  "low": 62,
+  "low_name": "D4",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 39,
+  "status": "ok",
+  "track": "jp/1653048124",
+  "v": 1,
+  "voiced": 23.1
+ },
  "ソラゴト|明透": {
   "checked": "2026-11-24",
   "model": "game-small-1.0.3+kim-vocal-2",
@@ -10502,6 +10764,20 @@
   "track": "jp/1665044886",
   "v": 1,
   "voiced": 24.6
+ },
+ "ゾンビゾンビゾンビ|星街すいせい": {
+  "checked": "2026-12-06",
+  "dropped": 4,
+  "high": 76,
+  "high_name": "E5",
+  "low": 60,
+  "low_name": "C4",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 113,
+  "status": "ok",
+  "track": "jp/6820056554",
+  "v": 1,
+  "voiced": 28.4
  },
  "タッチ|岩崎良美": {
   "checked": "2026-11-08",
@@ -11124,6 +11400,20 @@
   "notes": 80,
   "status": "ok",
   "track": "tw/1538265738",
+  "v": 1,
+  "voiced": 23.5
+ },
+ "ヒトガタ|himehina": {
+  "checked": "2026-12-06",
+  "dropped": 10,
+  "high": 66,
+  "high_name": "F#4",
+  "low": 54,
+  "low_name": "F#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 117,
+  "status": "ok",
+  "track": "jp/1503482221",
   "v": 1,
   "voiced": 23.5
  },
@@ -13297,6 +13587,20 @@
   "v": 1,
   "voiced": 23.4
  },
+ "二人は若い|ディックミネ星玲子": {
+  "checked": "2026-12-06",
+  "dropped": 2,
+  "high": 69,
+  "high_name": "A4",
+  "low": 53,
+  "low_name": "F3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 29,
+  "status": "ok",
+  "track": "jp/1879161714",
+  "v": 1,
+  "voiced": 11.4
+ },
  "二時間だけのバカンス|宇多田ヒカル": {
   "checked": "2026-11-30",
   "dropped": 3,
@@ -13380,6 +13684,14 @@
   "track": "jp/103823282",
   "v": 1,
   "voiced": 24.4
+ },
+ "人生の扉|竹内まりや": {
+  "checked": "2026-12-06",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "reason": "few_notes",
+  "status": "none",
+  "track": "jp/1541673423",
+  "v": 1
  },
  "人生的歌|黃乙玲": {
   "checked": "2026-11-08",
@@ -13865,6 +14177,20 @@
   "v": 1,
   "voiced": 25.7
  },
+ "傷心酒店|江蕙": {
+  "checked": "2026-12-06",
+  "dropped": 3,
+  "high": 65,
+  "high_name": "F4",
+  "low": 53,
+  "low_name": "F3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 53,
+  "status": "ok",
+  "track": "tw/905215581",
+  "v": 1,
+  "voiced": 27.1
+ },
  "像煙火愛過|單依純": {
   "checked": "2026-11-08",
   "dropped": 2,
@@ -14069,6 +14395,20 @@
   "v": 1,
   "voiced": 26.7
  },
+ "再會啦心愛的無緣的人|施文彬": {
+  "checked": "2026-12-06",
+  "dropped": 1,
+  "high": 64,
+  "high_name": "E4",
+  "low": 51,
+  "low_name": "D#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 66,
+  "status": "ok",
+  "track": "tw/908225691",
+  "v": 1,
+  "voiced": 27.0
+ },
  "再見的時候電影陽光女子合唱團主題曲再見版|洪佩瑜": {
   "checked": "2026-11-16",
   "dropped": 1,
@@ -14124,6 +14464,34 @@
   "track": "jp/1723932449",
   "v": 1,
   "voiced": 24.6
+ },
+ "冬のファンタジー|カズン": {
+  "checked": "2026-12-06",
+  "dropped": 2,
+  "high": 69,
+  "high_name": "A4",
+  "low": 55,
+  "low_name": "G3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 54,
+  "status": "ok",
+  "track": "jp/1537115093",
+  "v": 1,
+  "voiced": 24.9
+ },
+ "冬のリヴィエラ|森進一": {
+  "checked": "2026-12-06",
+  "dropped": 0,
+  "high": 60,
+  "high_name": "C4",
+  "low": 46,
+  "low_name": "A#2",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 23,
+  "status": "ok",
+  "track": "jp/793557284",
+  "v": 1,
+  "voiced": 12.1
  },
  "分かっちゃいないね|monet": {
   "checked": "2026-11-20",
@@ -14518,6 +14886,20 @@
   "track": "jp/103900931",
   "v": 1,
   "voiced": 24.1
+ },
+ "十七歲|劉德華": {
+  "checked": "2026-12-06",
+  "dropped": 3,
+  "high": 65,
+  "high_name": "F4",
+  "low": 46,
+  "low_name": "A#2",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 61,
+  "status": "ok",
+  "track": "tw/892787154",
+  "v": 1,
+  "voiced": 24.2
  },
  "十戒|中森明菜": {
   "checked": "2026-11-26",
@@ -14926,6 +15308,20 @@
   "track": "jp/381032745",
   "v": 1,
   "voiced": 25.3
+ },
+ "君恋し|フランク永井": {
+  "checked": "2026-12-06",
+  "dropped": 1,
+  "high": 59,
+  "high_name": "B3",
+  "low": 45,
+  "low_name": "A2",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 32,
+  "status": "ok",
+  "track": "jp/1783716143",
+  "v": 1,
+  "voiced": 21.5
  },
  "吾亦紅|すぎもとまさと": {
   "checked": "2026-11-28",
@@ -15369,6 +15765,20 @@
   "v": 1,
   "voiced": 25.9
  },
+ "声をきかせて|bigbang": {
+  "checked": "2026-12-06",
+  "dropped": 2,
+  "high": 70,
+  "high_name": "A#4",
+  "low": 56,
+  "low_name": "G#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 79,
+  "status": "ok",
+  "track": "jp/1445118460",
+  "v": 1,
+  "voiced": 26.1
+ },
  "壱雫空|mygo": {
   "checked": "2026-12-03",
   "dropped": 5,
@@ -15614,6 +16024,20 @@
   "track": "jp/1809075339",
   "v": 1,
   "voiced": 8.6
+ },
+ "夜桜お七|坂本冬美": {
+  "checked": "2026-12-06",
+  "dropped": 1,
+  "high": 71,
+  "high_name": "B4",
+  "low": 57,
+  "low_name": "A3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 48,
+  "status": "ok",
+  "track": "jp/1439283144",
+  "v": 1,
+  "voiced": 16.0
  },
  "夜玫瑰|謝宜君": {
   "checked": "2026-11-11",
@@ -17529,6 +17953,34 @@
   "v": 1,
   "voiced": 23.2
  },
+ "恋におちてfallinlove|徳永英明": {
+  "checked": "2026-12-06",
+  "dropped": 2,
+  "high": 67,
+  "high_name": "G4",
+  "low": 53,
+  "low_name": "F3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 51,
+  "status": "ok",
+  "track": "jp/1445286319",
+  "v": 1,
+  "voiced": 21.9
+ },
+ "恋のバカンス|ザピーナッツ": {
+  "checked": "2026-12-06",
+  "dropped": 3,
+  "high": 68,
+  "high_name": "G#4",
+  "low": 60,
+  "low_name": "C4",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 61,
+  "status": "ok",
+  "track": "jp/1137837005",
+  "v": 1,
+  "voiced": 24.5
+ },
  "恋の前ならえ|official髭男dism": {
   "checked": "2026-11-22",
   "dropped": 0,
@@ -17578,6 +18030,20 @@
   "track": "jp/1780907436",
   "v": 1,
   "voiced": 26.4
+ },
+ "恋人がサンタクロース|松任谷由実": {
+  "checked": "2026-12-06",
+  "dropped": 4,
+  "high": 71,
+  "high_name": "B4",
+  "low": 59,
+  "low_name": "B3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 54,
+  "status": "ok",
+  "track": "jp/1436009955",
+  "v": 1,
+  "voiced": 23.8
  },
  "恋人ごっこ|マカロニえんぴつ": {
   "checked": "2026-11-11",
@@ -17903,6 +18369,20 @@
   "v": 1,
   "voiced": 18.2
  },
+ "愛して愛して愛しちゃったのよ|田代美代子和田弘とマヒナスターズ": {
+  "checked": "2026-12-06",
+  "dropped": 3,
+  "high": 72,
+  "high_name": "C5",
+  "low": 48,
+  "low_name": "C3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 62,
+  "status": "ok",
+  "track": "jp/1136539460",
+  "v": 1,
+  "voiced": 24.1
+ },
  "愛して愛して愛して|きくお": {
   "checked": "2026-12-04",
   "model": "game-small-1.0.3+kim-vocal-2",
@@ -17946,6 +18426,20 @@
   "track": "jp/276284518",
   "v": 1,
   "voiced": 24.6
+ },
+ "愛の奇跡|ヒデとロザンナ": {
+  "checked": "2026-12-06",
+  "dropped": 3,
+  "high": 62,
+  "high_name": "D4",
+  "low": 49,
+  "low_name": "C#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 57,
+  "status": "ok",
+  "track": "jp/160620050",
+  "v": 1,
+  "voiced": 20.6
  },
  "愛の終着駅|八代亜紀": {
   "checked": "2026-11-27",
@@ -19463,6 +19957,20 @@
   "v": 1,
   "voiced": 24.0
  },
+ "星降る街角|敏いとうとハッピーブルー": {
+  "checked": "2026-12-06",
+  "dropped": 1,
+  "high": 61,
+  "high_name": "C#4",
+  "low": 49,
+  "low_name": "C#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 60,
+  "status": "ok",
+  "track": "jp/1327784948",
+  "v": 1,
+  "voiced": 14.9
+ },
  "春日影|mygo": {
   "checked": "2026-12-04",
   "dropped": 3,
@@ -20004,6 +20512,20 @@
   "track": "jp/1536186630",
   "v": 1,
   "voiced": 27.1
+ },
+ "本と彗星|mrsgreenapple": {
+  "checked": "2026-12-06",
+  "dropped": 8,
+  "high": 71,
+  "high_name": "B4",
+  "low": 57,
+  "low_name": "A3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 70,
+  "status": "ok",
+  "track": "jp/6808173138",
+  "v": 1,
+  "voiced": 25.0
  },
  "机さする|青木遥": {
   "checked": "2026-12-03",
@@ -20891,6 +21413,20 @@
   "v": 1,
   "voiced": 23.9
  },
+ "深海少女|ゆうゆfeat初音ミク": {
+  "checked": "2026-12-06",
+  "dropped": 2,
+  "high": 73,
+  "high_name": "C#5",
+  "low": 57,
+  "low_name": "A3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 97,
+  "status": "ok",
+  "track": "jp/1659812867",
+  "v": 1,
+  "voiced": 23.9
+ },
  "深深淺淺|李佳薇": {
   "checked": "2026-11-27",
   "dropped": 3,
@@ -21220,6 +21756,20 @@
   "track": "tw/650710716",
   "v": 1,
   "voiced": 27.6
+ },
+ "無法松の一生|村田英雄": {
+  "checked": "2026-12-06",
+  "dropped": 1,
+  "high": 65,
+  "high_name": "F4",
+  "low": 45,
+  "low_name": "A2",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 44,
+  "status": "ok",
+  "track": "jp/516170668",
+  "v": 1,
+  "voiced": 27.3
  },
  "無緣的情話|袁小迪麗小花": {
   "checked": "2026-11-17",
@@ -22167,6 +22717,20 @@
   "v": 1,
   "voiced": 24.3
  },
+ "神田川|南こうせつとかぐや姫": {
+  "checked": "2026-12-06",
+  "dropped": 2,
+  "high": 62,
+  "high_name": "D4",
+  "low": 52,
+  "low_name": "E3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 25,
+  "status": "ok",
+  "track": "jp/1797450314",
+  "v": 1,
+  "voiced": 11.6
+ },
  "私はピアノ|高田みづえ": {
   "checked": "2026-11-22",
   "dropped": 1,
@@ -22391,6 +22955,20 @@
   "v": 1,
   "voiced": 23.5
  },
+ "純友誼|徐佳瑩": {
+  "checked": "2026-12-06",
+  "dropped": 3,
+  "high": 70,
+  "high_name": "A#4",
+  "low": 51,
+  "low_name": "D#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 61,
+  "status": "ok",
+  "track": "tw/6835774368",
+  "v": 1,
+  "voiced": 23.3
+ },
  "細雪|五木ひろし": {
   "checked": "2026-11-14",
   "dropped": 1,
@@ -22404,6 +22982,20 @@
   "track": "jp/270405388",
   "v": 1,
   "voiced": 22.9
+ },
+ "終わりなき旅|mrchildren": {
+  "checked": "2026-12-06",
+  "dropped": 1,
+  "high": 70,
+  "high_name": "A#4",
+  "low": 55,
+  "low_name": "G3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 79,
+  "status": "ok",
+  "track": "jp/1374940057",
+  "v": 1,
+  "voiced": 25.3
  },
  "終身美麗|鄭秀文": {
   "checked": "2026-11-28",
@@ -22600,6 +23192,20 @@
   "track": "jp/1385305947",
   "v": 1,
   "voiced": 25.5
+ },
+ "美しい十代|三田明": {
+  "checked": "2026-12-06",
+  "dropped": 4,
+  "high": 59,
+  "high_name": "B3",
+  "low": 48,
+  "low_name": "C3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 23,
+  "status": "ok",
+  "track": "jp/281413010",
+  "v": 1,
+  "voiced": 12.1
  },
  "美しい鰭|スピッツ": {
   "checked": "2026-11-27",
@@ -23399,6 +24005,20 @@
   "v": 1,
   "voiced": 27.4
  },
+ "見上げてごらん夜の星を|坂本九": {
+  "checked": "2026-12-06",
+  "dropped": 0,
+  "high": 65,
+  "high_name": "F4",
+  "low": 49,
+  "low_name": "C#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 40,
+  "status": "ok",
+  "track": "jp/1465042024",
+  "v": 1,
+  "voiced": 23.6
+ },
  "觀自在|marz23": {
   "checked": "2026-11-24",
   "dropped": 3,
@@ -24159,6 +24779,20 @@
   "v": 1,
   "voiced": 17.8
  },
+ "銀河鉄道999|ゴダイゴ": {
+  "checked": "2026-12-06",
+  "dropped": 5,
+  "high": 68,
+  "high_name": "G#4",
+  "low": 52,
+  "low_name": "E3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 62,
+  "status": "ok",
+  "track": "jp/1574274118",
+  "v": 1,
+  "voiced": 24.1
+ },
  "長崎の鐘|藤山一郎": {
   "checked": "2026-11-15",
   "dropped": 2,
@@ -24452,6 +25086,14 @@
   "track": "tw/352569303",
   "v": 1,
   "voiced": 26.1
+ },
+ "雪だるまつくろう|神田沙也加稲葉菜月諸星すみれ": {
+  "checked": "2026-12-06",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "reason": "few_notes",
+  "status": "none",
+  "track": "jp/1753806117",
+  "v": 1
  },
  "雪の華|中島美嘉": {
   "checked": "2026-11-19",
