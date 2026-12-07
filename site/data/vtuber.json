@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "cover",
  "site_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
- "checked_at": "2026-12-06T19:59:16+08:00",
+ "checked_at": "2026-12-07T21:31:02+08:00",
  "errors": [],
  "charts": [
   {
@@ -18,9 +18,9 @@
     "en": "Most Covered · All Time",
     "ja": "累計カバー数"
    },
-   "period": "2026/12/06",
+   "period": "2026/12/07",
    "source_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
-   "videos": 1036,
+   "videos": 1042,
    "rows": [
     {
      "rank": 1,
@@ -9978,6 +9978,93 @@
     },
     {
      "rank": 127,
+     "title": "MORE",
+     "artist": "",
+     "covers": 3,
+     "cover_video": "QUsQO2VXf3w",
+     "performers": [
+      [
+       "玥Itsuki",
+       "QUsQO2VXf3w"
+      ],
+      [
+       "浠Mizuki",
+       "Di4wBnUK950"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true
+    },
+    {
+     "rank": 127,
+     "title": "虎視眈々",
+     "artist": "梅とら",
+     "covers": 3,
+     "cover_video": "OXez0TfhLkI",
+     "performers": [
+      [
+       "緒米Sumi",
+       "OXez0TfhLkI"
+      ],
+      [
+       "緋佐あきと",
+       "7CweycA3BvQ"
+      ],
+      [
+       "RiRA 梨菈",
+       "uBRZacsZOOQ"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Anime",
+     "apple": "jp/1009280068",
+     "spotify": "3jVZs92flCiEFRswZNlwPg",
+     "bpm": 134,
+     "range": {
+      "low": 59,
+      "high": 71,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "tags": {
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "梅とら"
+      ],
+      "composer": [
+       "梅とら"
+      ],
+      "year": "2013",
+      "released": "2013-10-24",
+      "label": "梅とら",
+      "album": "虎視眈々 (feat. 巡音ルカ & 初音ミク & GUMI & IA & 鏡音リン) - Single",
+      "copyright": "℗ 2013 梅とら",
+      "mb": "e4fa87da-7955-4f3f-aaf1-532a73a7e3b7",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 127,
      "title": "TEST ME",
      "artist": "ちゃんみな",
      "covers": 3,
@@ -14462,9 +14549,9 @@
      }
     }
    ],
-   "period_key": "2026-12-06",
+   "period_key": "2026-12-07",
    "rank_change": "history",
-   "fetched_at": "2026-12-06T19:59:16+08:00",
+   "fetched_at": "2026-12-07T21:31:02+08:00",
    "stale": false
   },
   {
@@ -14474,9 +14561,9 @@
     "en": "Most Covered · Last 90 Days",
     "ja": "直近 90 日のカバー数"
    },
-   "period": "2026/09/08 ~ 2026/12/06",
+   "period": "2026/09/09 ~ 2026/12/07",
    "source_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
-   "videos": 236,
+   "videos": 239,
    "rows": [
     {
      "rank": 1,
@@ -15291,6 +15378,147 @@
     },
     {
      "rank": 15,
+     "title": "EveR ∞ LastinG ∞ NighT feat.初音ミク、鏡音リン・レン、巡音ルカ、KAITO、MEIKO、GUMI、神威がくぽ",
+     "artist": "ひとしずくP × やま△",
+     "covers": 1,
+     "cover_video": "y3fKKsWAYNc",
+     "performers": [
+      [
+       "酒樂霧子 Kiriko",
+       "y3fKKsWAYNc"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Anime",
+     "apple": "jp/980248405",
+     "bpm": 190,
+     "range": {
+      "low": 57,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "tags": {
+      "mood": [
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "year": "2014",
+      "released": "2014-09-03",
+      "label": "EXIT TUNES",
+      "album": "EXIT TUENS PRESENTS Vocalospace (feat.初音ミク) [feat. 初音ミク]",
+      "copyright": "℗ 2014 EXIT TUNES",
+      "src": [
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 15,
+     "title": "fake face dance music",
+     "artist": "音田 雅則",
+     "covers": 1,
+     "cover_video": "Q5dH6haM9zU",
+     "performers": [
+      [
+       "珈洛·瑪格納斯 Jaro Magnus",
+       "Q5dH6haM9zU"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "tw/1693751401",
+     "spotify": "4ayU74yaWEgHHpaf1WJ313",
+     "bpm": 117,
+     "range": {
+      "low": 44,
+      "high": 65,
+      "m": {
+       "v": "low",
+       "key": 1,
+       "oct": 0
+      },
+      "f": {
+       "v": "low"
+      },
+      "fit": "m"
+     },
+     "tags": {
+      "mood": [
+       "danceable"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "音田雅則"
+      ],
+      "composer": [
+       "音田雅則"
+      ],
+      "year": "2023",
+      "released": "2023-07-11",
+      "label": "Masanori Otoda",
+      "album": "fake face dance music - Single",
+      "isrc": "JPU902302536",
+      "copyright": "℗ 2023 Masanori Otoda",
+      "mb": "c4c6b62a-90b3-48ca-af21-67334d106593",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 15,
+     "title": "I'm Stuck",
+     "artist": "陳忻玥、老K",
+     "covers": 1,
+     "cover_video": "hxnAoleijf4",
+     "performers": [
+      [
+       "Shizuru 詩瑠",
+       "hxnAoleijf4"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true
+    },
+    {
+     "rank": 15,
+     "title": "MORE",
+     "artist": "",
+     "covers": 1,
+     "cover_video": "QUsQO2VXf3w",
+     "performers": [
+      [
+       "玥Itsuki",
+       "QUsQO2VXf3w"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true
+    },
+    {
+     "rank": 15,
      "title": "如果",
      "artist": "",
      "covers": 1,
@@ -15306,6 +15534,66 @@
     },
     {
      "rank": 15,
+     "title": "虎視眈々",
+     "artist": "梅とら",
+     "covers": 1,
+     "cover_video": "OXez0TfhLkI",
+     "performers": [
+      [
+       "緒米Sumi",
+       "OXez0TfhLkI"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Anime",
+     "apple": "jp/1009280068",
+     "spotify": "3jVZs92flCiEFRswZNlwPg",
+     "bpm": 134,
+     "range": {
+      "low": 59,
+      "high": 71,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "tags": {
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "梅とら"
+      ],
+      "composer": [
+       "梅とら"
+      ],
+      "year": "2013",
+      "released": "2013-10-24",
+      "label": "梅とら",
+      "album": "虎視眈々 (feat. 巡音ルカ & 初音ミク & GUMI & IA & 鏡音リン) - Single",
+      "copyright": "℗ 2013 梅とら",
+      "mb": "e4fa87da-7955-4f3f-aaf1-532a73a7e3b7",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 15,
      "title": "神吶神吶 聽不到嗎",
      "artist": "",
      "covers": 1,
@@ -15314,21 +15602,6 @@
       [
        "Aoi Hinamori",
        "B-iJgRJ69iA"
-      ]
-     ],
-     "last_rank": null,
-     "is_new": true
-    },
-    {
-     "rank": 15,
-     "title": "MeloNyx × Alluria",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "y3fKKsWAYNc",
-     "performers": [
-      [
-       "酒樂霧子 Kiriko",
-       "y3fKKsWAYNc"
       ]
      ],
      "last_rank": 15,
@@ -15348,6 +15621,21 @@
      ],
      "last_rank": 15,
      "is_new": false
+    },
+    {
+     "rank": 15,
+     "title": "有形的翅膀",
+     "artist": "",
+     "covers": 1,
+     "cover_video": "VrUfPzQRCUY",
+     "performers": [
+      [
+       "奈亞_Nya",
+       "VrUfPzQRCUY"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true
     },
     {
      "rank": 15,
@@ -21612,8 +21900,8 @@
        "JeWuni4t5Uc"
       ]
      ],
-     "last_rank": null,
-     "is_new": true,
+     "last_rank": 15,
+     "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1781190972",
      "spotify": "3lsd1CbDC5ejAOJhPn5dB9",
@@ -24229,100 +24517,11 @@
      ],
      "last_rank": 15,
      "is_new": false
-    },
-    {
-     "rank": 15,
-     "title": "ラブレター",
-     "artist": "YOASOBI",
-     "covers": 1,
-     "cover_video": "vRy65p-5U6k",
-     "performers": [
-      [
-       "量產型猫飼步歌貳貳機 Fuka22",
-       "vRy65p-5U6k"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1579051058",
-     "spotify": "185Wm4Mx09dQG0fUktklDm",
-     "bpm": 100,
-     "range": {
-      "low": 62,
-      "high": 76,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": 3,
-       "oct": -12
-      },
-      "fit": "f"
-     },
-     "tags": {
-      "genre": [
-       "Ballad",
-       "Dance-pop"
-      ],
-      "mood": [
-       "happy"
-      ],
-      "instrument": [
-       "electricguitar"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "Ayase"
-      ],
-      "composer": [
-       "Ayase"
-      ],
-      "mix": [
-       "福井昌彦"
-      ],
-      "recording": [
-       "斎藤孝之"
-      ],
-      "year": "2021",
-      "released": "2021-08-09",
-      "label": "YOASOBI",
-      "album": "ラブレター - Single",
-      "isrc": "JPP302100882",
-      "copyright": "℗ 2021 YOASOBI",
-      "mb": "b05f79ec-e454-4c69-9978-e6caa51516b9",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 15,
-     "title": "如果時光機存在,我想回到那時候",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "DqAoyt-90XA",
-     "performers": [
-      [
-       "闇川愛夢 Yamikawa Ame",
-       "DqAoyt-90XA"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false
     }
    ],
-   "period_key": "2026-09-08_2026-12-06",
+   "period_key": "2026-09-09_2026-12-07",
    "rank_change": "history",
-   "fetched_at": "2026-12-06T19:59:16+08:00",
+   "fetched_at": "2026-12-07T21:31:02+08:00",
    "stale": false
   }
  ]
