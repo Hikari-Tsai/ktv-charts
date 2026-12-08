@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "cover",
  "site_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
- "checked_at": "2026-12-07T21:31:02+08:00",
+ "checked_at": "2026-12-08T22:31:03+08:00",
  "errors": [],
  "charts": [
   {
@@ -18,9 +18,9 @@
     "en": "Most Covered · All Time",
     "ja": "累計カバー数"
    },
-   "period": "2026/12/07",
+   "period": "2026/12/08",
    "source_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
-   "videos": 1042,
+   "videos": 1041,
    "rows": [
     {
      "rank": 1,
@@ -1497,113 +1497,6 @@
     },
     {
      "rank": 14,
-     "title": "花に亡霊",
-     "artist": "ヨルシカ",
-     "covers": 10,
-     "cover_video": "ZDfMGxoePkY",
-     "performers": [
-      [
-       "諾伊掌門",
-       "ZDfMGxoePkY"
-      ],
-      [
-       "萊姆薄荷 Raimu Minto",
-       "rK5PhbG-ZQg"
-      ],
-      [
-       "Topa 多帕",
-       "GobiRp85-hY"
-      ],
-      [
-       "Inugami 犬神幽乃詩",
-       "yB0YiTJaIr4"
-      ],
-      [
-       "海霓 Haini",
-       "yD2K4h2lnCI"
-      ],
-      [
-       "亞璐",
-       "cGkWEtWXgBg"
-      ],
-      [
-       "千層兔餅Binbin",
-       "T-CAGkGpfJ0"
-      ],
-      [
-       "梅可MEKO 無限期停止活動",
-       "y6Ypz02ng08"
-      ],
-      [
-       "Sachiko 清水紗智子",
-       "ggJxYFpDGRo"
-      ],
-      [
-       "Asuka Mari 飛鳥まり",
-       "oijjg0ogOR8"
-      ]
-     ],
-     "last_rank": 14,
-     "is_new": false,
-     "genre": "Rock",
-     "apple": "jp/1519740266",
-     "spotify": "53maoOKr6j04iqk6qjdvQN",
-     "bpm": 90,
-     "range": {
-      "low": 55,
-      "high": 72,
-      "m": {
-       "v": "vhigh",
-       "key": 2,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "tags": {
-      "genre": [
-       "Ballad"
-      ],
-      "mood": [
-       "relaxed"
-      ],
-      "instrument": [
-       "electricguitar"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "n-buna"
-      ],
-      "composer": [
-       "n-buna"
-      ],
-      "arranger": [
-       "n-buna"
-      ],
-      "producer": [
-       "n-buna"
-      ],
-      "year": "2020",
-      "released": "2020-04-22",
-      "label": "A UNIVERSAL J release; ℗ 2020 UNIVERSAL MUSIC LLC",
-      "album": "盗作",
-      "isrc": "JPPO02001032",
-      "copyright": "A UNIVERSAL J release; ℗ 2020 UNIVERSAL MUSIC LLC",
-      "mb": "2d15d8e5-acbe-4801-8d27-ce0824310cf8",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 14,
      "title": "モニタリング",
      "artist": "DECO*27",
      "covers": 10,
@@ -2211,7 +2104,7 @@
      }
     },
     {
-     "rank": 21,
+     "rank": 20,
      "title": "シャンティ",
      "artist": "wotaku",
      "covers": 9,
@@ -2303,7 +2196,110 @@
      }
     },
     {
-     "rank": 21,
+     "rank": 20,
+     "title": "花に亡霊",
+     "artist": "ヨルシカ",
+     "covers": 9,
+     "cover_video": "ZDfMGxoePkY",
+     "performers": [
+      [
+       "諾伊掌門",
+       "ZDfMGxoePkY"
+      ],
+      [
+       "Topa 多帕",
+       "GobiRp85-hY"
+      ],
+      [
+       "Inugami 犬神幽乃詩",
+       "yB0YiTJaIr4"
+      ],
+      [
+       "海霓 Haini",
+       "yD2K4h2lnCI"
+      ],
+      [
+       "亞璐",
+       "cGkWEtWXgBg"
+      ],
+      [
+       "千層兔餅Binbin",
+       "T-CAGkGpfJ0"
+      ],
+      [
+       "梅可MEKO 無限期停止活動",
+       "y6Ypz02ng08"
+      ],
+      [
+       "Sachiko 清水紗智子",
+       "ggJxYFpDGRo"
+      ],
+      [
+       "Asuka Mari 飛鳥まり",
+       "oijjg0ogOR8"
+      ]
+     ],
+     "last_rank": 14,
+     "is_new": false,
+     "genre": "Rock",
+     "apple": "jp/1519740266",
+     "spotify": "53maoOKr6j04iqk6qjdvQN",
+     "bpm": 90,
+     "range": {
+      "low": 55,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 2,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed"
+      ],
+      "instrument": [
+       "electricguitar"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "n-buna"
+      ],
+      "composer": [
+       "n-buna"
+      ],
+      "arranger": [
+       "n-buna"
+      ],
+      "producer": [
+       "n-buna"
+      ],
+      "year": "2020",
+      "released": "2020-04-22",
+      "label": "A UNIVERSAL J release; ℗ 2020 UNIVERSAL MUSIC LLC",
+      "album": "盗作",
+      "isrc": "JPPO02001032",
+      "copyright": "A UNIVERSAL J release; ℗ 2020 UNIVERSAL MUSIC LLC",
+      "mb": "2d15d8e5-acbe-4801-8d27-ce0824310cf8",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 20,
      "title": "プロポーズ",
      "artist": "なとり",
      "covers": 9,
@@ -2395,7 +2391,7 @@
      }
     },
     {
-     "rank": 21,
+     "rank": 20,
      "title": "magnet",
      "artist": "minato feat. 初音ミク、巡音ルカ",
      "covers": 9,
@@ -2473,7 +2469,7 @@
      }
     },
     {
-     "rank": 21,
+     "rank": 20,
      "title": "深昏睡",
      "artist": "春野",
      "covers": 9,
@@ -2563,7 +2559,7 @@
      }
     },
     {
-     "rank": 21,
+     "rank": 20,
      "title": "怪物",
      "artist": "YOASOBI",
      "covers": 9,
@@ -2645,7 +2641,7 @@
      }
     },
     {
-     "rank": 21,
+     "rank": 20,
      "title": "悪魔の子",
      "artist": "ヒグチアイ",
      "covers": 9,
@@ -2739,7 +2735,7 @@
      }
     },
     {
-     "rank": 21,
+     "rank": 20,
      "title": "神っぽいな",
      "artist": "ピノキオピー",
      "covers": 9,
@@ -9992,8 +9988,8 @@
        "Di4wBnUK950"
       ]
      ],
-     "last_rank": null,
-     "is_new": true
+     "last_rank": 127,
+     "is_new": false
     },
     {
      "rank": 127,
@@ -10015,8 +10011,8 @@
        "uBRZacsZOOQ"
       ]
      ],
-     "last_rank": null,
-     "is_new": true,
+     "last_rank": 127,
+     "is_new": false,
      "genre": "Anime",
      "apple": "jp/1009280068",
      "spotify": "3jVZs92flCiEFRswZNlwPg",
@@ -14549,9 +14545,9 @@
      }
     }
    ],
-   "period_key": "2026-12-07",
+   "period_key": "2026-12-08",
    "rank_change": "history",
-   "fetched_at": "2026-12-07T21:31:02+08:00",
+   "fetched_at": "2026-12-08T22:31:03+08:00",
    "stale": false
   },
   {
@@ -14561,9 +14557,9 @@
     "en": "Most Covered · Last 90 Days",
     "ja": "直近 90 日のカバー数"
    },
-   "period": "2026/09/09 ~ 2026/12/07",
+   "period": "2026/09/10 ~ 2026/12/08",
    "source_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
-   "videos": 239,
+   "videos": 233,
    "rows": [
     {
      "rank": 1,
@@ -15388,8 +15384,8 @@
        "y3fKKsWAYNc"
       ]
      ],
-     "last_rank": null,
-     "is_new": true,
+     "last_rank": 15,
+     "is_new": false,
      "genre": "Anime",
      "apple": "jp/980248405",
      "bpm": 190,
@@ -15430,6 +15426,21 @@
     },
     {
      "rank": 15,
+     "title": "MORE",
+     "artist": "",
+     "covers": 1,
+     "cover_video": "QUsQO2VXf3w",
+     "performers": [
+      [
+       "玥Itsuki",
+       "QUsQO2VXf3w"
+      ]
+     ],
+     "last_rank": 15,
+     "is_new": false
+    },
+    {
+     "rank": 15,
      "title": "fake face dance music",
      "artist": "音田 雅則",
      "covers": 1,
@@ -15440,8 +15451,8 @@
        "Q5dH6haM9zU"
       ]
      ],
-     "last_rank": null,
-     "is_new": true,
+     "last_rank": 15,
+     "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1693751401",
      "spotify": "4ayU74yaWEgHHpaf1WJ313",
@@ -15499,23 +15510,8 @@
        "hxnAoleijf4"
       ]
      ],
-     "last_rank": null,
-     "is_new": true
-    },
-    {
-     "rank": 15,
-     "title": "MORE",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "QUsQO2VXf3w",
-     "performers": [
-      [
-       "玥Itsuki",
-       "QUsQO2VXf3w"
-      ]
-     ],
-     "last_rank": null,
-     "is_new": true
+     "last_rank": 15,
+     "is_new": false
     },
     {
      "rank": 15,
@@ -15544,8 +15540,8 @@
        "OXez0TfhLkI"
       ]
      ],
-     "last_rank": null,
-     "is_new": true,
+     "last_rank": 15,
+     "is_new": false,
      "genre": "Anime",
      "apple": "jp/1009280068",
      "spotify": "3jVZs92flCiEFRswZNlwPg",
@@ -15634,8 +15630,8 @@
        "VrUfPzQRCUY"
       ]
      ],
-     "last_rank": null,
-     "is_new": true
+     "last_rank": 15,
+     "is_new": false
     },
     {
      "rank": 15,
@@ -22962,21 +22958,6 @@
     },
     {
      "rank": 15,
-     "title": "愛貓",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "skvmbrFvyNo",
-     "performers": [
-      [
-       "萊姆薄荷 Raimu Minto",
-       "skvmbrFvyNo"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false
-    },
-    {
-     "rank": 15,
      "title": "Lulala! Lululala!",
      "artist": "鳴潮先約電台 & Maggie 麥吉",
      "covers": 1,
@@ -24309,219 +24290,11 @@
      ],
      "last_rank": 15,
      "is_new": false
-    },
-    {
-     "rank": 15,
-     "title": "Love wins all",
-     "artist": "IU",
-     "covers": 1,
-     "cover_video": "YwUBAsBXwoo",
-     "performers": [
-      [
-       "煌Kirali",
-       "YwUBAsBXwoo"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false,
-     "genre": "K-Pop",
-     "apple": "tw/1731352617",
-     "spotify": "0djkJ3iAARXRCbfbwwVc3o",
-     "bpm": 106,
-     "range": {
-      "low": 57,
-      "high": 74,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -2,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "tags": {
-      "genre": [
-       "Ballad"
-      ],
-      "mood": [
-       "relaxed"
-      ],
-      "instrument": [
-       "piano"
-      ]
-     },
-     "info": {
-      "year": "2024",
-      "released": "2024-01-24",
-      "label": "EDAM Entertainment",
-      "album": "The Winning - EP",
-      "isrc": "KRA382400642",
-      "copyright": "℗ 2024 EDAM Entertainment,under license to Kakao Entertainment",
-      "mb": "5a30eb21-d05b-436b-8e39-e1322ed9cbd6",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 15,
-     "title": "人間不值得",
-     "artist": "黃詩扶",
-     "covers": 1,
-     "cover_video": "UgJjdDl_pRY",
-     "performers": [
-      [
-       "Cesium 瑟思安",
-       "UgJjdDl_pRY"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false,
-     "genre": "Mandopop",
-     "apple": "tw/6774737403",
-     "bpm": 94,
-     "range": {
-      "low": 57,
-      "high": 76,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -4,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "tags": {
-      "genre": [
-       "Ballad"
-      ],
-      "mood": [
-       "relaxed"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "遲意"
-      ],
-      "composer": [
-       "黃詩扶"
-      ],
-      "arranger": [
-       "Mzf小慕"
-      ],
-      "producer": [
-       "左木修"
-      ],
-      "year": "2018",
-      "released": "2018-12-25",
-      "label": "福茂",
-      "album": "人間不值得",
-      "isrc": "TWD251950143",
-      "maker": "北京大象無形音樂有限公司",
-      "copyright": "℗ 2019 大象无形",
-      "ncl": 242403,
-      "src": [
-       "ncl",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 15,
-     "title": "今天我生日,ギターと孤独と蒼い惑星",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "_kCqoIa-FcM",
-     "performers": [
-      [
-       "瓦西瓦瓦 Vaswawa",
-       "_kCqoIa-FcM"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false
-    },
-    {
-     "rank": 15,
-     "title": "句號",
-     "artist": "鄧紫棋",
-     "covers": 1,
-     "cover_video": "_oAdSJzLrVk",
-     "performers": [
-      [
-       "優塔 Jutta",
-       "_oAdSJzLrVk"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false,
-     "genre": "Mandopop",
-     "apple": "tw/1487768988",
-     "spotify": "66YKSygcUZHHqHJZcWslI3",
-     "bpm": 72,
-     "range": {
-      "low": 55,
-      "high": 70,
-      "m": {
-       "v": "vhigh",
-       "key": 2,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "tags": {
-      "genre": [
-       "Indie Pop"
-      ],
-      "mood": [
-       "relaxed"
-      ]
-     },
-     "info": {
-      "year": "2019",
-      "released": "2019-11-22",
-      "label": "G Nation Limited  exclusively licensed to Sony Music Entertainment China Holdongs Limited",
-      "album": "句號 - Single",
-      "copyright": "℗ 2019 G Nation Limited  exclusively licensed to Sony Music Entertainment China Holdongs Limited",
-      "src": [
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 15,
-     "title": "最低な人",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "dHszfQ6Sp4w",
-     "performers": [
-      [
-       "SYRU 希爾薇亞",
-       "dHszfQ6Sp4w"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false
     }
    ],
-   "period_key": "2026-09-09_2026-12-07",
+   "period_key": "2026-09-10_2026-12-08",
    "rank_change": "history",
-   "fetched_at": "2026-12-07T21:31:02+08:00",
+   "fetched_at": "2026-12-08T22:31:03+08:00",
    "stale": false
   }
  ]
