@@ -3615,6 +3615,20 @@
   "v": 1,
   "voiced": 27.0
  },
+ "intentions|宇多田光": {
+  "checked": "2026-12-11",
+  "dropped": 1,
+  "high": 74,
+  "high_name": "D5",
+  "low": 62,
+  "low_name": "D4",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 52,
+  "status": "ok",
+  "track": "jp/6823148846",
+  "v": 1,
+  "voiced": 12.8
+ },
  "intheend|linkinpark": {
   "checked": "2026-11-11",
   "dropped": 1,
@@ -19909,6 +19923,20 @@
   "v": 1,
   "voiced": 25.9
  },
+ "放風吹|許富凱": {
+  "checked": "2026-12-11",
+  "dropped": 4,
+  "high": 65,
+  "high_name": "F4",
+  "low": 50,
+  "low_name": "D3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 78,
+  "status": "ok",
+  "track": "tw/1515249303",
+  "v": 1,
+  "voiced": 25.7
+ },
  "敢愛敢做|林子祥": {
   "checked": "2026-11-21",
   "dropped": 5,
@@ -22543,6 +22571,20 @@
   "v": 1,
   "voiced": 25.6
  },
+ "甲你攬牢牢|江蕙": {
+  "checked": "2026-12-11",
+  "dropped": 1,
+  "high": 64,
+  "high_name": "E4",
+  "low": 55,
+  "low_name": "G3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 44,
+  "status": "ok",
+  "track": "tw/1445521955",
+  "v": 1,
+  "voiced": 22.6
+ },
  "男と女の破片|前川清": {
   "checked": "2026-12-03",
   "dropped": 6,
@@ -23006,7 +23048,7 @@
   "voiced": 21.8
  },
  "硝子の少年|kinkikids": {
-  "checked": "2026-11-11",
+  "checked": "2026-12-11",
   "model": "game-small-1.0.3+kim-vocal-2",
   "reason": "few_notes",
   "status": "none",
