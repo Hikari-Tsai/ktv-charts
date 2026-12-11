@@ -8,18 +8,8 @@
  "region": "tw",
  "kind": "ktv",
  "site_url": "https://www.holiday.com.tw/",
- "checked_at": "2026-12-11T02:26:12+08:00",
- "errors": [
-  "tc: POST https://www.holiday.com.tw/Ashx/SongInfo.ashx failed: <urlopen error timed out>",
-  "tt: POST https://www.holiday.com.tw/Ashx/SongInfo.ashx failed: <urlopen error timed out>",
-  "ct: POST https://www.holiday.com.tw/Ashx/SongInfo.ashx failed: <urlopen error timed out>",
-  "et: POST https://www.holiday.com.tw/Ashx/SongInfo.ashx failed: <urlopen error timed out>",
-  "jt: POST https://www.holiday.com.tw/Ashx/SongInfo.ashx failed: <urlopen error timed out>",
-  "kt: POST https://www.holiday.com.tw/Ashx/SongInfo.ashx failed: <urlopen error timed out>",
-  "vt: POST https://www.holiday.com.tw/Ashx/SongInfo.ashx failed: <urlopen error timed out>",
-  "nc: POST https://www.holiday.com.tw/Ashx/SongInfo.ashx failed: <urlopen error timed out>",
-  "nt: POST https://www.holiday.com.tw/Ashx/SongInfo.ashx failed: <urlopen error timed out>"
- ],
+ "checked_at": "2026-12-12T03:34:50+08:00",
+ "errors": [],
  "charts": [
   {
    "id": "tc",
@@ -1797,8 +1787,8 @@
    ],
    "period_key": "2026-12-01_2026-12-07",
    "rank_change": "site",
-   "fetched_at": "2026-12-10T00:44:03+08:00",
-   "stale": true
+   "fetched_at": "2026-12-12T03:34:21+08:00",
+   "stale": false
   },
   {
    "id": "tt",
@@ -3416,8 +3406,8 @@
    ],
    "period_key": "2026-12-01_2026-12-07",
    "rank_change": "site",
-   "fetched_at": "2026-12-10T00:44:07+08:00",
-   "stale": true
+   "fetched_at": "2026-12-12T03:34:25+08:00",
+   "stale": false
   },
   {
    "id": "ct",
@@ -4951,8 +4941,8 @@
    ],
    "period_key": "2026-12-01_2026-12-07",
    "rank_change": "site",
-   "fetched_at": "2026-12-10T00:44:10+08:00",
-   "stale": true
+   "fetched_at": "2026-12-12T03:34:29+08:00",
+   "stale": false
   },
   {
    "id": "et",
@@ -6690,8 +6680,8 @@
    ],
    "period_key": "2026-12-01_2026-12-07",
    "rank_change": "site",
-   "fetched_at": "2026-12-10T00:44:14+08:00",
-   "stale": true
+   "fetched_at": "2026-12-12T03:34:33+08:00",
+   "stale": false
   },
   {
    "id": "jt",
@@ -8108,8 +8098,8 @@
    ],
    "period_key": "2026-12-01_2026-12-07",
    "rank_change": "site",
-   "fetched_at": "2026-12-10T00:44:18+08:00",
-   "stale": true
+   "fetched_at": "2026-12-12T03:34:37+08:00",
+   "stale": false
   },
   {
    "id": "kt",
@@ -9538,8 +9528,8 @@
    ],
    "period_key": "2026-12-01_2026-12-07",
    "rank_change": "site",
-   "fetched_at": "2026-12-10T00:44:22+08:00",
-   "stale": true
+   "fetched_at": "2026-12-12T03:34:41+08:00",
+   "stale": false
   },
   {
    "id": "vt",
@@ -10214,8 +10204,8 @@
    ],
    "period_key": "2026-12-01_2026-12-07",
    "rank_change": "site",
-   "fetched_at": "2026-12-10T00:44:23+08:00",
-   "stale": true
+   "fetched_at": "2026-12-12T03:34:43+08:00",
+   "stale": false
   },
   {
    "id": "nc",
@@ -11788,8 +11778,8 @@
    ],
    "period_key": "2026-12-01_2026-12-07",
    "rank_change": "site",
-   "fetched_at": "2026-12-10T00:44:27+08:00",
-   "stale": true
+   "fetched_at": "2026-12-12T03:34:46+08:00",
+   "stale": false
   },
   {
    "id": "nt",
@@ -13329,8 +13319,8 @@
    ],
    "period_key": "2026-12-01_2026-12-07",
    "rank_change": "site",
-   "fetched_at": "2026-12-10T00:44:31+08:00",
-   "stale": true
+   "fetched_at": "2026-12-12T03:34:50+08:00",
+   "stale": false
   }
  ]
 }
