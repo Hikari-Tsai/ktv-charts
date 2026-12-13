@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "cover",
  "site_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
- "checked_at": "2026-12-13T02:17:46+08:00",
+ "checked_at": "2026-12-14T01:48:10+08:00",
  "errors": [],
  "charts": [
   {
@@ -18,9 +18,9 @@
     "en": "Most Covered · All Time",
     "ja": "累計カバー数"
    },
-   "period": "2026/12/13",
+   "period": "2026/12/14",
    "source_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
-   "videos": 1045,
+   "videos": 1050,
    "rows": [
     {
      "rank": 1,
@@ -7637,6 +7637,169 @@
     },
     {
      "rank": 90,
+     "title": "星降る海",
+     "artist": "Aqu3ra, 超かぐや姫! & 月見ヤチヨ(cv.早見沙織)",
+     "covers": 4,
+     "cover_video": "6cCuY_dAfh0",
+     "performers": [
+      [
+       "神無月鹿比 Kannazuki Lubee",
+       "6cCuY_dAfh0"
+      ],
+      [
+       "Inori 秋月祁",
+       "4z6T-oGZ47s"
+      ],
+      [
+       "白月心宿shuku",
+       "4ll5RHF2KqY"
+      ],
+      [
+       "雨恩-あめ",
+       "LO-Hhil1hj4"
+      ]
+     ],
+     "last_rank": 127,
+     "is_new": false,
+     "genre": "Anime",
+     "apple": "jp/1869843665",
+     "spotify": "4sEn07Jaha1koyaFzplJB0",
+     "bpm": 101,
+     "range": {
+      "low": 64,
+      "high": 77,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "vhigh",
+       "key": 1,
+       "oct": -12
+      },
+      "fit": "f"
+     },
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "Aqu3ra"
+      ],
+      "composer": [
+       "Aqu3ra"
+      ],
+      "arranger": [
+       "Aqu3ra"
+      ],
+      "year": "2026",
+      "released": "2026-01-23",
+      "label": "Cosmic Princess Kaguya!",
+      "album": "超かぐや姫!",
+      "isrc": "JPZ922509576",
+      "copyright": "℗ 2026 Cosmic Princess Kaguya!",
+      "mb": "15b3f61d-6070-4b5c-93e3-1a499a2eb289",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 90,
+     "title": "TEST ME",
+     "artist": "ちゃんみな",
+     "covers": 4,
+     "cover_video": "iRvP8V2knrE",
+     "performers": [
+      [
+       "可可伊丹CocoEden",
+       "iRvP8V2knrE"
+      ],
+      [
+       "実Hitomi",
+       "EBzl6q3fUUg"
+      ],
+      [
+       "惑莉 HollyDesu",
+       "Y_XuvCuYIWQ"
+      ],
+      [
+       "烤糖",
+       "dQTjydfizZ4"
+      ]
+     ],
+     "last_rank": 127,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1866862252",
+     "spotify": "1chmVQLbEPT5890S0X55pe",
+     "bpm": 130,
+     "range": {
+      "low": 59,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "tags": {
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "ちゃんみな"
+      ],
+      "composer": [
+       "ちゃんみな",
+       "Ryosuke “Dr.R” Sakai"
+      ],
+      "arranger": [
+       "Ryosuke “Dr.R” Sakai"
+      ],
+      "producer": [
+       "ちゃんみな",
+       "Ryosuke “Dr.R” Sakai"
+      ],
+      "year": "2026",
+      "released": "2026-01-14",
+      "label": "NO LABEL MUSIC / Sony Music Labels Inc",
+      "album": "TEST ME - Single",
+      "isrc": "JPU902504960",
+      "copyright": "℗ 2026 NO LABEL MUSIC / Sony Music Labels Inc.",
+      "mb": "4c1b4825-4a0a-455f-b732-80670111a55e",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 90,
      "title": "新時代",
      "artist": "Ado",
      "covers": 4,
@@ -9977,7 +10140,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "Avid",
      "artist": "SawanoHiroyuki[nZk]",
      "covers": 3,
@@ -10032,18 +10195,107 @@
       ]
      },
      "info": {
+      "lyricist": [
+       "cAnON."
+      ],
+      "composer": [
+       "澤野弘之"
+      ],
       "year": "2021",
       "released": "2021-04-25",
       "label": "Sony Music Labels Inc",
       "album": "Avid (feat. mizuki) - Single",
       "copyright": "℗ 2021 Sony Music Labels Inc.",
+      "mb": "90571170-c1c8-4ddc-ae0b-cb347bdd7ac7",
       "src": [
+       "mb",
        "apple"
       ]
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
+     "title": "怪獣の花唄",
+     "artist": "Vaundy",
+     "covers": 3,
+     "cover_video": "x83I6OcBzbE",
+     "performers": [
+      [
+       "EE",
+       "x83I6OcBzbE"
+      ],
+      [
+       "百百波美 BarkBarkPomi 已畢業",
+       "ZTZGFTKUduU"
+      ],
+      [
+       "Shippo尾巴",
+       "fYZwkkJFMdg"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "kkbox": "P-DEF6WWhnTeOCytlD",
+     "genre": "Rock",
+     "apple": "jp/1706832137",
+     "spotify": "7dTW21YAJxnAOiUh7Rtu9S",
+     "bpm": 150,
+     "range": {
+      "low": 57,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "tags": {
+      "genre": [
+       "Alternative Rock",
+       "Indie Rock"
+      ],
+      "mood": [
+       "happy",
+       "aggressive",
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "bass",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "Vaundy"
+      ],
+      "composer": [
+       "Vaundy"
+      ],
+      "recording": [
+       "木村信章"
+      ],
+      "year": "2020",
+      "released": "2020-05-27",
+      "label": "SDR Inc",
+      "album": "strobo",
+      "isrc": "JPR652000112",
+      "copyright": "℗ 2020 SDR Inc.",
+      "mb": "ffa02d1d-455c-4088-b440-a0eb1539d334",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 129,
      "title": "虎視眈々",
      "artist": "梅とら",
      "covers": 3,
@@ -10111,7 +10363,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "MORE",
      "artist": "",
      "covers": 3,
@@ -10130,86 +10382,7 @@
      "is_new": false
     },
     {
-     "rank": 127,
-     "title": "TEST ME",
-     "artist": "ちゃんみな",
-     "covers": 3,
-     "cover_video": "EBzl6q3fUUg",
-     "performers": [
-      [
-       "実Hitomi",
-       "EBzl6q3fUUg"
-      ],
-      [
-       "惑莉 HollyDesu",
-       "Y_XuvCuYIWQ"
-      ],
-      [
-       "烤糖",
-       "dQTjydfizZ4"
-      ]
-     ],
-     "last_rank": 127,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1866862252",
-     "spotify": "1chmVQLbEPT5890S0X55pe",
-     "bpm": 130,
-     "range": {
-      "low": 59,
-      "high": 74,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -2,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "tags": {
-      "mood": [
-       "danceable",
-       "party",
-       "energetic"
-      ],
-      "instrument": [
-       "electricguitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "ちゃんみな"
-      ],
-      "composer": [
-       "ちゃんみな",
-       "Ryosuke “Dr.R” Sakai"
-      ],
-      "arranger": [
-       "Ryosuke “Dr.R” Sakai"
-      ],
-      "producer": [
-       "ちゃんみな",
-       "Ryosuke “Dr.R” Sakai"
-      ],
-      "year": "2026",
-      "released": "2026-01-14",
-      "label": "NO LABEL MUSIC / Sony Music Labels Inc",
-      "album": "TEST ME - Single",
-      "isrc": "JPU902504960",
-      "copyright": "℗ 2026 NO LABEL MUSIC / Sony Music Labels Inc.",
-      "mb": "4c1b4825-4a0a-455f-b732-80670111a55e",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 127,
+     "rank": 129,
      "title": "百花繚乱",
      "artist": "幾田りら",
      "covers": 3,
@@ -10282,7 +10455,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "セレナーデ",
      "artist": "なとり",
      "covers": 3,
@@ -10355,7 +10528,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "ただ声一つ",
      "artist": "ロクデナシ",
      "covers": 3,
@@ -10431,7 +10604,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "星の消えた夜に",
      "artist": "Aimer",
      "covers": 3,
@@ -10501,7 +10674,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "The Story of Us",
      "artist": "milet",
      "covers": 3,
@@ -10573,7 +10746,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "少女A",
      "artist": "椎名もた",
      "covers": 3,
@@ -10642,7 +10815,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "跳樓機",
      "artist": "LBI利比",
      "covers": 3,
@@ -10703,7 +10876,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "小夜子",
      "artist": "みきとP",
      "covers": 3,
@@ -10779,7 +10952,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "ブレーメン",
      "artist": "ヨルシカ",
      "covers": 3,
@@ -10842,7 +11015,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "クリームソーダとシャンデリア",
      "artist": "",
      "covers": 3,
@@ -10865,7 +11038,7 @@
      "is_new": false
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "怪獣",
      "artist": "サカナクション",
      "covers": 3,
@@ -10935,7 +11108,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "夢と葉桜",
      "artist": "",
      "covers": 3,
@@ -10958,83 +11131,7 @@
      "is_new": false
     },
     {
-     "rank": 127,
-     "title": "星降る海",
-     "artist": "Aqu3ra, 超かぐや姫! & 月見ヤチヨ(cv.早見沙織)",
-     "covers": 3,
-     "cover_video": "4z6T-oGZ47s",
-     "performers": [
-      [
-       "Inori 秋月祁",
-       "4z6T-oGZ47s"
-      ],
-      [
-       "白月心宿shuku",
-       "4ll5RHF2KqY"
-      ],
-      [
-       "雨恩-あめ",
-       "LO-Hhil1hj4"
-      ]
-     ],
-     "last_rank": 127,
-     "is_new": false,
-     "genre": "Anime",
-     "apple": "jp/1869843665",
-     "spotify": "4sEn07Jaha1koyaFzplJB0",
-     "bpm": 101,
-     "range": {
-      "low": 64,
-      "high": 77,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "vhigh",
-       "key": 1,
-       "oct": -12
-      },
-      "fit": "f"
-     },
-     "tags": {
-      "genre": [
-       "Ballad"
-      ],
-      "mood": [
-       "danceable",
-       "party"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "Aqu3ra"
-      ],
-      "composer": [
-       "Aqu3ra"
-      ],
-      "arranger": [
-       "Aqu3ra"
-      ],
-      "year": "2026",
-      "released": "2026-01-23",
-      "label": "Cosmic Princess Kaguya!",
-      "album": "超かぐや姫!",
-      "isrc": "JPZ922509576",
-      "copyright": "℗ 2026 Cosmic Princess Kaguya!",
-      "mb": "15b3f61d-6070-4b5c-93e3-1a499a2eb289",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 127,
+     "rank": 129,
      "title": "夏霞",
      "artist": "あたらよ",
      "covers": 3,
@@ -11110,7 +11207,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "青のすみか",
      "artist": "キタニタツヤ",
      "covers": 3,
@@ -11190,7 +11287,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "あの夏が飽和する",
      "artist": "カンザキイオリ",
      "covers": 3,
@@ -11264,7 +11361,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "Soranji",
      "artist": "Mrs. GREEN APPLE",
      "covers": 3,
@@ -11348,7 +11445,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "星になる",
      "artist": "Islet",
      "covers": 3,
@@ -11407,7 +11504,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "不可幸力",
      "artist": "Vaundy",
      "covers": 3,
@@ -11475,7 +11572,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "畫地為牢",
      "artist": "",
      "covers": 3,
@@ -11498,7 +11595,7 @@
      "is_new": false
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "偽顔",
      "artist": "yama",
      "covers": 3,
@@ -11583,7 +11680,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "AIZO",
      "artist": "King Gnu",
      "covers": 3,
@@ -11660,7 +11757,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "Teeth",
      "artist": "5 Seconds of Summer",
      "covers": 3,
@@ -11743,7 +11840,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "大正浪漫",
      "artist": "YOASOBI",
      "covers": 3,
@@ -11826,7 +11923,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "アヤノの幸福理論",
      "artist": "じん",
      "covers": 3,
@@ -11894,7 +11991,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "Your Idol",
      "artist": "Saja boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee & KPop Demon Hunters Cast",
      "covers": 3,
@@ -11987,7 +12084,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "お呪い",
      "artist": "なきそ",
      "covers": 3,
@@ -12061,7 +12158,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "ハッピーシンセサイザ",
      "artist": "EasyPop",
      "covers": 3,
@@ -12134,7 +12231,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "THERE IS A REASON",
      "artist": "鈴木このみ",
      "covers": 3,
@@ -12208,7 +12305,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "ローリンガール",
      "artist": "wowaka",
      "covers": 3,
@@ -12277,7 +12374,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "Bad Apple!!",
      "artist": "",
      "covers": 3,
@@ -12300,7 +12397,7 @@
      "is_new": false
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "化け猫",
      "artist": "キタニタツヤ",
      "covers": 3,
@@ -12383,7 +12480,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "貴方の恋人になりたい",
      "artist": "チョーキューメイ",
      "covers": 3,
@@ -12447,7 +12544,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "惑星ループ",
      "artist": "ナユタン星人×Sou",
      "covers": 3,
@@ -12506,7 +12603,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "Soda Pop",
      "artist": "Saja boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee & KPop Demon Hunters Cast",
      "covers": 3,
@@ -12585,7 +12682,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "蜜月アン・ドゥ・トロワ",
      "artist": "",
      "covers": 3,
@@ -12608,7 +12705,7 @@
      "is_new": false
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "Eye",
      "artist": "Kanaria",
      "covers": 3,
@@ -12680,7 +12777,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "フクロウ~フクロウが知らせる客が来たと",
      "artist": "",
      "covers": 3,
@@ -12703,7 +12800,7 @@
      "is_new": false
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "Free",
      "artist": "Rumi, JINU, EJAE, Andrew Choi & KPop Demon Hunters Cast",
      "covers": 3,
@@ -12780,7 +12877,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "Shiotsuki",
      "artist": "",
      "covers": 3,
@@ -12795,7 +12892,7 @@
      "is_new": false
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "母系社會",
      "artist": "a-mei",
      "covers": 3,
@@ -12847,7 +12944,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "暮色迴響",
      "artist": "",
      "covers": 3,
@@ -12870,7 +12967,7 @@
      "is_new": false
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "How It’s Done",
      "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
      "covers": 3,
@@ -12965,7 +13062,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "メリーゴーランド",
      "artist": "優里",
      "covers": 3,
@@ -13039,7 +13136,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "サマータイムレコード",
      "artist": "じん",
      "covers": 3,
@@ -13114,7 +13211,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "ほろよい",
      "artist": "Sanghee",
      "covers": 3,
@@ -13175,7 +13272,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "好想愛這個世界啊",
      "artist": "華晨宇",
      "covers": 3,
@@ -13236,7 +13333,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "春日影",
      "artist": "MyGO!!!!!",
      "covers": 3,
@@ -13307,7 +13404,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "テトリス",
      "artist": "",
      "covers": 3,
@@ -13330,7 +13427,7 @@
      "is_new": false
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "行星",
      "artist": "理想混蛋",
      "covers": 3,
@@ -13405,7 +13502,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "Pretender",
      "artist": "Official鬍子男dism",
      "covers": 3,
@@ -13461,7 +13558,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "GETCHA!",
      "artist": "Giga & KIRA",
      "covers": 3,
@@ -13538,7 +13635,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "愛して愛して愛して",
      "artist": "きくお",
      "covers": 3,
@@ -13595,7 +13692,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "祝福",
      "artist": "YOASOBI",
      "covers": 3,
@@ -13667,7 +13764,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "在加納共和國離婚",
      "artist": "菲道爾 & DIOR 大穎",
      "covers": 3,
@@ -13724,7 +13821,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "Bling-Bang-Bang-Born",
      "artist": "Creepy Nuts",
      "covers": 3,
@@ -13797,7 +13894,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "踊",
      "artist": "Ado",
      "covers": 3,
@@ -13855,7 +13952,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "紅蓮華",
      "artist": "LiSA",
      "covers": 3,
@@ -13939,7 +14036,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "unravel",
      "artist": "TK from 凛として時雨",
      "covers": 3,
@@ -14000,7 +14097,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "「僕は...」",
      "artist": "あたらよ",
      "covers": 3,
@@ -14083,7 +14180,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "ロウワー",
      "artist": "ぬゆり",
      "covers": 3,
@@ -14158,7 +14255,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "Vtuber",
      "artist": "ILLIT",
      "covers": 3,
@@ -14173,7 +14270,7 @@
      "is_new": false
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "ギターと孤独と蒼い惑星",
      "artist": "結束バンド",
      "covers": 3,
@@ -14247,7 +14344,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "ボルテッカー",
      "artist": "DECO*27 & 初音ミク",
      "covers": 3,
@@ -14326,7 +14423,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "彼女は旅に出る",
      "artist": "Sana",
      "covers": 3,
@@ -14390,7 +14487,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "幽霊東京",
      "artist": "Ayase",
      "covers": 3,
@@ -14478,7 +14575,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "バレンタイン・キッス",
      "artist": "渡り廊下走り隊7",
      "covers": 3,
@@ -14547,7 +14644,7 @@
      }
     },
     {
-     "rank": 127,
+     "rank": 129,
      "title": "ラブカ?",
      "artist": "柊キライ",
      "covers": 3,
@@ -14615,9 +14712,9 @@
      }
     }
    ],
-   "period_key": "2026-12-13",
+   "period_key": "2026-12-14",
    "rank_change": "history",
-   "fetched_at": "2026-12-13T02:17:46+08:00",
+   "fetched_at": "2026-12-14T01:48:10+08:00",
    "stale": false
   },
   {
@@ -14627,10 +14724,89 @@
     "en": "Most Covered · Last 90 Days",
     "ja": "直近 90 日のカバー数"
    },
-   "period": "2026/09/15 ~ 2026/12/13",
+   "period": "2026/09/16 ~ 2026/12/14",
    "source_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
-   "videos": 223,
+   "videos": 225,
    "rows": [
+    {
+     "rank": 1,
+     "title": "TEST ME",
+     "artist": "ちゃんみな",
+     "covers": 3,
+     "cover_video": "iRvP8V2knrE",
+     "performers": [
+      [
+       "可可伊丹CocoEden",
+       "iRvP8V2knrE"
+      ],
+      [
+       "実Hitomi",
+       "EBzl6q3fUUg"
+      ],
+      [
+       "惑莉 HollyDesu",
+       "Y_XuvCuYIWQ"
+      ]
+     ],
+     "last_rank": 4,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1866862252",
+     "spotify": "1chmVQLbEPT5890S0X55pe",
+     "bpm": 130,
+     "range": {
+      "low": 59,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "tags": {
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "ちゃんみな"
+      ],
+      "composer": [
+       "ちゃんみな",
+       "Ryosuke “Dr.R” Sakai"
+      ],
+      "arranger": [
+       "Ryosuke “Dr.R” Sakai"
+      ],
+      "producer": [
+       "ちゃんみな",
+       "Ryosuke “Dr.R” Sakai"
+      ],
+      "year": "2026",
+      "released": "2026-01-14",
+      "label": "NO LABEL MUSIC / Sony Music Labels Inc",
+      "album": "TEST ME - Single",
+      "isrc": "JPU902504960",
+      "copyright": "℗ 2026 NO LABEL MUSIC / Sony Music Labels Inc.",
+      "mb": "4c1b4825-4a0a-455f-b732-80670111a55e",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
     {
      "rank": 1,
      "title": "JANE DOE",
@@ -14861,7 +15037,7 @@
      }
     },
     {
-     "rank": 4,
+     "rank": 5,
      "title": "magnet",
      "artist": "minato feat. 初音ミク、巡音ルカ",
      "covers": 2,
@@ -14911,7 +15087,7 @@
      }
     },
     {
-     "rank": 4,
+     "rank": 5,
      "title": "mosi mosi?",
      "artist": "楽音",
      "covers": 2,
@@ -14977,7 +15153,7 @@
      }
     },
     {
-     "rank": 4,
+     "rank": 5,
      "title": "24/7, 365",
      "artist": "elijah woods",
      "covers": 2,
@@ -15037,82 +15213,7 @@
      }
     },
     {
-     "rank": 4,
-     "title": "TEST ME",
-     "artist": "ちゃんみな",
-     "covers": 2,
-     "cover_video": "EBzl6q3fUUg",
-     "performers": [
-      [
-       "実Hitomi",
-       "EBzl6q3fUUg"
-      ],
-      [
-       "惑莉 HollyDesu",
-       "Y_XuvCuYIWQ"
-      ]
-     ],
-     "last_rank": 4,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1866862252",
-     "spotify": "1chmVQLbEPT5890S0X55pe",
-     "bpm": 130,
-     "range": {
-      "low": 59,
-      "high": 74,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -2,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "tags": {
-      "mood": [
-       "danceable",
-       "party",
-       "energetic"
-      ],
-      "instrument": [
-       "electricguitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "ちゃんみな"
-      ],
-      "composer": [
-       "ちゃんみな",
-       "Ryosuke “Dr.R” Sakai"
-      ],
-      "arranger": [
-       "Ryosuke “Dr.R” Sakai"
-      ],
-      "producer": [
-       "ちゃんみな",
-       "Ryosuke “Dr.R” Sakai"
-      ],
-      "year": "2026",
-      "released": "2026-01-14",
-      "label": "NO LABEL MUSIC / Sony Music Labels Inc",
-      "album": "TEST ME - Single",
-      "isrc": "JPU902504960",
-      "copyright": "℗ 2026 NO LABEL MUSIC / Sony Music Labels Inc.",
-      "mb": "4c1b4825-4a0a-455f-b732-80670111a55e",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 4,
+     "rank": 5,
      "title": "百花繚乱",
      "artist": "幾田りら",
      "covers": 2,
@@ -15181,7 +15282,7 @@
      }
     },
     {
-     "rank": 4,
+     "rank": 5,
      "title": "一二三",
      "artist": "Penthouse",
      "covers": 2,
@@ -15239,7 +15340,7 @@
      }
     },
     {
-     "rank": 4,
+     "rank": 5,
      "title": "唱",
      "artist": "Ado",
      "covers": 2,
@@ -15306,7 +15407,7 @@
      }
     },
     {
-     "rank": 4,
+     "rank": 5,
      "title": "I Really Want to Stay at Your House",
      "artist": "",
      "covers": 2,
@@ -15325,7 +15426,7 @@
      "is_new": false
     },
     {
-     "rank": 4,
+     "rank": 5,
      "title": "月が綺麗ねと言われたい!",
      "artist": "",
      "covers": 2,
@@ -15344,7 +15445,7 @@
      "is_new": false
     },
     {
-     "rank": 4,
+     "rank": 5,
      "title": "CH4NGE",
      "artist": "Giga",
      "covers": 2,
@@ -15406,7 +15507,7 @@
      }
     },
     {
-     "rank": 4,
+     "rank": 5,
      "title": "刺到整身軀",
      "artist": "",
      "covers": 2,
@@ -15423,6 +15524,74 @@
      ],
      "last_rank": 4,
      "is_new": false
+    },
+    {
+     "rank": 15,
+     "title": "星降る海",
+     "artist": "Aqu3ra, 超かぐや姫! & 月見ヤチヨ(cv.早見沙織)",
+     "covers": 1,
+     "cover_video": "6cCuY_dAfh0",
+     "performers": [
+      [
+       "神無月鹿比 Kannazuki Lubee",
+       "6cCuY_dAfh0"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Anime",
+     "apple": "jp/1869843665",
+     "spotify": "4sEn07Jaha1koyaFzplJB0",
+     "bpm": 101,
+     "range": {
+      "low": 64,
+      "high": 77,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "vhigh",
+       "key": 1,
+       "oct": -12
+      },
+      "fit": "f"
+     },
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "Aqu3ra"
+      ],
+      "composer": [
+       "Aqu3ra"
+      ],
+      "arranger": [
+       "Aqu3ra"
+      ],
+      "year": "2026",
+      "released": "2026-01-23",
+      "label": "Cosmic Princess Kaguya!",
+      "album": "超かぐや姫!",
+      "isrc": "JPZ922509576",
+      "copyright": "℗ 2026 Cosmic Princess Kaguya!",
+      "mb": "15b3f61d-6070-4b5c-93e3-1a499a2eb289",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
      "rank": 15,
@@ -15472,12 +15641,20 @@
       ]
      },
      "info": {
+      "lyricist": [
+       "cAnON."
+      ],
+      "composer": [
+       "澤野弘之"
+      ],
       "year": "2021",
       "released": "2021-04-25",
       "label": "Sony Music Labels Inc",
       "album": "Avid (feat. mizuki) - Single",
       "copyright": "℗ 2021 Sony Music Labels Inc.",
+      "mb": "90571170-c1c8-4ddc-ae0b-cb347bdd7ac7",
       "src": [
+       "mb",
        "apple"
       ]
      }
@@ -15568,8 +15745,81 @@
        "G-1ddKREGkQ"
       ]
      ],
+     "last_rank": 15,
+     "is_new": false
+    },
+    {
+     "rank": 15,
+     "title": "怪獣の花唄",
+     "artist": "Vaundy",
+     "covers": 1,
+     "cover_video": "x83I6OcBzbE",
+     "performers": [
+      [
+       "EE",
+       "x83I6OcBzbE"
+      ]
+     ],
      "last_rank": null,
-     "is_new": true
+     "is_new": true,
+     "kkbox": "P-DEF6WWhnTeOCytlD",
+     "genre": "Rock",
+     "apple": "jp/1706832137",
+     "spotify": "7dTW21YAJxnAOiUh7Rtu9S",
+     "bpm": 150,
+     "range": {
+      "low": 57,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "tags": {
+      "genre": [
+       "Alternative Rock",
+       "Indie Rock"
+      ],
+      "mood": [
+       "happy",
+       "aggressive",
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "bass",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "Vaundy"
+      ],
+      "composer": [
+       "Vaundy"
+      ],
+      "recording": [
+       "木村信章"
+      ],
+      "year": "2020",
+      "released": "2020-05-27",
+      "label": "SDR Inc",
+      "album": "strobo",
+      "isrc": "JPR652000112",
+      "copyright": "℗ 2020 SDR Inc.",
+      "mb": "ffa02d1d-455c-4088-b440-a0eb1539d334",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
      "rank": 15,
@@ -15708,8 +15958,8 @@
        "vztywps0dR8"
       ]
      ],
-     "last_rank": null,
-     "is_new": true,
+     "last_rank": 15,
+     "is_new": false,
      "genre": "Anime",
      "apple": "tw/1783644604",
      "spotify": "2kxfYfgPqiIQMjyCONnDaZ",
@@ -16138,6 +16388,21 @@
      ],
      "last_rank": 15,
      "is_new": false
+    },
+    {
+     "rank": 15,
+     "title": "ALWAYS BE",
+     "artist": "",
+     "covers": 1,
+     "cover_video": "RvFHUKBGj6g",
+     "performers": [
+      [
+       "星宮愛奈 Hoshimiya Aina",
+       "RvFHUKBGj6g"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true
     },
     {
      "rank": 15,
@@ -24030,142 +24295,11 @@
        "apple"
       ]
      }
-    },
-    {
-     "rank": 15,
-     "title": "I I I",
-     "artist": "宝鐘マリン & Kobo Kanaeru",
-     "covers": 1,
-     "cover_video": "P7XcNB2cE0g",
-     "performers": [
-      [
-       "格蘭妮亞吉比",
-       "P7XcNB2cE0g"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1740461039",
-     "spotify": "0p5JKxO0pVynWVcWm3lMiP",
-     "bpm": 134,
-     "range": {
-      "low": 59,
-      "high": 76,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -4,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "tags": {
-      "mood": [
-       "danceable",
-       "party"
-      ],
-      "instrument": [
-       "synthesizer"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "Sena Kiryuin"
-      ],
-      "composer": [
-       "Giga"
-      ],
-      "year": "2024",
-      "released": "2024-10-16",
-      "label": "COVER Corp",
-      "album": "I I I - Single",
-      "copyright": "℗ 2024 COVER Corp.",
-      "mb": "dafe1776-e873-4a8b-bd99-5be70c5099ff",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 15,
-     "title": "ただ君に晴れ",
-     "artist": "ヨルシカ",
-     "covers": 1,
-     "cover_video": "8V0hTGXXeG0",
-     "performers": [
-      [
-       "望夜 Night",
-       "8V0hTGXXeG0"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false,
-     "genre": "Rock",
-     "apple": "jp/1648876333",
-     "spotify": "3wJHCry960drNlAUGrJLmz",
-     "bpm": 140,
-     "range": {
-      "low": 64,
-      "high": 74,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": 1,
-       "oct": -12
-      },
-      "fit": "f"
-     },
-     "tags": {
-      "genre": [
-       "Pop Rock",
-       "Ballad"
-      ],
-      "mood": [
-       "party",
-       "energetic"
-      ],
-      "instrument": [
-       "drums",
-       "synthesizer",
-       "electricguitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "n-buna"
-      ],
-      "composer": [
-       "n-buna"
-      ],
-      "year": "2018",
-      "released": "2018-05-09",
-      "label": "U&R records",
-      "album": "負け犬にアンコールはいらない",
-      "copyright": "℗ 2018 U&R records",
-      "mb": "ec0c5278-0ee1-4ad6-80a1-c0204ba0b4d6",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
     }
    ],
-   "period_key": "2026-09-15_2026-12-13",
+   "period_key": "2026-09-16_2026-12-14",
    "rank_change": "history",
-   "fetched_at": "2026-12-13T02:17:46+08:00",
+   "fetched_at": "2026-12-14T01:48:10+08:00",
    "stale": false
   }
  ]
