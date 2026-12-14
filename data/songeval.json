@@ -7,6 +7,34 @@
   "track": "jp/1877125447",
   "v": 1
  },
+ "abracadabra|ladygaga": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.755,
+   3.449,
+   3.572,
+   3.507,
+   3.501
+  ],
+  "status": "ok",
+  "track": "tw/1792667005",
+  "v": 1
+ },
+ "actor|友成空": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.346,
+   4.116,
+   4.277,
+   4.057,
+   3.91
+  ],
+  "status": "ok",
+  "track": "jp/1779065010",
+  "v": 1
+ },
  "addicted|jisoo": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -21,6 +49,34 @@
   "track": "tw/6827293082",
   "v": 1
  },
+ "ahyeah|exid": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.367,
+   4.177,
+   4.374,
+   4.142,
+   4.245
+  ],
+  "status": "ok",
+  "track": "tw/982223884",
+  "v": 1
+ },
+ "allineedisyourlove|gx": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.314,
+   4.235,
+   4.203,
+   4.177,
+   4.181
+  ],
+  "status": "ok",
+  "track": "tw/6839979391",
+  "v": 1
+ },
  "alliwantforchristmasisyou|mariahcarey": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -33,6 +89,48 @@
   ],
   "status": "ok",
   "track": "tw/1480780254",
+  "v": 1
+ },
+ "alone|alanwalker": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.44,
+   4.315,
+   4.379,
+   4.272,
+   4.229
+  ],
+  "status": "ok",
+  "track": "tw/1445141168",
+  "v": 1
+ },
+ "am1100|hy": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.498,
+   4.194,
+   4.368,
+   4.126,
+   4.202
+  ],
+  "status": "ok",
+  "track": "jp/820247853",
+  "v": 1
+ },
+ "anhluônnhưvậy|braycậubảo": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.99,
+   3.694,
+   3.796,
+   3.704,
+   3.581
+  ],
+  "status": "ok",
+  "track": "tw/1709644197",
   "v": 1
  },
  "anhđãổnhơn|rptmck": {
@@ -77,6 +175,20 @@
   "track": "tw/1771105935",
   "v": 1
  },
+ "avid|sawanohiroyuki": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.28,
+   4.2,
+   4.268,
+   4.06,
+   4.009
+  ],
+  "status": "ok",
+  "track": "tw/1562122319",
+  "v": 1
+ },
  "awholenewworld|bradkaneleasalonga": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -89,6 +201,20 @@
   ],
   "status": "ok",
   "track": "tw/1440722284",
+  "v": 1
+ },
+ "awholenewworld|peabobryson": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.694,
+   3.654,
+   3.637,
+   3.58,
+   3.452
+  ],
+  "status": "ok",
+  "track": "tw/714526448",
   "v": 1
  },
  "baby|justinbieber": {
@@ -105,6 +231,48 @@
   "track": "tw/1440803930",
   "v": 1
  },
+ "badgirlgoodgirl|missa": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.341,
+   4.239,
+   4.246,
+   4.073,
+   4.103
+  ],
+  "status": "ok",
+  "track": "tw/1698413099",
+  "v": 1
+ },
+ "badromance|ladygaga": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.013,
+   3.75,
+   4.01,
+   3.872,
+   3.903
+  ],
+  "status": "ok",
+  "track": "tw/1476095084",
+  "v": 1
+ },
+ "badromance|ladygagacolbyodonis": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.013,
+   3.75,
+   4.01,
+   3.872,
+   3.903
+  ],
+  "status": "ok",
+  "track": "tw/1476095084",
+  "v": 1
+ },
  "bad|ateez": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -117,6 +285,34 @@
   ],
   "status": "ok",
   "track": "tw/6770401926",
+  "v": 1
+ },
+ "bang|egoist": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.323,
+   4.12,
+   4.232,
+   4.015,
+   4.077
+  ],
+  "status": "ok",
+  "track": "tw/1593580383",
+  "v": 1
+ },
+ "beautyandabeatfeatnickiminaj|justinbieber": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.597,
+   4.402,
+   4.591,
+   4.397,
+   4.342
+  ],
+  "status": "ok",
+  "track": "tw/1440805856",
   "v": 1
  },
  "beautyandabeat|justinbieber": {
@@ -133,6 +329,90 @@
   "track": "tw/1440805856",
   "v": 1
  },
+ "beautyandthebeast|celinedionpeabobryson": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.168,
+   3.936,
+   4.056,
+   3.953,
+   3.764
+  ],
+  "status": "ok",
+  "track": "tw/1440619007",
+  "v": 1
+ },
+ "bemyguest|azari": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.878,
+   3.467,
+   3.516,
+   3.511,
+   3.679
+  ],
+  "status": "ok",
+  "track": "tw/1867377162",
+  "v": 1
+ },
+ "billiejean|michaeljackson": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.888,
+   3.722,
+   3.776,
+   3.468,
+   3.576
+  ],
+  "status": "ok",
+  "track": "tw/310505605",
+  "v": 1
+ },
+ "blingbangbangborn|creepynuts": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.265,
+   4.079,
+   4.106,
+   4.015,
+   4.06
+  ],
+  "status": "ok",
+  "track": "jp/1720332181",
+  "v": 1
+ },
+ "bohemianrhapsody|queen": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.135,
+   4.077,
+   4.11,
+   3.994,
+   3.741
+  ],
+  "status": "ok",
+  "track": "tw/6781027645",
+  "v": 1
+ },
+ "bunnygirl|akasaki": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.217,
+   3.962,
+   3.926,
+   3.843,
+   3.924
+  ],
+  "status": "ok",
+  "track": "tw/1769165500",
+  "v": 1
+ },
  "butter|bts防彈少年團": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -145,6 +425,20 @@
   ],
   "status": "ok",
   "track": "tw/1627575769",
+  "v": 1
+ },
+ "bàinàykhôngđểđidiễn|anhtúatus": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.949,
+   3.789,
+   3.84,
+   3.634,
+   3.666
+  ],
+  "status": "ok",
+  "track": "tw/1650205346",
   "v": 1
  },
  "bướcquamùacôđơn|vũ": {
@@ -175,6 +469,20 @@
   "track": "tw/1444320162",
   "v": 1
  },
+ "canthelpfallinginlove|elvispresley": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.148,
+   3.9,
+   4.06,
+   3.828,
+   3.5
+  ],
+  "status": "ok",
+  "track": "tw/217635636",
+  "v": 1
+ },
  "ch4nge|giga": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -187,6 +495,34 @@
   ],
   "status": "ok",
   "track": "tw/1625063291",
+  "v": 1
+ },
+ "chandelier|sia": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.232,
+   3.923,
+   4.09,
+   3.938,
+   3.924
+  ],
+  "status": "ok",
+  "track": "tw/989874548",
+  "v": 1
+ },
+ "chkchkboom|straykids": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.083,
+   3.955,
+   3.902,
+   3.708,
+   3.83
+  ],
+  "status": "ok",
+  "track": "tw/1752739619",
   "v": 1
  },
  "choemgầnanhthêmchútnữa|hươngtràm": {
@@ -203,6 +539,34 @@
   "track": "tw/1839038852",
   "v": 1
  },
+ "choom|babymonster": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.159,
+   4.097,
+   4.223,
+   3.952,
+   3.948
+  ],
+  "status": "ok",
+  "track": "tw/6763988598",
+  "v": 1
+ },
+ "chếttrongem|thinhsuy": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.666,
+   3.531,
+   3.7,
+   3.549,
+   3.256
+  ],
+  "status": "ok",
+  "track": "tw/6780211731",
+  "v": 1
+ },
  "citrus|daice": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -215,6 +579,20 @@
   ],
   "status": "ok",
   "track": "jp/1535907002",
+  "v": 1
+ },
+ "complicated|avrillavigne": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.276,
+   4.25,
+   4.366,
+   4.265,
+   4.054
+  ],
+  "status": "ok",
+  "track": "tw/315025823",
   "v": 1
  },
  "cóaithươngemnhưanh|tóctiêntouliver": {
@@ -259,6 +637,34 @@
   "track": "jp/1404282100",
   "v": 1
  },
+ "dandan心魅かれてく|fieldofview": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.326,
+   4.232,
+   4.182,
+   4.148,
+   4.081
+  ],
+  "status": "ok",
+  "track": "jp/77295564",
+  "v": 1
+ },
+ "depends|xg": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.568,
+   4.341,
+   4.53,
+   4.332,
+   4.242
+  ],
+  "status": "ok",
+  "track": "tw/6820577562",
+  "v": 1
+ },
  "dididada|黃新皓": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -273,6 +679,62 @@
   "track": "tw/6836690318",
   "v": 1
  },
+ "dontlookbackinanger|oasis": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.125,
+   3.92,
+   4.157,
+   3.802,
+   3.791
+  ],
+  "status": "ok",
+  "track": "tw/895127014",
+  "v": 1
+ },
+ "drama|aespa": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.256,
+   4.038,
+   4.179,
+   3.965,
+   4.001
+  ],
+  "status": "ok",
+  "track": "tw/1715939931",
+  "v": 1
+ },
+ "drip|ateez": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.826,
+   3.495,
+   3.844,
+   3.564,
+   3.683
+  ],
+  "status": "ok",
+  "track": "tw/6819587772",
+  "v": 1
+ },
+ "duet|zicolilasikuta": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.227,
+   3.975,
+   4.099,
+   3.916,
+   4.061
+  ],
+  "status": "ok",
+  "track": "tw/1859542280",
+  "v": 1
+ },
  "dynamite|bts防彈少年團": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -285,6 +747,90 @@
   ],
   "status": "ok",
   "track": "tw/1596532400",
+  "v": 1
+ },
+ "episodex|ado": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.198,
+   3.922,
+   4.018,
+   4.009,
+   4.052
+  ],
+  "status": "ok",
+  "track": "jp/1781190972",
+  "v": 1
+ },
+ "error|niki": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.168,
+   3.916,
+   3.949,
+   3.809,
+   4.028
+  ],
+  "status": "ok",
+  "track": "tw/976473632",
+  "v": 1
+ },
+ "everlastingnightfeat初音ミク鏡音リンレン巡音ルカkaitomeikogumi神威がくぽ|ひとしずくpやま": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.387,
+   3.019,
+   3.221,
+   3.128,
+   3.143
+  ],
+  "status": "ok",
+  "track": "jp/980248405",
+  "v": 1
+ },
+ "everything|misia": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.274,
+   4.13,
+   4.148,
+   4.015,
+   3.822
+  ],
+  "status": "ok",
+  "track": "jp/1536002900",
+  "v": 1
+ },
+ "faded|alanwalker": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.384,
+   4.075,
+   4.238,
+   4.263,
+   4.118
+  ],
+  "status": "ok",
+  "track": "tw/1196294581",
+  "v": 1
+ },
+ "fakefacedancemusic|音田雅則": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.402,
+   4.283,
+   4.402,
+   4.109,
+   4.159
+  ],
+  "status": "ok",
+  "track": "tw/1693751401",
   "v": 1
  },
  "firstlove|宇多田ヒカル": {
@@ -315,6 +861,34 @@
   "track": "jp/1445055008",
   "v": 1
  },
+ "flos|rsounddesign": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.724,
+   3.235,
+   3.405,
+   3.584,
+   3.399
+  ],
+  "status": "ok",
+  "track": "tw/1435764968",
+  "v": 1
+ },
+ "focus|kira": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.007,
+   3.841,
+   3.997,
+   3.705,
+   3.792
+  ],
+  "status": "ok",
+  "track": "tw/1791495637",
+  "v": 1
+ },
  "gangnamstyle|psy泫雅": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -343,6 +917,20 @@
   "track": "tw/854915055",
   "v": 1
  },
+ "gentleman|psy泫雅": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.402,
+   3.161,
+   3.343,
+   3.312,
+   3.286
+  ],
+  "status": "ok",
+  "track": "tw/1445151352",
+  "v": 1
+ },
  "giiirip|bigbang": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -355,6 +943,34 @@
   ],
   "status": "ok",
   "track": "tw/6834436963",
+  "v": 1
+ },
+ "gimmegimme|八王子pgiga": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.961,
+   3.702,
+   3.623,
+   3.727,
+   3.749
+  ],
+  "status": "ok",
+  "track": "tw/1475739739",
+  "v": 1
+ },
+ "godknows|涼宮ハルヒ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.084,
+   3.828,
+   3.816,
+   3.729,
+   3.886
+  ],
+  "status": "ok",
+  "track": "jp/1880591395",
   "v": 1
  },
  "golden|huntrx": {
@@ -371,6 +987,20 @@
   "track": "jp/1820264150",
   "v": 1
  },
+ "golden|huntrxejaeaudreynunareiamikpopdemonhunterscast": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.239,
+   3.955,
+   4.024,
+   4.116,
+   3.809
+  ],
+  "status": "ok",
+  "track": "tw/1820264150",
+  "v": 1
+ },
  "golden|kpopdemonhunterscasthuntrxsajaboys": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -383,6 +1013,76 @@
   ],
   "status": "ok",
   "track": "tw/1820264150",
+  "v": 1
+ },
+ "goodbyebaby|missa": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.392,
+   4.312,
+   4.331,
+   4.252,
+   4.239
+  ],
+  "status": "ok",
+  "track": "tw/1698412716",
+  "v": 1
+ },
+ "handsup|2pm": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.246,
+   4.111,
+   4.048,
+   4.099,
+   4.076
+  ],
+  "status": "ok",
+  "track": "tw/1689323981",
+  "v": 1
+ },
+ "happyxmas|johnlennon": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.294,
+   4.138,
+   4.268,
+   3.963,
+   3.974
+  ],
+  "status": "ok",
+  "track": "tw/1527742022",
+  "v": 1
+ },
+ "heavyserenade|nmixx": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.636,
+   4.412,
+   4.562,
+   4.419,
+   4.394
+  ],
+  "status": "ok",
+  "track": "tw/1892154309",
+  "v": 1
+ },
+ "help|kobokanaeru": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.999,
+   3.942,
+   3.85,
+   3.684,
+   3.87
+  ],
+  "status": "ok",
+  "track": "jp/1734962392",
   "v": 1
  },
  "hongkong|theweeknd": {
@@ -399,6 +1099,20 @@
   "track": "tw/6829122414",
   "v": 1
  },
+ "idol|bts防彈少年團": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.566,
+   3.202,
+   3.602,
+   3.45,
+   3.379
+  ],
+  "status": "ok",
+  "track": "tw/1598730980",
+  "v": 1
+ },
  "idol|yoasobi": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -411,6 +1125,20 @@
   ],
   "status": "ok",
   "track": "tw/1688334537",
+  "v": 1
+ },
+ "iii|宝鐘マリンkobokanaeru": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.257,
+   3.904,
+   4.1,
+   3.802,
+   3.99
+  ],
+  "status": "ok",
+  "track": "jp/1740461039",
   "v": 1
  },
  "imgonnatoesa|soyeon": {
@@ -427,6 +1155,34 @@
   "track": "tw/6804744599",
   "v": 1
  },
+ "imyourtreasureboxあなたはマリンせんちょうをたからばこからみつけた|宝鐘マリン": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.508,
+   2.92,
+   3.208,
+   3.242,
+   3.337
+  ],
+  "status": "ok",
+  "track": "jp/1635276994",
+  "v": 1
+ },
+ "intheend|linkinpark": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.036,
+   3.761,
+   3.999,
+   3.833,
+   3.672
+  ],
+  "status": "ok",
+  "track": "tw/528437613",
+  "v": 1
+ },
  "irisout|米津玄師": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -439,6 +1195,62 @@
   ],
   "status": "ok",
   "track": "jp/1837658529",
+  "v": 1
+ },
+ "istill|milet": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.223,
+   4.055,
+   4.19,
+   4.059,
+   3.914
+  ],
+  "status": "ok",
+  "track": "tw/1790641200",
+  "v": 1
+ },
+ "itsme|illit": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.691,
+   3.608,
+   3.602,
+   3.582,
+   3.633
+  ],
+  "status": "ok",
+  "track": "tw/1887194026",
+  "v": 1
+ },
+ "itsmylife|bonjovi": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.91,
+   3.606,
+   3.847,
+   3.56,
+   3.773
+  ],
+  "status": "ok",
+  "track": "tw/1440677670",
+  "v": 1
+ },
+ "iwannayouwanna|rofmao": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.077,
+   3.731,
+   4.029,
+   3.821,
+   3.907
+  ],
+  "status": "ok",
+  "track": "jp/1615138532",
   "v": 1
  },
  "iwantitthatway|backstreetboys": {
@@ -455,6 +1267,20 @@
   "track": "tw/1795046351",
   "v": 1
  },
+ "iwontgiveup|jasonmraz": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.394,
+   4.087,
+   4.351,
+   4.1,
+   3.897
+  ],
+  "status": "ok",
+  "track": "tw/509536631",
+  "v": 1
+ },
  "janedoe|米津玄師hikaruutada": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -467,6 +1293,76 @@
   ],
   "status": "ok",
   "track": "tw/1840081736",
+  "v": 1
+ },
+ "janedoe|米津玄師宇多田ヒカル": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.118,
+   3.946,
+   3.89,
+   3.664,
+   3.795
+  ],
+  "status": "ok",
+  "track": "jp/1840081736",
+  "v": 1
+ },
+ "jumpingmachine|lbi利比": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.311,
+   4.299,
+   4.114,
+   4.177,
+   4.239
+  ],
+  "status": "ok",
+  "track": "tw/1819908788",
+  "v": 1
+ },
+ "justgivemeareason|pnk": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.363,
+   4.276,
+   4.343,
+   4.064,
+   4.037
+  ],
+  "status": "ok",
+  "track": "tw/545728187",
+  "v": 1
+ },
+ "keepbeingkind|emptyorio": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.865,
+   3.687,
+   3.731,
+   3.781,
+   3.479
+  ],
+  "status": "ok",
+  "track": "tw/1868290671",
+  "v": 1
+ },
+ "kickback|米津玄師": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.81,
+   3.355,
+   3.63,
+   3.544,
+   3.67
+  ],
+  "status": "ok",
+  "track": "tw/1653922188",
   "v": 1
  },
  "king|kanaria": {
@@ -483,6 +1379,34 @@
   "track": "jp/1541979921",
   "v": 1
  },
+ "k歌之王|陳奕迅": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.134,
+   4.166,
+   4.07,
+   4.171,
+   3.93
+  ],
+  "status": "ok",
+  "track": "tw/651456035",
+  "v": 1
+ },
+ "lalalalovesong|久保田利伸": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.01,
+   3.682,
+   3.797,
+   3.482,
+   3.683
+  ],
+  "status": "ok",
+  "track": "tw/1534588175",
+  "v": 1
+ },
  "lastchristmas|wham": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -495,6 +1419,20 @@
   ],
   "status": "ok",
   "track": "tw/282658482",
+  "v": 1
+ },
+ "legendsneverdie|leagueoflegendsmusicagainstthecurrent": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.323,
+   4.163,
+   4.232,
+   4.033,
+   3.96
+  ],
+  "status": "ok",
+  "track": "tw/1833078315",
   "v": 1
  },
  "lemon|米津玄師": {
@@ -511,6 +1449,48 @@
   "track": "tw/1537460612",
   "v": 1
  },
+ "lessthanalover|jennie": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.454,
+   4.183,
+   4.371,
+   4.157,
+   4.193
+  ],
+  "status": "ok",
+  "track": "tw/6793277028",
+  "v": 1
+ },
+ "letgo|bts防彈少年團": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.184,
+   3.947,
+   4.017,
+   4.029,
+   3.876
+  ],
+  "status": "ok",
+  "track": "tw/1361624322",
+  "v": 1
+ },
+ "letitbe|thebeatles": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.95,
+   3.728,
+   3.922,
+   3.658,
+   3.483
+  ],
+  "status": "ok",
+  "track": "tw/1441164738",
+  "v": 1
+ },
  "letitgo|idinamenzel": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -525,6 +1505,20 @@
   "track": "tw/1440618281",
   "v": 1
  },
+ "likejennie|jennie": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.974,
+   3.714,
+   3.85,
+   3.614,
+   3.881
+  ],
+  "status": "ok",
+  "track": "tw/1800281048",
+  "v": 1
+ },
  "loser|米津玄師": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -537,6 +1531,34 @@
   ],
   "status": "ok",
   "track": "tw/1537279545",
+  "v": 1
+ },
+ "loveisblind|codekunst": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.415,
+   4.387,
+   4.408,
+   4.168,
+   4.076
+  ],
+  "status": "ok",
+  "track": "tw/6841269754",
+  "v": 1
+ },
+ "loveit|bizzera": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.184,
+   3.899,
+   4.11,
+   3.952,
+   3.802
+  ],
+  "status": "ok",
+  "track": "tw/1678497902",
   "v": 1
  },
  "loversagain|exile": {
@@ -567,6 +1589,48 @@
   "track": "tw/1440670792",
   "v": 1
  },
+ "lulalalululala|鳴潮先約電台maggie麥吉": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.512,
+   4.375,
+   4.358,
+   4.312,
+   4.215
+  ],
+  "status": "ok",
+  "track": "tw/1816428367",
+  "v": 1
+ },
+ "lulu|mrsgreenapple": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.302,
+   4.318,
+   4.255,
+   4.015,
+   4.24
+  ],
+  "status": "ok",
+  "track": "jp/1867354081",
+  "v": 1
+ },
+ "lunasaymaybe|初星学園月村手毬": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.107,
+   3.713,
+   3.724,
+   3.744,
+   3.708
+  ],
+  "status": "ok",
+  "track": "jp/1744083898",
+  "v": 1
+ },
  "lạlùng|vũ": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -581,6 +1645,20 @@
   "track": "tw/1492254775",
   "v": 1
  },
+ "magnetic|illit": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.1,
+   3.935,
+   4.18,
+   3.996,
+   3.927
+  ],
+  "status": "ok",
+  "track": "tw/1734500896",
+  "v": 1
+ },
  "magnet|minatofeat初音ミク巡音ルカ": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -593,6 +1671,34 @@
   ],
   "status": "ok",
   "track": "jp/944116610",
+  "v": 1
+ },
+ "mechamecha|mechatua": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.761,
+   3.369,
+   3.448,
+   3.503,
+   3.42
+  ],
+  "status": "ok",
+  "track": "jp/1796350407",
+  "v": 1
+ },
+ "mela|緑黃色社會": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.294,
+   4.079,
+   4.214,
+   4.008,
+   4.087
+  ],
+  "status": "ok",
+  "track": "tw/1538137547",
   "v": 1
  },
  "mosimosi|楽音": {
@@ -637,6 +1743,48 @@
   "track": "tw/6820428730",
   "v": 1
  },
+ "nightdancer|imase": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.879,
+   3.64,
+   3.764,
+   3.65,
+   3.516
+  ],
+  "status": "ok",
+  "track": "tw/1692762654",
+  "v": 1
+ },
+ "nomorecry|陳勢安": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.392,
+   4.153,
+   4.235,
+   4.105,
+   3.999
+  ],
+  "status": "ok",
+  "track": "tw/6835785297",
+  "v": 1
+ },
+ "normal|bts防彈少年團": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.266,
+   4.195,
+   4.251,
+   4.043,
+   4.052
+  ],
+  "status": "ok",
+  "track": "tw/1885720624",
+  "v": 1
+ },
  "nothingsgonnachangemyloveforyou|方大同": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -651,6 +1799,76 @@
   "track": "tw/537029545",
   "v": 1
  },
+ "numbnumb|tak": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.044,
+   3.89,
+   3.692,
+   3.756,
+   3.649
+  ],
+  "status": "ok",
+  "track": "tw/6766820661",
+  "v": 1
+ },
+ "nămquađãlàmgì|noophướcthịnh": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.126,
+   3.978,
+   4.144,
+   3.924,
+   3.915
+  ],
+  "status": "ok",
+  "track": "tw/1794651706",
+  "v": 1
+ },
+ "penpineappleapplepen|ピコ太郎": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.055,
+   2.796,
+   3.048,
+   2.882,
+   3.029
+  ],
+  "status": "ok",
+  "track": "jp/1829873618",
+  "v": 1
+ },
+ "permissiontodance|bts防彈少年團": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.511,
+   4.339,
+   4.327,
+   4.359,
+   4.191
+  ],
+  "status": "ok",
+  "track": "jp/1577455973",
+  "v": 1
+ },
+ "pokerface|ladygaga": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.155,
+   3.952,
+   4.076,
+   3.933,
+   4.036
+  ],
+  "status": "ok",
+  "track": "tw/1444190482",
+  "v": 1
+ },
  "pokerface|ladygagacolbyodonis": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -663,6 +1881,76 @@
   ],
   "status": "ok",
   "track": "tw/1444190482",
+  "v": 1
+ },
+ "psycho|babymonster": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.5,
+   4.471,
+   4.506,
+   4.453,
+   4.456
+  ],
+  "status": "ok",
+  "track": "tw/1843248274",
+  "v": 1
+ },
+ "rose|hana": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.379,
+   4.164,
+   4.342,
+   4.131,
+   4.129
+  ],
+  "status": "ok",
+  "track": "tw/1803063210",
+  "v": 1
+ },
+ "rpg|sekainoowari": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.827,
+   3.546,
+   3.698,
+   3.425,
+   3.406
+  ],
+  "status": "ok",
+  "track": "jp/1550926491",
+  "v": 1
+ },
+ "rundevilrun|少女時代": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.464,
+   4.327,
+   4.326,
+   4.307,
+   4.164
+  ],
+  "status": "ok",
+  "track": "tw/854890817",
+  "v": 1
+ },
+ "ryusei|三代目jsoulbrothersfromexiletribe": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.279,
+   4.148,
+   4.261,
+   4.159,
+   4.13
+  ],
+  "status": "ok",
+  "track": "jp/1216120729",
   "v": 1
  },
  "sakihokorutokiomatsunowa|藝聲": {
@@ -693,6 +1981,48 @@
   "track": "jp/1889463686",
   "v": 1
  },
+ "santatellme|arianagrande": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.607,
+   4.45,
+   4.555,
+   4.352,
+   4.331
+  ],
+  "status": "ok",
+  "track": "tw/1444319982",
+  "v": 1
+ },
+ "sayonaramaybe|nomelonnolemon": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.488,
+   4.234,
+   4.392,
+   4.385,
+   4.323
+  ],
+  "status": "ok",
+  "track": "tw/1698047115",
+  "v": 1
+ },
+ "secretofmyheart|倉木麻衣": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.954,
+   3.757,
+   3.653,
+   3.676,
+   3.629
+  ],
+  "status": "ok",
+  "track": "tw/73795313",
+  "v": 1
+ },
  "shapeofyou|edsheeran": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -705,6 +2035,34 @@
   ],
   "status": "ok",
   "track": "tw/1193701392",
+  "v": 1
+ },
+ "somethingjustlikethis|thechainsmokerscoldplay": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.23,
+   4.092,
+   4.342,
+   4.092,
+   3.983
+  ],
+  "status": "ok",
+  "track": "tw/1207120448",
+  "v": 1
+ },
+ "songfor|rookiezispunkd": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.349,
+   4.192,
+   4.31,
+   4.126,
+   4.2
+  ],
+  "status": "ok",
+  "track": "tw/1539321793",
   "v": 1
  },
  "sorrysorry|superjunior": {
@@ -733,6 +2091,34 @@
   ],
   "status": "ok",
   "track": "tw/1890393511",
+  "v": 1
+ },
+ "standingnexttoyou|jungkook": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.341,
+   4.121,
+   4.299,
+   4.151,
+   4.0
+  ],
+  "status": "ok",
+  "track": "tw/1709554997",
+  "v": 1
+ },
+ "stay|thekidlaroijustinbieber": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.442,
+   4.281,
+   4.411,
+   4.211,
+   4.256
+  ],
+  "status": "ok",
+  "track": "tw/1574968888",
   "v": 1
  },
  "stay|倖田來未": {
@@ -791,6 +2177,34 @@
   "track": "tw/1868482073",
   "v": 1
  },
+ "tbh|qwer": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.345,
+   4.034,
+   4.018,
+   4.088,
+   4.064
+  ],
+  "status": "ok",
+  "track": "tw/1737366585",
+  "v": 1
+ },
+ "testme|chanmina": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.272,
+   3.935,
+   4.093,
+   4.021,
+   4.03
+  ],
+  "status": "ok",
+  "track": "tw/1866862252",
+  "v": 1
+ },
  "testme|ちゃんみな": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -819,6 +2233,62 @@
   "track": "tw/1443009608",
   "v": 1
  },
+ "theemperror|sasakureuk": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.677,
+   3.379,
+   3.393,
+   3.268,
+   3.402
+  ],
+  "status": "ok",
+  "track": "tw/1633648715",
+  "v": 1
+ },
+ "theeverlastingguiltycrown|egoist": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.227,
+   4.005,
+   4.036,
+   4.021,
+   4.07
+  ],
+  "status": "ok",
+  "track": "tw/1537442939",
+  "v": 1
+ },
+ "thestoryofus|milet": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.371,
+   4.024,
+   4.154,
+   3.967,
+   3.802
+  ],
+  "status": "ok",
+  "track": "tw/1863631485",
+  "v": 1
+ },
+ "tiamo|exile": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.149,
+   4.063,
+   4.121,
+   4.133,
+   3.957
+  ],
+  "status": "ok",
+  "track": "jp/341047975",
+  "v": 1
+ },
  "tokyobon|黃明志二宮芽生": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -831,6 +2301,76 @@
   ],
   "status": "ok",
   "track": "tw/1814787792",
+  "v": 1
+ },
+ "topoftheworld|carpenters": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.306,
+   4.231,
+   4.216,
+   3.982,
+   3.885
+  ],
+  "status": "ok",
+  "track": "tw/1413927863",
+  "v": 1
+ },
+ "touch|missa": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.39,
+   4.247,
+   4.313,
+   4.237,
+   4.262
+  ],
+  "status": "ok",
+  "track": "tw/1698411828",
+  "v": 1
+ },
+ "trainingseason|dualipa": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.543,
+   4.278,
+   4.46,
+   4.278,
+   4.23
+  ],
+  "status": "ok",
+  "track": "tw/1727526894",
+  "v": 1
+ },
+ "tsunami|サザンオールスターズ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.396,
+   4.218,
+   4.337,
+   4.056,
+   4.035
+  ],
+  "status": "ok",
+  "track": "jp/949250892",
+  "v": 1
+ },
+ "turbulence|ateez": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.355,
+   4.156,
+   4.185,
+   4.166,
+   4.076
+  ],
+  "status": "ok",
+  "track": "tw/1597704713",
   "v": 1
  },
  "tếtnàyconsẽvề|bùicôngnam": {
@@ -847,6 +2387,34 @@
   "track": "tw/1603833577",
   "v": 1
  },
+ "tếtổnrồi|bùicôngnamjunphạmhienthucđôngnhi": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.172,
+   4.006,
+   3.807,
+   3.764,
+   3.654
+  ],
+  "status": "ok",
+  "track": "tw/6815424128",
+  "v": 1
+ },
+ "unravel|tkfrom凛として時雨": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.182,
+   3.966,
+   4.042,
+   3.845,
+   3.98
+  ],
+  "status": "ok",
+  "track": "jp/1535535911",
+  "v": 1
+ },
  "updown|exid": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -859,6 +2427,118 @@
   ],
   "status": "ok",
   "track": "tw/913346311",
+  "v": 1
+ },
+ "virtualinsanity|jamiroquai": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.196,
+   4.042,
+   4.129,
+   3.928,
+   3.811
+  ],
+  "status": "ok",
+  "track": "tw/1479062292",
+  "v": 1
+ },
+ "virtualtolive|にじさんじ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.114,
+   3.869,
+   4.068,
+   3.766,
+   3.749
+  ],
+  "status": "ok",
+  "track": "jp/1486320016",
+  "v": 1
+ },
+ "voids|prettypatterns": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.131,
+   3.95,
+   3.985,
+   3.845,
+   3.864
+  ],
+  "status": "ok",
+  "track": "tw/1830306857",
+  "v": 1
+ },
+ "wda|aespa": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.842,
+   3.504,
+   3.799,
+   3.411,
+   3.638
+  ],
+  "status": "ok",
+  "track": "tw/1894805932",
+  "v": 1
+ },
+ "welcometomyworld|aespa": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.451,
+   4.095,
+   4.337,
+   4.286,
+   4.239
+  ],
+  "status": "ok",
+  "track": "tw/1890393510",
+  "v": 1
+ },
+ "whatmakesyoubeautiful|onedirection": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.464,
+   4.264,
+   4.358,
+   4.246,
+   4.232
+  ],
+  "status": "ok",
+  "track": "tw/482734113",
+  "v": 1
+ },
+ "whenyouregone|avrillavigne": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.495,
+   4.391,
+   4.539,
+   4.234,
+   4.351
+  ],
+  "status": "ok",
+  "track": "tw/268993517",
+  "v": 1
+ },
+ "xoayhèkháclạ|trúcnhânosadlinhcáobùicôngnam": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.503,
+   4.294,
+   4.362,
+   4.256,
+   4.345
+  ],
+  "status": "ok",
+  "track": "tw/1866665607",
   "v": 1
  },
  "yellow|coldplay": {
@@ -875,6 +2555,20 @@
   "track": "tw/695721392",
   "v": 1
  },
+ "yesterdayoncemore|carpenters": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.066,
+   3.822,
+   3.813,
+   3.615,
+   3.47
+  ],
+  "status": "ok",
+  "track": "tw/1413927532",
+  "v": 1
+ },
  "yes東京|ebidan": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -887,6 +2581,34 @@
   ],
   "status": "ok",
   "track": "jp/6793870938",
+  "v": 1
+ },
+ "youaremycrush|quânapnguyênjenda": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.497,
+   4.414,
+   4.351,
+   4.298,
+   4.389
+  ],
+  "status": "ok",
+  "track": "tw/1768317150",
+  "v": 1
+ },
+ "youreunderarrest|illit": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.15,
+   3.963,
+   4.071,
+   3.888,
+   3.909
+  ],
+  "status": "ok",
+  "track": "tw/6818511627",
   "v": 1
  },
  "zoo|disneyshakiramichaelgiacchino": {
@@ -917,6 +2639,48 @@
   "track": "jp/1528261916",
   "v": 1
  },
+ "うっせぇわ|ado": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.111,
+   3.766,
+   3.884,
+   3.832,
+   3.765
+  ],
+  "status": "ok",
+  "track": "jp/1535123742",
+  "v": 1
+ },
+ "おもかげ|miletaimer幾田りら": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.455,
+   4.234,
+   4.332,
+   4.285,
+   4.254
+  ],
+  "status": "ok",
+  "track": "jp/1598330658",
+  "v": 1
+ },
+ "からくりピエロ|40mpfeat初音ミク": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.249,
+   4.062,
+   4.106,
+   3.857,
+   3.849
+  ],
+  "status": "ok",
+  "track": "jp/1368260334",
+  "v": 1
+ },
  "さざんかの宿|大川栄策": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -929,6 +2693,20 @@
   ],
   "status": "ok",
   "track": "jp/103834101",
+  "v": 1
+ },
+ "さみしいひと|理芽": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.298,
+   4.089,
+   4.206,
+   4.074,
+   4.028
+  ],
+  "status": "ok",
+  "track": "jp/1688521735",
   "v": 1
  },
  "さよならエレジー|菅田将暉": {
@@ -945,6 +2723,20 @@
   "track": "jp/1538151144",
   "v": 1
  },
+ "さよーならまたいつかsayonara|米津玄師": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.583,
+   4.485,
+   4.497,
+   4.469,
+   4.336
+  ],
+  "status": "ok",
+  "track": "tw/1737134872",
+  "v": 1
+ },
  "しわあわせ|vaundy": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -957,6 +2749,34 @@
   ],
   "status": "ok",
   "track": "jp/1706829387",
+  "v": 1
+ },
+ "そばにいるね|青山黛瑪soulja": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.361,
+   4.044,
+   4.096,
+   4.0,
+   4.037
+  ],
+  "status": "ok",
+  "track": "tw/1445116547",
+  "v": 1
+ },
+ "ただ声一つ|ロクデナシ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.25,
+   3.972,
+   3.887,
+   4.005,
+   4.016
+  ],
+  "status": "ok",
+  "track": "jp/1599674592",
   "v": 1
  },
  "たぶん|yoasobi": {
@@ -987,6 +2807,62 @@
   "track": "jp/1440657322",
   "v": 1
  },
+ "とくべチュして|love": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.341,
+   4.066,
+   4.166,
+   4.136,
+   4.043
+  ],
+  "status": "ok",
+  "track": "jp/1794066813",
+  "v": 1
+ },
+ "とびら開けて|神田沙也加津田英佑": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.004,
+   3.787,
+   3.723,
+   3.735,
+   3.788
+  ],
+  "status": "ok",
+  "track": "jp/1753806121",
+  "v": 1
+ },
+ "どうして|高瀬統也": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.478,
+   4.272,
+   4.354,
+   4.165,
+   4.234
+  ],
+  "status": "ok",
+  "track": "jp/1605552326",
+  "v": 1
+ },
+ "はじまりはいつも雨|aska": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.135,
+   3.97,
+   4.123,
+   3.886,
+   3.717
+  ],
+  "status": "ok",
+  "track": "jp/77295537",
+  "v": 1
+ },
  "ひまわりの約束|秦基博": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -999,6 +2875,118 @@
   ],
   "status": "ok",
   "track": "jp/1440865459",
+  "v": 1
+ },
+ "ほんまやでなんでやねんしらんけど|モナキ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.134,
+   3.733,
+   3.995,
+   3.846,
+   3.856
+  ],
+  "status": "ok",
+  "track": "jp/1878548880",
+  "v": 1
+ },
+ "みだれ髪|美空ひばり": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.408,
+   3.239,
+   3.23,
+   3.144,
+   2.929
+  ],
+  "status": "ok",
+  "track": "jp/474114949",
+  "v": 1
+ },
+ "みちづれ|渡哲也": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.657,
+   3.464,
+   3.337,
+   3.343,
+   3.249
+  ],
+  "status": "ok",
+  "track": "tw/1676882337",
+  "v": 1
+ },
+ "もうどうなってもいいや|星街すいせい": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.161,
+   3.856,
+   3.805,
+   3.88,
+   3.749
+  ],
+  "status": "ok",
+  "track": "jp/1807029473",
+  "v": 1
+ },
+ "アイドル|yoasobi": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.964,
+   3.757,
+   3.959,
+   3.894,
+   3.688
+  ],
+  "status": "ok",
+  "track": "jp/1679278167",
+  "v": 1
+ },
+ "アスノヨゾラ哨戒班|orangestarfeatia": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.907,
+   3.623,
+   3.564,
+   3.778,
+   3.71
+  ],
+  "status": "ok",
+  "track": "jp/985156221",
+  "v": 1
+ },
+ "ウワサのあの子|紫今": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.245,
+   4.06,
+   4.127,
+   4.064,
+   4.024
+  ],
+  "status": "ok",
+  "track": "jp/1807477063",
+  "v": 1
+ },
+ "エンヴィーベイビー|kanaria": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.12,
+   3.942,
+   4.029,
+   3.904,
+   3.882
+  ],
+  "status": "ok",
+  "track": "jp/1554407037",
   "v": 1
  },
  "ガチ夢中|超特急": {
@@ -1015,6 +3003,62 @@
   "track": "jp/1891924257",
   "v": 1
  },
+ "キャットラビング|香椎モイミ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.896,
+   3.576,
+   3.549,
+   3.561,
+   3.565
+  ],
+  "status": "ok",
+  "track": "jp/1688513108",
+  "v": 1
+ },
+ "キリヱ|てにをは": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.473,
+   3.298,
+   3.486,
+   3.293,
+   3.456
+  ],
+  "status": "ok",
+  "track": "jp/1764262669",
+  "v": 1
+ },
+ "クリスマスイブ|優里": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.425,
+   4.413,
+   4.461,
+   4.168,
+   4.157
+  ],
+  "status": "ok",
+  "track": "jp/1677500594",
+  "v": 1
+ },
+ "クリスマスキャロルの頃には|稲垣潤一": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.011,
+   3.874,
+   3.828,
+   3.828,
+   3.771
+  ],
+  "status": "ok",
+  "track": "jp/1440757242",
+  "v": 1
+ },
  "クリスマスソング|backnumber": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1027,6 +3071,34 @@
   ],
   "status": "ok",
   "track": "jp/1451577755",
+  "v": 1
+ },
+ "ゲシュタルト|花譜": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.202,
+   4.087,
+   4.218,
+   4.083,
+   4.205
+  ],
+  "status": "ok",
+  "track": "jp/1747225955",
+  "v": 1
+ },
+ "サイレントイヴ|辛島美登里": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.924,
+   4.012,
+   3.738,
+   3.722,
+   3.57
+  ],
+  "status": "ok",
+  "track": "jp/1267716347",
   "v": 1
  },
  "サウダージ|ポルノグラフィティ": {
@@ -1043,6 +3115,34 @@
   "track": "jp/1538303081",
   "v": 1
  },
+ "ザッツ超常|mlk": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.242,
+   4.071,
+   4.091,
+   4.14,
+   4.073
+  ],
+  "status": "ok",
+  "track": "jp/6824399888",
+  "v": 1
+ },
+ "ザムザ|てにをは": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.303,
+   3.989,
+   4.076,
+   4.093,
+   4.088
+  ],
+  "status": "ok",
+  "track": "jp/1681228886",
+  "v": 1
+ },
  "シャルル|バルーン": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1055,6 +3155,34 @@
   ],
   "status": "ok",
   "track": "jp/1271271759",
+  "v": 1
+ },
+ "シャンティ|wotaku": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.637,
+   3.292,
+   3.404,
+   3.422,
+   3.414
+  ],
+  "status": "ok",
+  "track": "jp/1585735600",
+  "v": 1
+ },
+ "シルエット|kanaboon": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.542,
+   4.207,
+   4.458,
+   4.305,
+   4.168
+  ],
+  "status": "ok",
+  "track": "jp/1538157315",
   "v": 1
  },
  "シングルベッド|シャ乱q": {
@@ -1071,6 +3199,48 @@
   "track": "jp/1536896544",
   "v": 1
  },
+ "ジャックポットサッドガール|syudou": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.583,
+   3.483,
+   3.581,
+   3.43,
+   3.309
+  ],
+  "status": "ok",
+  "track": "jp/1838981493",
+  "v": 1
+ },
+ "スパークル|radwimps": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.318,
+   4.142,
+   4.22,
+   3.954,
+   3.936
+  ],
+  "status": "ok",
+  "track": "tw/1434005924",
+  "v": 1
+ },
+ "セプテンバーさん|aimer": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.375,
+   4.097,
+   4.235,
+   4.046,
+   4.148
+  ],
+  "status": "ok",
+  "track": "jp/1538258771",
+  "v": 1
+ },
  "セレナーデ|なとり": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1083,6 +3253,20 @@
   ],
   "status": "ok",
   "track": "jp/1858168846",
+  "v": 1
+ },
+ "ソワレ|星街すいせい": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.204,
+   4.003,
+   4.259,
+   4.034,
+   4.049
+  ],
+  "status": "ok",
+  "track": "jp/1665044886",
   "v": 1
  },
  "タッチ|岩崎良美": {
@@ -1099,6 +3283,118 @@
   "track": "jp/963626798",
   "v": 1
  },
+ "ダーリン|mrsgreenapple": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.18,
+   4.106,
+   4.112,
+   4.007,
+   3.851
+  ],
+  "status": "ok",
+  "track": "jp/1790599512",
+  "v": 1
+ },
+ "チェリー|スピッツ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.216,
+   4.091,
+   4.088,
+   3.861,
+   3.956
+  ],
+  "status": "ok",
+  "track": "jp/1440747285",
+  "v": 1
+ },
+ "チェリーポップ|deco27": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.866,
+   3.799,
+   3.679,
+   3.79,
+   3.844
+  ],
+  "status": "ok",
+  "track": "jp/1822895966",
+  "v": 1
+ },
+ "テキトーリョク|葛葉": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.833,
+   3.482,
+   3.506,
+   3.495,
+   3.486
+  ],
+  "status": "ok",
+  "track": "jp/6784356619",
+  "v": 1
+ },
+ "ドライフラワー|優里": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.384,
+   4.345,
+   4.447,
+   4.305,
+   4.275
+  ],
+  "status": "ok",
+  "track": "jp/1534620183",
+  "v": 1
+ },
+ "ハッピーシンセサイザ|easypopfeat巡音ルカgumi": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.01,
+   3.892,
+   3.734,
+   3.872,
+   3.709
+  ],
+  "status": "ok",
+  "track": "jp/1011665843",
+  "v": 1
+ },
+ "ヒバナ|deco27": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.114,
+   3.754,
+   3.978,
+   3.807,
+   3.92
+  ],
+  "status": "ok",
+  "track": "jp/1801477850",
+  "v": 1
+ },
+ "ヒロイン|backnumber": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.201,
+   4.079,
+   4.111,
+   4.017,
+   3.901
+  ],
+  "status": "ok",
+  "track": "jp/1451566361",
+  "v": 1
+ },
  "ビビデバ|星街すいせい": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1111,6 +3407,48 @@
   ],
   "status": "ok",
   "track": "jp/1737099644",
+  "v": 1
+ },
+ "ピースサイン|米津玄師": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.357,
+   4.153,
+   4.156,
+   4.009,
+   4.064
+  ],
+  "status": "ok",
+  "track": "jp/1537458310",
+  "v": 1
+ },
+ "ファンサ|honeyworks": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.232,
+   4.075,
+   4.157,
+   4.159,
+   4.133
+  ],
+  "status": "ok",
+  "track": "jp/1494664821",
+  "v": 1
+ },
+ "フォニイ|ツミキ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.46,
+   3.203,
+   3.283,
+   3.367,
+   3.263
+  ],
+  "status": "ok",
+  "track": "jp/1688513140",
   "v": 1
  },
  "ブラザービート|snowman": {
@@ -1127,6 +3465,20 @@
   "track": "jp/1804833231",
   "v": 1
  },
+ "ブラッディグルービー|chronoir": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.272,
+   4.039,
+   3.975,
+   3.935,
+   4.024
+  ],
+  "status": "ok",
+  "track": "jp/1658696551",
+  "v": 1
+ },
  "ブリキノダンス|日向電工": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1141,6 +3493,90 @@
   "track": "jp/1801632799",
   "v": 1
  },
+ "ブルーバード|いきものがかり": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.191,
+   3.932,
+   4.086,
+   3.919,
+   3.997
+  ],
+  "status": "ok",
+  "track": "jp/1536263347",
+  "v": 1
+ },
+ "ブレインロット|東京真中": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.807,
+   3.593,
+   3.794,
+   3.501,
+   3.711
+  ],
+  "status": "ok",
+  "track": "jp/1875880766",
+  "v": 1
+ },
+ "ブレーメン|ヨルシカ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.369,
+   4.236,
+   4.326,
+   4.192,
+   4.306
+  ],
+  "status": "ok",
+  "track": "jp/1674468254",
+  "v": 1
+ },
+ "プロポーズ|なとり": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.428,
+   4.346,
+   4.253,
+   4.256,
+   4.177
+  ],
+  "status": "ok",
+  "track": "jp/1815738585",
+  "v": 1
+ },
+ "プロポーズ|内緒のピアス": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.09,
+   3.807,
+   3.919,
+   3.785,
+   3.779
+  ],
+  "status": "ok",
+  "track": "jp/1705536695",
+  "v": 1
+ },
+ "ホールニューワールド|石井一孝麻生かほ里": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.238,
+   4.087,
+   4.288,
+   4.033,
+   3.923
+  ],
+  "status": "ok",
+  "track": "jp/1436998419",
+  "v": 1
+ },
  "マリーゴールド|あいみょん": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1153,6 +3589,20 @@
   ],
   "status": "ok",
   "track": "jp/1402042897",
+  "v": 1
+ },
+ "ミッドナイト魯肉飯|veno": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.1,
+   3.981,
+   4.0,
+   3.912,
+   3.999
+  ],
+  "status": "ok",
+  "track": "jp/1716831159",
   "v": 1
  },
  "モニタリング|deco27": {
@@ -1197,6 +3647,48 @@
   "track": "jp/6819964890",
   "v": 1
  },
+ "ラヴィ|すりぃ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.752,
+   3.414,
+   3.598,
+   3.535,
+   3.593
+  ],
+  "status": "ok",
+  "track": "jp/1737374705",
+  "v": 1
+ },
+ "ラヴイズオーヴァー|欧陽菲菲": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.802,
+   3.744,
+   3.539,
+   3.601,
+   3.323
+  ],
+  "status": "ok",
+  "track": "jp/1445129117",
+  "v": 1
+ },
+ "ルーマー|ポリスピカデリー": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.314,
+   4.133,
+   4.179,
+   4.218,
+   4.151
+  ],
+  "status": "ok",
+  "track": "jp/1492852448",
+  "v": 1
+ },
  "レクイエム|kanariafeat星街すいせい": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1209,6 +3701,48 @@
   ],
   "status": "ok",
   "track": "jp/1682387288",
+  "v": 1
+ },
+ "ロキ|みきとp": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.126,
+   3.838,
+   3.981,
+   3.76,
+   3.899
+  ],
+  "status": "ok",
+  "track": "jp/1648875851",
+  "v": 1
+ },
+ "ロキ|みきとpfeat鏡音リン": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.984,
+   3.712,
+   3.529,
+   3.725,
+   3.673
+  ],
+  "status": "ok",
+  "track": "jp/1597711849",
+  "v": 1
+ },
+ "ロストワンの号哭|nerufeat鏡音リン": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.603,
+   3.394,
+   3.318,
+   3.435,
+   3.378
+  ],
+  "status": "ok",
+  "track": "jp/1333438584",
   "v": 1
  },
  "ロミオとシンデレラ|doriko": {
@@ -1267,6 +3801,20 @@
   "track": "jp/1887443952",
   "v": 1
  },
+ "一半一半|topbarryindecompany": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.103,
+   3.974,
+   4.116,
+   3.919,
+   3.917
+  ],
+  "status": "ok",
+  "track": "tw/1864847118",
+  "v": 1
+ },
  "一旦ステイtonight|不破湊": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1279,6 +3827,118 @@
   ],
   "status": "ok",
   "track": "jp/1761782371",
+  "v": 1
+ },
+ "一萬零一次沉溺|李佳薇": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.3,
+   4.135,
+   4.096,
+   4.127,
+   4.089
+  ],
+  "status": "ok",
+  "track": "tw/6831316011",
+  "v": 1
+ },
+ "一見鍾情|翁立友林琇琪": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.642,
+   3.393,
+   3.328,
+   3.361,
+   3.336
+  ],
+  "status": "ok",
+  "track": "tw/6830057735",
+  "v": 1
+ },
+ "一起老去|薛凱琪": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.265,
+   4.11,
+   4.132,
+   4.078,
+   4.004
+  ],
+  "status": "ok",
+  "track": "tw/922444377",
+  "v": 1
+ },
+ "一輪の花|highandmightycolor": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.202,
+   3.955,
+   4.082,
+   3.748,
+   3.771
+  ],
+  "status": "ok",
+  "track": "jp/1537233480",
+  "v": 1
+ },
+ "三時のキス|ロクデナシ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.511,
+   4.381,
+   4.363,
+   4.186,
+   4.167
+  ],
+  "status": "ok",
+  "track": "jp/1572215361",
+  "v": 1
+ },
+ "上水的花|蕭煌奇": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.323,
+   4.215,
+   4.254,
+   4.11,
+   4.117
+  ],
+  "status": "ok",
+  "track": "tw/870361601",
+  "v": 1
+ },
+ "下一站天后|twins": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.2,
+   4.223,
+   4.208,
+   4.077,
+   3.914
+  ],
+  "status": "ok",
+  "track": "tw/1061503473",
+  "v": 1
+ },
+ "不埒な喝采|ポリスピカデリー": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.017,
+   3.849,
+   3.895,
+   3.864,
+   3.805
+  ],
+  "status": "ok",
+  "track": "jp/1688512535",
   "v": 1
  },
  "不情之請|amei張惠妹": {
@@ -1309,6 +3969,34 @@
   "track": "tw/1806088704",
   "v": 1
  },
+ "不系舟|braska": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.537,
+   4.415,
+   4.496,
+   4.383,
+   4.322
+  ],
+  "status": "ok",
+  "track": "jp/1662069581",
+  "v": 1
+ },
+ "不要救我|徐暐翔vashhsu閻奕格": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.299,
+   3.945,
+   3.985,
+   3.925,
+   3.95
+  ],
+  "status": "ok",
+  "track": "tw/6781186062",
+  "v": 1
+ },
  "世界が終るまでは|wands": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1321,6 +4009,62 @@
   ],
   "status": "ok",
   "track": "jp/75471729",
+  "v": 1
+ },
+ "世界中の誰よりきっと|中山美穂wands": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.512,
+   4.374,
+   4.429,
+   4.371,
+   4.304
+  ],
+  "status": "ok",
+  "track": "tw/1533778505",
+  "v": 1
+ },
+ "丸ノ内サディスティック|椎名林檎": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.174,
+   4.05,
+   4.131,
+   3.927,
+   4.103
+  ],
+  "status": "ok",
+  "track": "jp/1384341683",
+  "v": 1
+ },
+ "二時間だけのバカンス|宇多田ヒカル": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.172,
+   3.949,
+   4.02,
+   4.059,
+   3.948
+  ],
+  "status": "ok",
+  "track": "jp/1428767883",
+  "v": 1
+ },
+ "人生いろいろ|島倉千代子": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.857,
+   3.68,
+   3.566,
+   3.493,
+   3.526
+  ],
+  "status": "ok",
+  "track": "jp/103823282",
   "v": 1
  },
  "人生的歌|黃乙玲": {
@@ -1337,6 +4081,76 @@
   "track": "tw/1445875932",
   "v": 1
  },
+ "伊的身邊已經有別人2023|許富凱血肉果汁機": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.753,
+   3.45,
+   3.497,
+   3.353,
+   3.415
+  ],
+  "status": "ok",
+  "track": "tw/1691657373",
+  "v": 1
+ },
+ "何日君再來|鄧麗君": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.132,
+   3.827,
+   3.687,
+   3.652,
+   3.499
+  ],
+  "status": "ok",
+  "track": "tw/6778375501",
+  "v": 1
+ },
+ "作陣彼一暝|阿吉仔": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.486,
+   3.366,
+   3.077,
+   3.169,
+   3.374
+  ],
+  "status": "ok",
+  "track": "tw/1754576706",
+  "v": 1
+ },
+ "你是不是有點動心|吳卓源": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.215,
+   4.154,
+   4.222,
+   3.833,
+   3.849
+  ],
+  "status": "ok",
+  "track": "tw/1800791057",
+  "v": 1
+ },
+ "你的香水味|周星杰": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.693,
+   3.569,
+   3.374,
+   3.428,
+   3.408
+  ],
+  "status": "ok",
+  "track": "tw/6817718972",
+  "v": 1
+ },
  "你講的話|江蕙": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1349,6 +4163,76 @@
   ],
   "status": "ok",
   "track": "tw/1620985176",
+  "v": 1
+ },
+ "倒帶|蔡依林": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.211,
+   3.945,
+   4.062,
+   3.909,
+   3.931
+  ],
+  "status": "ok",
+  "track": "tw/556949926",
+  "v": 1
+ },
+ "做你的格|玖壹壹": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.143,
+   3.949,
+   4.039,
+   3.947,
+   4.02
+  ],
+  "status": "ok",
+  "track": "tw/1775889910",
+  "v": 1
+ },
+ "傷心酒店|施文彬江蕙": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.78,
+   3.604,
+   3.7,
+   3.649,
+   3.583
+  ],
+  "status": "ok",
+  "track": "tw/926174356",
+  "v": 1
+ },
+ "僕が死のうと思ったのは|中島美嘉": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.316,
+   4.282,
+   4.239,
+   4.171,
+   4.109
+  ],
+  "status": "ok",
+  "track": "jp/1535552050",
+  "v": 1
+ },
+ "兄弟船|鳥羽一郎": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.568,
+   3.421,
+   3.41,
+   3.238,
+   3.187
+  ],
+  "status": "ok",
+  "track": "jp/552248097",
   "v": 1
  },
  "光輝歲月|beyond": {
@@ -1365,6 +4249,48 @@
   "track": "tw/1464504134",
   "v": 1
  },
+ "兩個人的故事|mckaylah": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.306,
+   4.045,
+   4.15,
+   4.109,
+   4.055
+  ],
+  "status": "ok",
+  "track": "tw/6833400015",
+  "v": 1
+ },
+ "六等星|ざらめ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.203,
+   4.056,
+   4.043,
+   4.09,
+   4.046
+  ],
+  "status": "ok",
+  "track": "jp/1754900277",
+  "v": 1
+ },
+ "別回頭|pamajor": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.428,
+   4.246,
+   4.226,
+   4.383,
+   4.163
+  ],
+  "status": "ok",
+  "track": "tw/1876281769",
+  "v": 1
+ },
  "北の旅人|石原裕次郎": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1377,6 +4303,48 @@
   ],
   "status": "ok",
   "track": "jp/1848183223",
+  "v": 1
+ },
+ "北の流れ星|岩本公水": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.026,
+   3.518,
+   3.589,
+   3.52,
+   3.425
+  ],
+  "status": "ok",
+  "track": "jp/6794208341",
+  "v": 1
+ },
+ "北国の春|千昌夫": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.916,
+   3.707,
+   3.641,
+   3.618,
+   3.52
+  ],
+  "status": "ok",
+  "track": "jp/276449309",
+  "v": 1
+ },
+ "北酒場|細川たかし": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.33,
+   4.129,
+   4.172,
+   4.082,
+   3.975
+  ],
+  "status": "ok",
+  "track": "jp/103900931",
   "v": 1
  },
  "千年戲|袁小迪": {
@@ -1421,6 +4389,20 @@
   "track": "jp/860461642",
   "v": 1
  },
+ "千鳥|ヨルシカ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.549,
+   4.414,
+   4.548,
+   4.452,
+   4.422
+  ],
+  "status": "ok",
+  "track": "jp/1876728685",
+  "v": 1
+ },
  "友情歲月|鄭伊健": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1447,6 +4429,76 @@
   ],
   "status": "ok",
   "track": "jp/1638049033",
+  "v": 1
+ },
+ "可是你知道嗎|jocelyn940": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.583,
+   4.491,
+   4.564,
+   4.264,
+   4.259
+  ],
+  "status": "ok",
+  "track": "tw/1814304707",
+  "v": 1
+ },
+ "可遇不可求|艾辰": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.481,
+   4.411,
+   4.408,
+   4.269,
+   4.316
+  ],
+  "status": "ok",
+  "track": "tw/1795434990",
+  "v": 1
+ },
+ "告狀|胡66": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.458,
+   4.297,
+   4.345,
+   4.283,
+   4.206
+  ],
+  "status": "ok",
+  "track": "tw/6776629685",
+  "v": 1
+ },
+ "命に嫌われている|カンザキイオリ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.16,
+   4.097,
+   3.979,
+   3.92,
+   3.956
+  ],
+  "status": "ok",
+  "track": "jp/1688512736",
+  "v": 1
+ },
+ "命運的演歌|謝宜君柯俊傑": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.97,
+   3.64,
+   3.588,
+   3.768,
+   3.569
+  ],
+  "status": "ok",
+  "track": "tw/6823510891",
   "v": 1
  },
  "咱到遮就為止|黃奇斌": {
@@ -1477,6 +4529,20 @@
   "track": "jp/6810611701",
   "v": 1
  },
+ "唯一|告五人": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.169,
+   4.138,
+   4.192,
+   4.007,
+   4.049
+  ],
+  "status": "ok",
+  "track": "tw/1544722556",
+  "v": 1
+ },
  "唱|ado": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1505,6 +4571,34 @@
   "track": "tw/908972123",
   "v": 1
  },
+ "喜歡妳|beyond": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.127,
+   3.731,
+   3.84,
+   3.755,
+   3.523
+  ],
+  "status": "ok",
+  "track": "tw/1464504124",
+  "v": 1
+ },
+ "喝采|ちあきなおみ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.162,
+   3.842,
+   3.842,
+   3.808,
+   3.556
+  ],
+  "status": "ok",
+  "track": "jp/1747456068",
+  "v": 1
+ },
  "在這裡等你|告五人": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1517,6 +4611,34 @@
   ],
   "status": "ok",
   "track": "tw/6807312396",
+  "v": 1
+ },
+ "声をきかせて|bigbang": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.049,
+   3.885,
+   3.987,
+   3.844,
+   3.786
+  ],
+  "status": "ok",
+  "track": "jp/1445118460",
+  "v": 1
+ },
+ "壱雫空|mygo": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.191,
+   4.044,
+   3.964,
+   3.999,
+   4.044
+  ],
+  "status": "ok",
+  "track": "tw/1777382324",
   "v": 1
  },
  "夜に駆ける|yoasobi": {
@@ -1533,6 +4655,62 @@
   "track": "tw/1490256995",
   "v": 1
  },
+ "夜の女王の狼たち|未来古代楽団": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.369,
+   4.28,
+   4.218,
+   4.205,
+   4.087
+  ],
+  "status": "ok",
+  "track": "jp/6810389192",
+  "v": 1
+ },
+ "夜玫瑰|謝宜君": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.026,
+   3.796,
+   3.892,
+   3.647,
+   3.773
+  ],
+  "status": "ok",
+  "track": "tw/6823510889",
+  "v": 1
+ },
+ "夢をかなえてドラえもん|mao": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.581,
+   4.423,
+   4.583,
+   4.471,
+   4.373
+  ],
+  "status": "ok",
+  "track": "jp/938553963",
+  "v": 1
+ },
+ "夢中的情話|江蕙": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.018,
+   3.871,
+   3.713,
+   3.569,
+   3.497
+  ],
+  "status": "ok",
+  "track": "tw/1444575653",
+  "v": 1
+ },
  "夢中的情話|江蕙阿杜": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1545,6 +4723,48 @@
   ],
   "status": "ok",
   "track": "tw/1444575653",
+  "v": 1
+ },
+ "夢醒時分|陳淑樺": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.812,
+   3.625,
+   3.651,
+   3.671,
+   3.556
+  ],
+  "status": "ok",
+  "track": "tw/1046470325",
+  "v": 1
+ },
+ "大阪しぐれ|都はるみ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.303,
+   3.083,
+   3.028,
+   2.999,
+   3.021
+  ],
+  "status": "ok",
+  "track": "jp/1438593072",
+  "v": 1
+ },
+ "天ノ弱|164featgumi": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.824,
+   3.56,
+   3.598,
+   3.389,
+   3.511
+  ],
+  "status": "ok",
+  "track": "jp/975208079",
   "v": 1
  },
  "天后|陳勢安": {
@@ -1575,6 +4795,20 @@
   "track": "jp/1862900054",
   "v": 1
  },
+ "天行九歌|霍尊": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.049,
+   4.029,
+   4.015,
+   3.902,
+   3.719
+  ],
+  "status": "ok",
+  "track": "tw/6763186864",
+  "v": 1
+ },
  "太陽與地球|盧廣仲": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1587,6 +4821,34 @@
   ],
   "status": "ok",
   "track": "tw/1839368232",
+  "v": 1
+ },
+ "失眠信|言承旭": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.166,
+   3.986,
+   3.939,
+   3.864,
+   3.725
+  ],
+  "status": "ok",
+  "track": "tw/6838707914",
+  "v": 1
+ },
+ "奏|スキマスイッチ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.538,
+   4.506,
+   4.559,
+   4.485,
+   4.356
+  ],
+  "status": "ok",
+  "track": "jp/1445037956",
   "v": 1
  },
  "她已不再是那個女孩|dior大穎": {
@@ -1631,6 +4893,34 @@
   "track": "tw/532911544",
   "v": 1
  },
+ "好心分手|盧巧音": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.121,
+   4.027,
+   4.009,
+   3.977,
+   3.739
+  ],
+  "status": "ok",
+  "track": "tw/532911544",
+  "v": 1
+ },
+ "如果可以|韋禮安": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.128,
+   4.076,
+   4.054,
+   4.085,
+   3.928
+  ],
+  "status": "ok",
+  "track": "tw/1592498330",
+  "v": 1
+ },
  "季候風|王菲": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1643,6 +4933,62 @@
   ],
   "status": "ok",
   "track": "tw/1463501764",
+  "v": 1
+ },
+ "安奈|甲斐バンド": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.154,
+   4.034,
+   3.866,
+   4.041,
+   3.801
+  ],
+  "status": "ok",
+  "track": "jp/253333908",
+  "v": 1
+ },
+ "完美|宇宙人": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.145,
+   4.108,
+   3.972,
+   3.849,
+   3.85
+  ],
+  "status": "ok",
+  "track": "tw/6809423967",
+  "v": 1
+ },
+ "寂寞的愛|丁姵均": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.247,
+   4.194,
+   4.066,
+   4.148,
+   3.94
+  ],
+  "status": "ok",
+  "track": "tw/6821889857",
+  "v": 1
+ },
+ "寄り酔い|和ぬか": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.349,
+   4.069,
+   4.267,
+   4.163,
+   3.997
+  ],
+  "status": "ok",
+  "track": "jp/1625053470",
   "v": 1
  },
  "富士山下|陳奕迅": {
@@ -1673,6 +5019,62 @@
   "track": "tw/1655821308",
   "v": 1
  },
+ "小さな恋のうた|mongol800": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.899,
+   3.557,
+   3.426,
+   3.483,
+   3.541
+  ],
+  "status": "ok",
+  "track": "jp/273169347",
+  "v": 1
+ },
+ "小喋日和|fantasticyouth": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.12,
+   3.866,
+   4.009,
+   3.809,
+   3.985
+  ],
+  "status": "ok",
+  "track": "jp/1618155350",
+  "v": 1
+ },
+ "小夜子|みきとp": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.131,
+   3.668,
+   3.807,
+   3.675,
+   3.797
+  ],
+  "status": "ok",
+  "track": "tw/980989352",
+  "v": 1
+ },
+ "少女a|椎名もた": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.538,
+   3.233,
+   3.425,
+   3.399,
+   3.417
+  ],
+  "status": "ok",
+  "track": "jp/1589119763",
+  "v": 1
+ },
  "少女レイ|みきとp": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1699,6 +5101,20 @@
   ],
   "status": "ok",
   "track": "jp/1408577702",
+  "v": 1
+ },
+ "居酒屋|五木ひろし木の実ナナ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.766,
+   3.659,
+   3.581,
+   3.414,
+   3.186
+  ],
+  "status": "ok",
+  "track": "jp/409023500",
   "v": 1
  },
  "島嶼天光|滅火器": {
@@ -1729,6 +5145,112 @@
   "track": "jp/280271444",
   "v": 1
  },
+ "幸福在歌唱|alin": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.305,
+   4.154,
+   4.043,
+   4.036,
+   4.026
+  ],
+  "status": "ok",
+  "track": "tw/1861431711",
+  "v": 1
+ },
+ "彩色復活券|黃齡": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.039,
+   3.704,
+   3.654,
+   3.908,
+   3.747
+  ],
+  "status": "ok",
+  "track": "tw/1786926032",
+  "v": 1
+ },
+ "心予報|eve": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.043,
+   3.836,
+   3.878,
+   3.821,
+   3.945
+  ],
+  "status": "ok",
+  "track": "jp/1495748563",
+  "v": 1
+ },
+ "心做し|蝶々p": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.909,
+   3.541,
+   3.746,
+   3.689,
+   3.686
+  ],
+  "status": "ok",
+  "track": "jp/1521399728",
+  "v": 1
+ },
+ "心愛的阮叫你第一名|吳柔靜": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "reason": "no_preview",
+  "status": "none",
+  "track": "tw/6819242815",
+  "v": 1
+ },
+ "心月辭何所往|鳴潮先約電台蘇詩丁": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.183,
+   4.163,
+   4.176,
+   4.003,
+   4.004
+  ],
+  "status": "ok",
+  "track": "tw/6812959105",
+  "v": 1
+ },
+ "心花開|李千娜": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.391,
+   4.158,
+   4.273,
+   4.186,
+   4.178
+  ],
+  "status": "ok",
+  "track": "tw/1442431589",
+  "v": 1
+ },
+ "心裡有針|蕭煌奇": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.777,
+   3.612,
+   3.594,
+   3.552,
+   3.432
+  ],
+  "status": "ok",
+  "track": "tw/1492392346",
+  "v": 1
+ },
  "必巡|曾瑋中": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1741,6 +5263,62 @@
   ],
   "status": "ok",
   "track": "tw/1632587457",
+  "v": 1
+ },
+ "思念佗位寄|周星杰": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.217,
+   4.073,
+   4.03,
+   3.968,
+   3.677
+  ],
+  "status": "ok",
+  "track": "tw/6817718973",
+  "v": 1
+ },
+ "怪我太貪心|楊不乖": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.405,
+   4.283,
+   4.258,
+   4.194,
+   4.262
+  ],
+  "status": "ok",
+  "track": "tw/1886148162",
+  "v": 1
+ },
+ "怪物|yoasobi": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.24,
+   4.012,
+   3.922,
+   4.079,
+   4.028
+  ],
+  "status": "ok",
+  "track": "tw/1544083979",
+  "v": 1
+ },
+ "怪獣|サカナクション": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.889,
+   3.634,
+   3.879,
+   3.625,
+   3.642
+  ],
+  "status": "ok",
+  "track": "jp/1795905600",
   "v": 1
  },
  "怪獣の花唄|vaundy": {
@@ -1757,6 +5335,20 @@
   "track": "jp/1706832137",
   "v": 1
  },
+ "恋するフォーチュンクッキー|akb48": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.265,
+   3.997,
+   4.069,
+   3.892,
+   4.01
+  ],
+  "status": "ok",
+  "track": "jp/793025506",
+  "v": 1
+ },
  "恋人がサンタクロース|松任谷由実": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1769,6 +5361,62 @@
   ],
   "status": "ok",
   "track": "jp/1436009955",
+  "v": 1
+ },
+ "恋人ごっこ|マカロニえんぴつ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.153,
+   4.016,
+   3.987,
+   3.916,
+   4.024
+  ],
+  "status": "ok",
+  "track": "jp/1496731154",
+  "v": 1
+ },
+ "恋愛裁判|40mpfeat初音ミク": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.115,
+   3.688,
+   3.827,
+   3.617,
+   3.771
+  ],
+  "status": "ok",
+  "track": "jp/944116584",
+  "v": 1
+ },
+ "想和你看五月的晚霞|陳華": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.675,
+   4.634,
+   4.655,
+   4.611,
+   4.499
+  ],
+  "status": "ok",
+  "track": "tw/1810572087",
+  "v": 1
+ },
+ "愛が生まれた日|藤谷美和子大内義昭": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.108,
+   3.966,
+   3.9,
+   3.96,
+   3.782
+  ],
+  "status": "ok",
+  "track": "jp/1712831431",
   "v": 1
  },
  "愛のかたまり|kinkikids": {
@@ -1785,6 +5433,20 @@
   "track": "jp/1810382629",
   "v": 1
  },
+ "愛你|王心凌": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.172,
+   3.802,
+   4.091,
+   3.91,
+   3.905
+  ],
+  "status": "ok",
+  "track": "tw/1708557590",
+  "v": 1
+ },
  "愛你的燈塔|李明洋芝芯": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1797,6 +5459,20 @@
   ],
   "status": "ok",
   "track": "tw/6817715052",
+  "v": 1
+ },
+ "愛到才知痛|黃乙玲": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.806,
+   3.602,
+   3.486,
+   3.615,
+   3.398
+  ],
+  "status": "ok",
+  "track": "tw/717098523",
   "v": 1
  },
  "愛到無命不知驚|王識賢": {
@@ -1813,6 +5489,188 @@
   "track": "tw/1851115080",
   "v": 1
  },
+ "愛包ダンスホール|himehina": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.091,
+   3.831,
+   3.889,
+   3.881,
+   3.86
+  ],
+  "status": "ok",
+  "track": "jp/1717719417",
+  "v": 1
+ },
+ "愛情你比我想的閣較偉大|茄子蛋": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.79,
+   3.597,
+   3.34,
+   3.346,
+   3.406
+  ],
+  "status": "ok",
+  "track": "tw/1726977153",
+  "v": 1
+ },
+ "愛情的大壞蛋|美秀集團": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.772,
+   3.563,
+   3.387,
+   3.429,
+   3.379
+  ],
+  "status": "ok",
+  "track": "tw/1770003012",
+  "v": 1
+ },
+ "愛情限時批|伍佰萬芳": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.833,
+   3.552,
+   3.525,
+   3.576,
+   3.58
+  ],
+  "status": "ok",
+  "track": "tw/379810345",
+  "v": 1
+ },
+ "愛火山的人|徐暐翔vashhsu": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.297,
+   4.246,
+   4.089,
+   4.073,
+   3.921
+  ],
+  "status": "ok",
+  "track": "tw/6781236744",
+  "v": 1
+ },
+ "愛燦燦|美空ひばり": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.753,
+   3.636,
+   3.479,
+   3.519,
+   3.451
+  ],
+  "status": "ok",
+  "track": "jp/1502696662",
+  "v": 1
+ },
+ "愛甲心無留|謝宜君": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.992,
+   3.771,
+   3.702,
+   3.708,
+   3.801
+  ],
+  "status": "ok",
+  "track": "tw/6823510890",
+  "v": 1
+ },
+ "愛與痛的邊緣|王菲": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.854,
+   3.645,
+   3.536,
+   3.657,
+   3.347
+  ],
+  "status": "ok",
+  "track": "tw/1477799567",
+  "v": 1
+ },
+ "愛言葉iv|deco27": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.319,
+   3.975,
+   3.921,
+   4.099,
+   4.018
+  ],
+  "status": "ok",
+  "track": "jp/1624476862",
+  "v": 1
+ },
+ "愛請問怎麼走|alin": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.271,
+   4.298,
+   4.257,
+   4.229,
+   4.012
+  ],
+  "status": "ok",
+  "track": "tw/930758244",
+  "v": 1
+ },
+ "愛錯|王力宏": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.163,
+   4.167,
+   4.19,
+   3.971,
+   3.962
+  ],
+  "status": "ok",
+  "track": "tw/1429430104",
+  "v": 1
+ },
+ "慢冷|梁靜茹": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.407,
+   4.213,
+   4.137,
+   4.121,
+   4.079
+  ],
+  "status": "ok",
+  "track": "tw/1462400556",
+  "v": 1
+ },
+ "我不難過|孫燕姿": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.381,
+   4.322,
+   4.341,
+   4.167,
+   4.148
+  ],
+  "status": "ok",
+  "track": "tw/255921025",
+  "v": 1
+ },
  "我以為我們會結婚|dior大穎": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1825,6 +5683,34 @@
   ],
   "status": "ok",
   "track": "tw/6836350827",
+  "v": 1
+ },
+ "我又不是女超人|孫盛希": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.098,
+   3.962,
+   4.03,
+   3.798,
+   3.863
+  ],
+  "status": "ok",
+  "track": "tw/1440113121",
+  "v": 1
+ },
+ "我喜歡你|芒果醬mangojump": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.253,
+   4.129,
+   4.203,
+   4.263,
+   3.991
+  ],
+  "status": "ok",
+  "track": "tw/1721470242",
   "v": 1
  },
  "我年輕過|劉德華": {
@@ -1841,6 +5727,20 @@
   "track": "tw/6832932027",
   "v": 1
  },
+ "我愛你一句話|蕭秉治xiaobingchih": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.253,
+   3.936,
+   4.016,
+   3.945,
+   3.858
+  ],
+  "status": "ok",
+  "track": "tw/6819227477",
+  "v": 1
+ },
  "我懷念的|孫燕姿": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1853,6 +5753,34 @@
   ],
   "status": "ok",
   "track": "tw/905226305",
+  "v": 1
+ },
+ "我是真的愛上你|王傑": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.539,
+   4.423,
+   4.294,
+   4.205,
+   4.177
+  ],
+  "status": "ok",
+  "track": "tw/543849961",
+  "v": 1
+ },
+ "我無嫁你無娶|丁姵均曾瑋中": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.974,
+   3.861,
+   3.83,
+   3.812,
+   3.631
+  ],
+  "status": "ok",
+  "track": "tw/6821889858",
   "v": 1
  },
  "我甘願重新愛過|洋蔥": {
@@ -1897,6 +5825,90 @@
   "track": "tw/6807777976",
   "v": 1
  },
+ "打上花火|daoko米津玄師": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.41,
+   4.247,
+   4.302,
+   4.227,
+   4.202
+  ],
+  "status": "ok",
+  "track": "jp/1263790415",
+  "v": 1
+ },
+ "打上花火|米津玄師": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.37,
+   4.131,
+   4.321,
+   4.077,
+   3.956
+  ],
+  "status": "ok",
+  "track": "tw/1538275670",
+  "v": 1
+ },
+ "抜錨|ナナホシ管弦楽団": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.186,
+   3.834,
+   3.904,
+   3.893,
+   3.807
+  ],
+  "status": "ok",
+  "track": "jp/1593988227",
+  "v": 1
+ },
+ "抜錨|ナナホシ管弦楽団feat巡音ルカ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.186,
+   3.834,
+   3.904,
+   3.893,
+   3.807
+  ],
+  "status": "ok",
+  "track": "jp/1593988227",
+  "v": 1
+ },
+ "掰掰|持修": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.379,
+   4.12,
+   4.201,
+   4.085,
+   4.001
+  ],
+  "status": "ok",
+  "track": "tw/1784887066",
+  "v": 1
+ },
+ "摯友|alin": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.266,
+   4.247,
+   4.214,
+   4.167,
+   4.01
+  ],
+  "status": "ok",
+  "track": "tw/1616484709",
+  "v": 1
+ },
  "擱淺|周杰倫": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1909,6 +5921,76 @@
   ],
   "status": "ok",
   "track": "tw/536115199",
+  "v": 1
+ },
+ "敢愛敢做|林子祥": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.948,
+   3.602,
+   3.597,
+   3.574,
+   3.442
+  ],
+  "status": "ok",
+  "track": "tw/1078537845",
+  "v": 1
+ },
+ "新時代|ado": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.084,
+   3.901,
+   4.042,
+   4.016,
+   4.076
+  ],
+  "status": "ok",
+  "track": "jp/1626392364",
+  "v": 1
+ },
+ "旅人へ|まつり": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.447,
+   4.252,
+   4.365,
+   4.324,
+   4.109
+  ],
+  "status": "ok",
+  "track": "jp/1723506574",
+  "v": 1
+ },
+ "星の消えた夜に|aimer": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.453,
+   4.285,
+   4.334,
+   4.106,
+   4.146
+  ],
+  "status": "ok",
+  "track": "jp/1536126606",
+  "v": 1
+ },
+ "星降る海|aqu3ra超かぐや姫月見ヤチヨ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.684,
+   4.556,
+   4.672,
+   4.507,
+   4.537
+  ],
+  "status": "ok",
+  "track": "jp/1869843665",
   "v": 1
  },
  "時の流れに身をまかせ|テレサテン": {
@@ -1939,6 +6021,118 @@
   "track": "tw/375431240",
   "v": 1
  },
+ "晴天|周杰倫": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.255,
+   3.957,
+   4.024,
+   3.745,
+   3.843
+  ],
+  "status": "ok",
+  "track": "tw/535824738",
+  "v": 1
+ },
+ "暗裡著迷|劉德華": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.36,
+   3.301,
+   2.899,
+   3.135,
+   2.794
+  ],
+  "status": "ok",
+  "track": "tw/892674692",
+  "v": 1
+ },
+ "月半小夜曲|李克勤": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.625,
+   3.238,
+   3.26,
+   3.259,
+   3.238
+  ],
+  "status": "ok",
+  "track": "tw/1443304352",
+  "v": 1
+ },
+ "未来へ|kiroro": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.253,
+   4.153,
+   4.274,
+   4.081,
+   4.032
+  ],
+  "status": "ok",
+  "track": "jp/119849978",
+  "v": 1
+ },
+ "本と彗星|mrsgreenapple": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.505,
+   4.114,
+   4.348,
+   4.216,
+   4.004
+  ],
+  "status": "ok",
+  "track": "jp/6808173138",
+  "v": 1
+ },
+ "来世で会おう|さユり": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.351,
+   4.188,
+   4.371,
+   4.096,
+   4.116
+  ],
+  "status": "ok",
+  "track": "jp/1536017194",
+  "v": 1
+ },
+ "梔子花的約定|林三七": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.31,
+   4.22,
+   4.182,
+   4.125,
+   3.992
+  ],
+  "status": "ok",
+  "track": "tw/1722193520",
+  "v": 1
+ },
+ "棉照被|許富凱": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.389,
+   4.178,
+   4.173,
+   4.078,
+   4.014
+  ],
+  "status": "ok",
+  "track": "tw/1052983973",
+  "v": 1
+ },
  "棠棣賦|五月天阿信": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -1951,6 +6145,20 @@
   ],
   "status": "ok",
   "track": "tw/6835489318",
+  "v": 1
+ },
+ "極速|鄭伊健": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.422,
+   3.196,
+   3.316,
+   3.345,
+   3.209
+  ],
+  "status": "ok",
+  "track": "tw/345895772",
   "v": 1
  },
  "欲落未落|dior大穎": {
@@ -1979,6 +6187,20 @@
   ],
   "status": "ok",
   "track": "jp/1549545978",
+  "v": 1
+ },
+ "每天愛你多一些|張學友": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.049,
+   3.925,
+   3.875,
+   3.789,
+   3.833
+  ],
+  "status": "ok",
+  "track": "tw/1444116580",
   "v": 1
  },
  "水平線|backnumber": {
@@ -2023,6 +6245,34 @@
   "track": "jp/1838960470",
   "v": 1
  },
+ "活著viva|謝霆鋒": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.579,
+   3.31,
+   3.424,
+   3.381,
+   3.485
+  ],
+  "status": "ok",
+  "track": "tw/543764956",
+  "v": 1
+ },
+ "浪子回頭|茄子蛋": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.078,
+   3.849,
+   3.849,
+   3.892,
+   3.798
+  ],
+  "status": "ok",
+  "track": "tw/1726978526",
+  "v": 1
+ },
  "浪流連|茄子蛋": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -2065,6 +6315,20 @@
   "track": "tw/375431427",
   "v": 1
  },
+ "海嶼你|馬也crabbitcole先生": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.231,
+   4.062,
+   4.057,
+   3.866,
+   3.913
+  ],
+  "status": "ok",
+  "track": "tw/1692508528",
+  "v": 1
+ },
  "海嶼你|马也crabbitcole先生": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -2077,6 +6341,20 @@
   ],
   "status": "ok",
   "track": "tw/1692508528",
+  "v": 1
+ },
+ "海市蜃樓|李瑨瑤": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.322,
+   4.062,
+   4.205,
+   4.025,
+   4.049
+  ],
+  "status": "ok",
+  "track": "tw/1591618307",
   "v": 1
  },
  "海闊天空|beyond": {
@@ -2093,6 +6371,20 @@
   "track": "tw/201575679",
   "v": 1
  },
+ "海鳴り|katawara": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.883,
+   3.807,
+   3.805,
+   3.732,
+   3.637
+  ],
+  "status": "ok",
+  "track": "tw/6803469575",
+  "v": 1
+ },
  "淚橋|伍佰": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -2105,6 +6397,90 @@
   ],
   "status": "ok",
   "track": "tw/808110752",
+  "v": 1
+ },
+ "深い森|doasinfinity": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.351,
+   4.032,
+   4.338,
+   3.973,
+   4.027
+  ],
+  "status": "ok",
+  "track": "tw/75621413",
+  "v": 1
+ },
+ "深昏睡|春野": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.682,
+   3.371,
+   3.53,
+   3.554,
+   3.198
+  ],
+  "status": "ok",
+  "track": "tw/1335309746",
+  "v": 1
+ },
+ "湖泊|薛之謙": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.119,
+   4.057,
+   4.008,
+   3.706,
+   3.724
+  ],
+  "status": "ok",
+  "track": "tw/1877017793",
+  "v": 1
+ },
+ "漫夜|澪rei": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.471,
+   4.438,
+   4.391,
+   4.329,
+   4.275
+  ],
+  "status": "ok",
+  "track": "tw/1719594575",
+  "v": 1
+ },
+ "灰色と青|米津玄師": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.326,
+   4.191,
+   4.282,
+   4.142,
+   4.111
+  ],
+  "status": "ok",
+  "track": "jp/1538275671",
+  "v": 1
+ },
+ "灰色軌跡|beyond": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.306,
+   2.976,
+   3.102,
+   2.832,
+   3.116
+  ],
+  "status": "ok",
+  "track": "tw/1440803866",
   "v": 1
  },
  "点描の唄|mrsgreenapple": {
@@ -2135,6 +6511,20 @@
   "track": "tw/6831654396",
   "v": 1
  },
+ "無字的情批|黃乙玲": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.922,
+   3.688,
+   3.555,
+   3.662,
+   3.524
+  ],
+  "status": "ok",
+  "track": "tw/650710716",
+  "v": 1
+ },
  "無緣的情話|袁小迪麗小花": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -2147,6 +6537,20 @@
   ],
   "status": "ok",
   "track": "tw/6831654397",
+  "v": 1
+ },
+ "無言處|丁噹": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.237,
+   4.163,
+   4.142,
+   3.995,
+   4.014
+  ],
+  "status": "ok",
+  "track": "tw/6838182060",
   "v": 1
  },
  "無賴|鄭中基": {
@@ -2163,6 +6567,48 @@
   "track": "tw/924531378",
   "v": 1
  },
+ "無間道|劉德華": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.823,
+   3.636,
+   3.37,
+   3.58,
+   3.414
+  ],
+  "status": "ok",
+  "track": "tw/892674683",
+  "v": 1
+ },
+ "燕子|徐佳瑩": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.037,
+   3.843,
+   3.952,
+   3.789,
+   3.673
+  ],
+  "status": "ok",
+  "track": "tw/6835774183",
+  "v": 1
+ },
+ "牽做伙|李明洋": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.795,
+   3.618,
+   3.333,
+   3.418,
+   3.568
+  ],
+  "status": "ok",
+  "track": "tw/6817714885",
+  "v": 1
+ },
  "牽掛|曾沛慈": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -2175,6 +6621,34 @@
   ],
   "status": "ok",
   "track": "tw/6823562187",
+  "v": 1
+ },
+ "甘心替代你|鄭伊健": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.062,
+   3.961,
+   4.125,
+   3.961,
+   3.763
+  ],
+  "status": "ok",
+  "track": "tw/471953473",
+  "v": 1
+ },
+ "生まれてはじめて|神田沙也加松たか子": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.52,
+   3.502,
+   3.48,
+   3.315,
+   3.386
+  ],
+  "status": "ok",
+  "track": "jp/1753806120",
   "v": 1
  },
  "甲乙丙丁strangers|李佳薇": {
@@ -2203,6 +6677,20 @@
   ],
   "status": "ok",
   "track": "tw/6785801848",
+  "v": 1
+ },
+ "痴心絕對|李聖傑": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.14,
+   4.105,
+   3.979,
+   4.027,
+   3.809
+  ],
+  "status": "ok",
+  "track": "tw/1530519464",
   "v": 1
  },
  "白い恋人達|桑田佳祐": {
@@ -2275,6 +6763,132 @@
   "track": "tw/1815583986",
   "v": 1
  },
+ "真夜中マーメイド|love": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.093,
+   3.731,
+   3.83,
+   3.948,
+   3.731
+  ],
+  "status": "ok",
+  "track": "jp/1652633647",
+  "v": 1
+ },
+ "真的愛妳|beyond": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.727,
+   3.413,
+   3.52,
+   3.401,
+   3.383
+  ],
+  "status": "ok",
+  "track": "tw/1443301425",
+  "v": 1
+ },
+ "睡魔|缶缶ayase": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.373,
+   4.274,
+   4.349,
+   4.141,
+   4.19
+  ],
+  "status": "ok",
+  "track": "jp/1566131357",
+  "v": 1
+ },
+ "砂の惑星|ハチfeat初音ミク": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.105,
+   3.867,
+   3.904,
+   3.854,
+   3.768
+  ],
+  "status": "ok",
+  "track": "jp/1268503458",
+  "v": 1
+ },
+ "硝子の少年|kinkikids": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.907,
+   3.598,
+   3.672,
+   3.658,
+   3.589
+  ],
+  "status": "ok",
+  "track": "jp/1810378623",
+  "v": 1
+ },
+ "硝子坂|高田みづえ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.971,
+   3.777,
+   3.781,
+   3.767,
+   3.6
+  ],
+  "status": "ok",
+  "track": "jp/1848182481",
+  "v": 1
+ },
+ "祇想一生跟你走|張學友": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.953,
+   3.873,
+   3.782,
+   3.829,
+   3.645
+  ],
+  "status": "ok",
+  "track": "tw/1494282170",
+  "v": 1
+ },
+ "神っぽいな|ピノキオピー": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.237,
+   3.896,
+   3.938,
+   3.968,
+   3.899
+  ],
+  "status": "ok",
+  "track": "jp/1585951058",
+  "v": 1
+ },
+ "空港|テレサテン": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.05,
+   3.66,
+   3.65,
+   3.653,
+   3.433
+  ],
+  "status": "ok",
+  "track": "jp/1440657253",
+  "v": 1
+ },
  "粛聖ロリ神レクイエム|しぐれうい": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -2287,6 +6901,76 @@
   ],
   "status": "ok",
   "track": "jp/1622910871",
+  "v": 1
+ },
+ "紅塵客棧|林建宏魏嘉榆": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.77,
+   3.671,
+   3.727,
+   3.627,
+   3.523
+  ],
+  "status": "ok",
+  "track": "tw/6827525140",
+  "v": 1
+ },
+ "紅蓮華|lisa": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.389,
+   4.239,
+   4.312,
+   4.37,
+   4.326
+  ],
+  "status": "ok",
+  "track": "tw/1537908359",
+  "v": 1
+ },
+ "純友誼|徐佳瑩": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.012,
+   4.039,
+   4.019,
+   3.861,
+   3.899
+  ],
+  "status": "ok",
+  "track": "tw/6835774368",
+  "v": 1
+ },
+ "細雪|五木ひろし": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.554,
+   3.422,
+   3.344,
+   3.149,
+   3.254
+  ],
+  "status": "ok",
+  "track": "jp/270405388",
+  "v": 1
+ },
+ "結び|ayumuimazu": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.146,
+   4.049,
+   3.881,
+   3.971,
+   3.954
+  ],
+  "status": "ok",
+  "track": "jp/6817260751",
   "v": 1
  },
  "綿綿無絕期|黃奇斌": {
@@ -2387,6 +7071,62 @@
   "track": "tw/1547404778",
   "v": 1
  },
+ "自己肯定感爆上げしゅきしゅきソング|初星学園藤田ことね": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   2.883,
+   2.537,
+   2.539,
+   2.812,
+   2.723
+  ],
+  "status": "ok",
+  "track": "jp/1828134663",
+  "v": 1
+ },
+ "舊傘|丁姵均": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.02,
+   3.927,
+   3.81,
+   3.809,
+   3.774
+  ],
+  "status": "ok",
+  "track": "tw/6821889859",
+  "v": 1
+ },
+ "舟唄|八代亜紀": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.539,
+   3.334,
+   3.229,
+   3.249,
+   3.136
+  ],
+  "status": "ok",
+  "track": "jp/299045490",
+  "v": 1
+ },
+ "花に亡霊|ヨルシカ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.554,
+   4.383,
+   4.413,
+   4.33,
+   4.36
+  ],
+  "status": "ok",
+  "track": "jp/1519740266",
+  "v": 1
+ },
  "花心大蘿蔔|chollydjsoda": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -2429,6 +7169,160 @@
   "track": "tw/1824122176",
   "v": 1
  },
+ "落雨聲|江蕙": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.783,
+   3.7,
+   3.564,
+   3.649,
+   3.542
+  ],
+  "status": "ok",
+  "track": "tw/1524231249",
+  "v": 1
+ },
+ "蓋亞|fenix": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.244,
+   3.859,
+   4.065,
+   3.784,
+   3.833
+  ],
+  "status": "ok",
+  "track": "tw/6828550359",
+  "v": 1
+ },
+ "蕾|コブクロ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.449,
+   4.124,
+   4.286,
+   4.196,
+   3.901
+  ],
+  "status": "ok",
+  "track": "jp/291873807",
+  "v": 1
+ },
+ "藍雨|張學友": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.71,
+   3.557,
+   3.475,
+   3.549,
+   3.415
+  ],
+  "status": "ok",
+  "track": "tw/1443310612",
+  "v": 1
+ },
+ "虎視眈々|梅とら": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.683,
+   3.406,
+   3.436,
+   3.556,
+   3.464
+  ],
+  "status": "ok",
+  "track": "jp/1009280068",
+  "v": 1
+ },
+ "虹|菅田将暉": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.592,
+   4.315,
+   4.49,
+   4.364,
+   4.214
+  ],
+  "status": "ok",
+  "track": "jp/1537793754",
+  "v": 1
+ },
+ "蝶々結び|aimer": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.405,
+   4.394,
+   4.374,
+   4.27,
+   4.293
+  ],
+  "status": "ok",
+  "track": "tw/1538259003",
+  "v": 1
+ },
+ "螺旋|9lana": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.135,
+   3.843,
+   3.9,
+   3.903,
+   3.848
+  ],
+  "status": "ok",
+  "track": "tw/6789014110",
+  "v": 1
+ },
+ "裝置藝術|徐佳瑩": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.303,
+   4.254,
+   4.116,
+   4.12,
+   4.032
+  ],
+  "status": "ok",
+  "track": "tw/6835774374",
+  "v": 1
+ },
+ "褪黑素|江皓南": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.527,
+   4.469,
+   4.384,
+   4.373,
+   4.228
+  ],
+  "status": "ok",
+  "track": "tw/1863202344",
+  "v": 1
+ },
+ "要不然我們就這樣一萬年|黃霄雲": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.572,
+   4.502,
+   4.337,
+   4.323,
+   4.269
+  ],
+  "status": "ok",
+  "track": "tw/1681260838",
+  "v": 1
+ },
  "要去什麼地方|田馥甄": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -2457,6 +7351,20 @@
   "track": "tw/6770795382",
   "v": 1
  },
+ "記得忘了我|小宇": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.027,
+   3.802,
+   3.875,
+   3.864,
+   3.623
+  ],
+  "status": "ok",
+  "track": "tw/1828413894",
+  "v": 1
+ },
  "語音鈴聲|韋德wade齊翔xiang": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -2471,6 +7379,90 @@
   "track": "tw/6799925384",
   "v": 1
  },
+ "講袂出喙的情話|許富凱": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.214,
+   4.091,
+   3.94,
+   3.909,
+   3.871
+  ],
+  "status": "ok",
+  "track": "tw/1886663515",
+  "v": 1
+ },
+ "護花使者|李克勤": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.934,
+   3.478,
+   3.64,
+   3.522,
+   3.663
+  ],
+  "status": "ok",
+  "track": "tw/1478244678",
+  "v": 1
+ },
+ "趁早|張宇": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.754,
+   3.698,
+   3.662,
+   3.754,
+   3.421
+  ],
+  "status": "ok",
+  "track": "tw/914677891",
+  "v": 1
+ },
+ "跳樓機|lbi利比": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.178,
+   4.167,
+   3.932,
+   4.051,
+   3.949
+  ],
+  "status": "ok",
+  "track": "tw/1790602218",
+  "v": 1
+ },
+ "轉念|翁立友": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.933,
+   3.679,
+   3.663,
+   3.799,
+   3.617
+  ],
+  "status": "ok",
+  "track": "tw/6830057736",
+  "v": 1
+ },
+ "迷星叫|mygo": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.33,
+   4.198,
+   4.211,
+   4.122,
+   4.222
+  ],
+  "status": "ok",
+  "track": "tw/1783644604",
+  "v": 1
+ },
  "追|張國榮": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -2483,6 +7475,34 @@
   ],
   "status": "ok",
   "track": "tw/1756221725",
+  "v": 1
+ },
+ "逆に的なiloveyou|voltaction": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.755,
+   3.333,
+   3.461,
+   3.386,
+   3.365
+  ],
+  "status": "ok",
+  "track": "jp/6824384067",
+  "v": 1
+ },
+ "這號人|徐暐翔vashhsu": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.243,
+   4.297,
+   4.249,
+   4.043,
+   3.871
+  ],
+  "status": "ok",
+  "track": "tw/6781236740",
   "v": 1
  },
  "逢いたくていま|misia": {
@@ -2513,6 +7533,20 @@
   "track": "tw/1731074668",
   "v": 1
  },
+ "過渡期|小宇宋念宇": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.239,
+   4.086,
+   4.082,
+   4.131,
+   3.924
+  ],
+  "status": "ok",
+  "track": "tw/6828793648",
+  "v": 1
+ },
  "道|exile": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -2525,6 +7559,20 @@
   ],
   "status": "ok",
   "track": "jp/1011720762",
+  "v": 1
+ },
+ "遺失的靈魂|徐佳瑩": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.528,
+   4.461,
+   4.446,
+   4.409,
+   4.344
+  ],
+  "status": "ok",
+  "track": "tw/6835774379",
   "v": 1
  },
  "還是會想念|bk": {
@@ -2555,6 +7603,20 @@
   "track": "jp/907354503",
   "v": 1
  },
+ "酒後更想你|晨熙djcandy": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.41,
+   3.209,
+   3.249,
+   3.152,
+   3.143
+  ],
+  "status": "ok",
+  "track": "tw/1800303096",
+  "v": 1
+ },
  "酔いどれ知らず|kanaria": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -2569,6 +7631,104 @@
   "track": "jp/1622001134",
   "v": 1
  },
+ "銀座の恋の物語|石原裕次郎牧村旬子": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.532,
+   3.267,
+   3.183,
+   3.182,
+   2.968
+  ],
+  "status": "ok",
+  "track": "jp/1838706780",
+  "v": 1
+ },
+ "銀河鉄道999|ゴダイゴ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.214,
+   4.027,
+   4.068,
+   3.885,
+   3.853
+  ],
+  "status": "ok",
+  "track": "jp/1574274118",
+  "v": 1
+ },
+ "長崎は今日も雨だった|内山田洋とクールファイブ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.853,
+   3.615,
+   3.75,
+   3.475,
+   3.382
+  ],
+  "status": "ok",
+  "track": "jp/1740094429",
+  "v": 1
+ },
+ "長恨曲|翁立友": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.248,
+   4.056,
+   4.125,
+   4.081,
+   3.975
+  ],
+  "status": "ok",
+  "track": "tw/6830057734",
+  "v": 1
+ },
+ "開始懂了|孫燕姿": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.184,
+   4.084,
+   3.968,
+   3.816,
+   3.919
+  ],
+  "status": "ok",
+  "track": "tw/298837675",
+  "v": 1
+ },
+ "閣愛妳一擺|茄子蛋": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.475,
+   4.166,
+   4.19,
+   4.097,
+   4.108
+  ],
+  "status": "ok",
+  "track": "tw/1726970401",
+  "v": 1
+ },
+ "陀飛輪|陳奕迅": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.303,
+   4.156,
+   4.206,
+   4.086,
+   3.975
+  ],
+  "status": "ok",
+  "track": "tw/1443717750",
+  "v": 1
+ },
  "離開我的依賴|王艷薇": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -2581,6 +7741,76 @@
   ],
   "status": "ok",
   "track": "tw/1794042592",
+  "v": 1
+ },
+ "雨愛|楊丞琳": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.129,
+   4.071,
+   4.063,
+   3.931,
+   3.983
+  ],
+  "status": "ok",
+  "track": "tw/352569303",
+  "v": 1
+ },
+ "雪だるまつくろう|神田沙也加稲葉菜月諸星すみれ": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.278,
+   3.058,
+   3.035,
+   2.837,
+   2.912
+  ],
+  "status": "ok",
+  "track": "jp/1753806117",
+  "v": 1
+ },
+ "雪の華|中島美嘉": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.572,
+   4.426,
+   4.441,
+   4.352,
+   4.276
+  ],
+  "status": "ok",
+  "track": "jp/1535491085",
+  "v": 1
+ },
+ "雪の音|novelbright": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.229,
+   4.132,
+   4.292,
+   4.117,
+   3.934
+  ],
+  "status": "ok",
+  "track": "jp/1719724057",
+  "v": 1
+ },
+ "雪國|吉幾三": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.564,
+   3.362,
+   3.302,
+   3.244,
+   3.199
+  ],
+  "status": "ok",
+  "track": "jp/907354500",
   "v": 1
  },
  "雲中月圓|王識賢孫淑媚": {
@@ -2611,6 +7841,34 @@
   "track": "jp/1018823640",
   "v": 1
  },
+ "青い珊瑚礁|松田聖子": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.396,
+   4.127,
+   4.24,
+   4.086,
+   3.986
+  ],
+  "status": "ok",
+  "track": "tw/1536760546",
+  "v": 1
+ },
+ "革命道中|ainatheend": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.769,
+   3.704,
+   3.754,
+   3.702,
+   3.613
+  ],
+  "status": "ok",
+  "track": "tw/1821087731",
+  "v": 1
+ },
  "革命道中|アイナジエンド": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -2637,6 +7895,76 @@
   ],
   "status": "ok",
   "track": "jp/1688521740",
+  "v": 1
+ },
+ "高原列車は行く|岡本敦郎": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.084,
+   3.887,
+   3.929,
+   3.989,
+   3.818
+  ],
+  "status": "ok",
+  "track": "jp/1018823692",
+  "v": 1
+ },
+ "高嶺の花子さん|backnumber": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.483,
+   4.235,
+   4.317,
+   4.26,
+   4.213
+  ],
+  "status": "ok",
+  "track": "jp/1451577752",
+  "v": 1
+ },
+ "高校三年生|舟木一夫": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.691,
+   3.508,
+   3.46,
+   3.449,
+   3.247
+  ],
+  "status": "ok",
+  "track": "jp/288349228",
+  "v": 1
+ },
+ "高音厨音域テスト|木村わいpfeat初音ミク": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.795,
+   3.392,
+   3.509,
+   3.58,
+   3.417
+  ],
+  "status": "ok",
+  "track": "jp/1671498335",
+  "v": 1
+ },
+ "魂のルフラン|高橋洋子": {
+  "checked": "2026-12-14",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.641,
+   3.454,
+   3.554,
+   3.539,
+   3.533
+  ],
+  "status": "ok",
+  "track": "jp/258926443",
   "v": 1
  },
  "鶴来の里唄|松原のぶえ": {
