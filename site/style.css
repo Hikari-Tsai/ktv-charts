@@ -24,6 +24,8 @@
   --star-bg: #ffd34d;
   --star-text: #3d2c00;
   --star-glow: rgba(255, 196, 0, 0.35);
+  --rating: #e8a317;
+  --rating-empty: #dcdce2;
   --ht-genre: #1d6fb8;
   --ht-mood: #b4447a;
   --ht-instrument: #2f7d4f;
@@ -62,6 +64,8 @@
     --star-bg: #ffcf3f;
     --star-text: #2a1f00;
     --star-glow: rgba(255, 200, 40, 0.25);
+    --rating: #f5b83d;
+    --rating-empty: #3a3a42;
     --ht-genre: #7ab8f5;
     --ht-mood: #f29cc4;
     --ht-instrument: #7fd3a0;
@@ -651,11 +655,62 @@ tbody tr.player-row td { border-top: 0; padding-top: 0; padding-bottom: 12px; pa
 }
 .about-tags h2 { margin: 0 0 6px; font-size: 0.95rem; color: var(--text); }
 .about-tags p { margin: 6px 0 0; }
-.about-tags ul { margin: 8px 0 0; padding-left: 1.2em; }
+.about-tags ul, .about-tags ol { margin: 8px 0 0; padding-left: 1.2em; }
 .about-tags li { margin: 2px 0; }
 .about-tags .hashtag { font-size: inherit; }
 
+/* AI aesthetic rating: a column on the right of the song, stars filled to the score */
+td.col-song.has-aes { display: flex; gap: 14px; align-items: flex-start; }
+.song-main { flex: 1 1 auto; min-width: 0; }
+.aes {
+  flex: 0 0 auto;
+  width: 9.6rem;
+  padding: 6px 10px 7px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+.aes-total {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  column-gap: 6px;
+  padding-bottom: 5px;
+  margin-bottom: 5px;
+  border-bottom: 1px solid var(--border);
+  cursor: help;
+}
+.aes-label { font-size: 0.74rem; }
+.aes-avg { font-size: 1.25rem; line-height: 1.1; color: var(--text); font-variant-numeric: tabular-nums; text-align: right; }
+.aes-total .stars { grid-column: 1 / -1; justify-self: start; }  /* fill % needs a box as wide as the stars */
+.aes-dims { display: grid; gap: 1px; }
+.aes-dim { display: grid; grid-template-columns: 3.4em auto 1fr; align-items: center; column-gap: 5px; cursor: help; }
+.aes-name { white-space: nowrap; }
+.aes-num { text-align: right; font-variant-numeric: tabular-nums; color: var(--text); }
+.stars {
+  position: relative;
+  display: inline-block;
+  color: var(--rating-empty);
+  line-height: 1;
+  white-space: nowrap;
+}
+.stars-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  overflow: hidden;
+  color: var(--rating);
+}
+.stars-lg { font-size: 1.05rem; letter-spacing: 1px; }
+.stars-sm { font-size: 0.72rem; letter-spacing: 0; }
+
 @media (max-width: 600px) {
+  td.col-song.has-aes { flex-direction: column; gap: 8px; }
+  .aes { width: auto; align-self: stretch; padding: 6px 8px; }
+  .aes-total { display: flex; align-items: center; gap: 8px; }
+  .aes-total .stars { order: 3; }
+  .aes-dim { grid-template-columns: 3.6em auto 2.2em; justify-content: start; column-gap: 8px; }
   h1 { font-size: 1.3rem; }
   .tabs { gap: 6px; }
   .tabs button { padding: 8px 4px; font-size: 0.9rem; }

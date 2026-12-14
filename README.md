@@ -25,6 +25,7 @@
 - **BPM**：歌手後面標出歌曲速度，用 [Beat This!](https://github.com/CPJKU/beat_this) 模型的 ONNX 版本 [aaatmy/beat-this-onnx](https://huggingface.co/aaatmy/beat-this-onnx) 分析 iTunes 的 30 秒試聽估算。
 - **副歌音域與男女生建議**：歌手下方顯示副歌的最低音到最高音（例如 `D3–D4`）、一條迷你音域條與「適合男生／適合女生／男女皆宜」，點行尾的「鍵盤・移調」按鈕展開鋼琴鍵盤圖、移調試算，以及男女生各自是否舒適、偏高或偏低與建議升降幾個 Key。先用 UVR MDX-Net 分離人聲，再用 openvpi 的 [GAME](https://github.com/openvpi/GAME) 模型轉成音符，並用演算法過濾鬼點，見「音域」。網頁底部附男女生音域範圍說明。
 - **音域找歌**：最後一個分頁把所有排行榜中有副歌音域的歌合併成一份清單（同一首歌只列一次），選擇自己唱得舒服的最低音、最高音、可接受的移調幅度與地區，就列出唱得了的歌，並標出 KTV 要升降幾個 Key。條件會寫進網址，也可以直接用 GET 參數開啟，例如 `?low=C3&high=G4&shift=2&region=tw`，見「音域找歌」。
+- **AI 美學評分（星等）**：每首歌右邊顯示 SongEval 模型對 30 秒試聽的五個面向評分（連貫性、音樂性、記憶點、清晰度、自然度，各 1 到 5 分），以星星數量表示，最上面是五項平均的「綜合評分」，見「AI 美學評分」。只代表模型的判斷，不影響排名。
 - **Hashtag 標籤**：接在歌名與曲風後面，用同樣的圓角標籤，依風格、情緒、樂器、人聲分組以不同顏色標出「抒情、放鬆、鋼琴、女聲」這類標籤（不加 #），用 Essentia 的 Discogs-EffNet 模型分析試聽得來，每組都有門檻與數量上限。
 - **出版資訊**：歌手下方顯示發行年份、發行公司、作詞與作曲，點一下展開編曲、製作人、混音、錄音、母帶後製、專輯、發行日期、ISRC、版權標示、歌詞連結與資料來源。台灣的歌查國家圖書館 ISRC 資料，其他歌查 MusicBrainz，年份與版權標示另外取自 Apple，見「出版資訊」。
 - **四個連結**：每首歌附「在YouTube搜尋」、「Apple Music 試聽」、「KKBOX 試聽」、「Spotify 試聽」。
@@ -348,6 +349,47 @@ gh secret set SPOTIFY_CLIENT_SECRET --repo <你的帳號>/ktv-charts
 - **隨機性**：GAME 的 D3PM 取樣理論上有隨機成分。實測〈晴天〉、〈Lemon〉、〈アイドル〉各重跑 4 次，過濾後的音域完全相同，但其他歌仍可能差一個半音。
 - **舒適範圍因人而異**：上面的範圍是一般參考，不是每個人都適用。
 
+## AI 美學評分
+
+每首歌右邊的評分卡是 [SongEval](https://github.com/ASLP-lab/SongEval) 美學評分模型對 iTunes 30 秒試聽的判斷。五個面向各 1 到 5 分，用部分填滿的星星表示（3.4 分是 3 顆滿星加 0.4 顆）；最上面的「綜合評分」是五項的算術平均，顯示到小數點後一位。手機上評分卡移到歌曲下方。程式在 `scraper/songeval.py`，前端是 `site/app.js` 的 `scoreBlock`。
+
+| 面向 | 說明 |
+|---|---|
+| 連貫性（Coherence） | 段落銜接與整體結構是否流暢一致 |
+| 音樂性（Musicality） | 旋律、和聲與編曲的整體音樂品質 |
+| 記憶點（Memorability） | 旋律或副歌是否讓人印象深刻、容易記住 |
+| 清晰度（Clarity） | 人聲與樂器是否清楚、混音是否乾淨 |
+| 自然度（Naturalness） | 演唱與聲音是否自然、不生硬 |
+
+### 模型
+
+官方評分器用騰訊 AI Lab 的 [MuQ-large-msd-iter](https://huggingface.co/OpenMuQ/MuQ-large-msd-iter)（12 層 Conformer）抽出第 6 層特徵，再接 SongEval 的小型評分頭。本站使用 [aaatmy/songeval-muq6-onnx](https://huggingface.co/aaatmy/songeval-muq6-onnx)：第 7 到 12 層不影響分數，所以只保留前 6 層並轉成 ONNX，和官方 PyTorch 版本的分數差距在 0.00011 以內。模型約 750 MB，鎖定 Hugging Face 的 commit、下載後用 SHA-256 檢查，存在 Actions 快取 `.cache/songeval/`。同一個模型可以在 [SongEval Aesthetic Scorer](https://huggingface.co/spaces/aaatmy/songeval-scorer) 用瀏覽器試用。
+
+### 流程
+
+1. **選歌**：和 BPM 一樣，只評有 iTunes 曲目的歌，排名高的先做；iTunes 對到的曲目換了就重評。
+2. **解碼**：ffmpeg 把試聽轉成 24 kHz 單聲道。不到 5 秒或幾乎無聲的音訊不評分。
+3. **頻譜**：和 MuQ 內部的 torchaudio `MelSpectrogram` + `AmplitudeToDB` 相同：n_fft 2048、hop 240、週期型漢寧窗、反射補邊、功率譜、128 個 HTK mel 頻帶（不正規化）、`10·log10(max(x, 1e-10))`、去掉最後一格，再以 `(x − 6.768445) / 18.417923` 正規化。實測確認 numpy 版和 Space 的 `mel_fb.bin`、`mel.js` 一致（濾波器差 1.3e-5，頻譜差 6e-5）。
+4. **評分**：整段 30 秒一次送進模型（輸入 `mel` `[1, 128, T]`，輸出 `score` `[1, 5]`），分數夾在 1 到 5 之間，存到小數點後三位。
+5. **寫入網站**：`enrich.apply_files()` 把五個分數四捨五入到兩位，寫成每列的 `aes` 欄位，順序是連貫性、音樂性、記憶點、清晰度、自然度。平均在前端計算。
+
+### 快取欄位
+
+`data/songeval.json`，每首歌評一次後永久保留：
+
+| 欄位 | 說明 |
+|---|---|
+| `status` | `ok` 表示有分數；`none` 表示沒有，原因寫在 `reason`（`no_preview` 或 `too_short`） |
+| `scores` | 五個分數，順序同上 |
+| `track`、`model`、`v`、`checked` | 評分的 iTunes 曲目、模型、流程版本與日期；`v` 比程式的 `VERSION` 舊就重評 |
+
+### 限制
+
+- **只聽 30 秒**：官方評分器是整首歌一次評分。MuQ 的特徵會隨長度改變，片段的分數不等於整首的分數，模型說明實測偏移約 +0.05 到 +0.4 分。
+- **訓練資料**：SongEval 是 AI 生成的中英文歌，對真人錄音與其他語言（日文、台語、粵語等）可能不準。
+- **和品質無關的因素**：分數可能受音量等因素影響。
+- **只是參考**：分數只代表模型的判斷，不代表歌曲好壞，也不影響排名。網頁底部的「關於 AI 美學評分（星等）」寫了同樣的說明與授權。
+
 ## 音域找歌
 
 每次 `scraper.enrich.apply_files` 寫回排行榜檔案後（抓榜、曲風、BPM、Hashtag、音域每個步驟最後都會執行），`scraper/rangeindex.py` 會另外產生 `site/data/range.json`：
@@ -426,6 +468,7 @@ iTunes 每分鐘約只接受 20 次請求，第一次要查的歌有約 1,400 �
 | BPM 分析 | 同樣的規則：每次最多 300 首或 20 分鐘，排名高的先做，每 10 首存一次 |
 | Hashtag 分析 | 每首約 1 秒，所以每次最多 1,500 首或 20 分鐘，每 25 首存一次 |
 | 音域分析 | 人聲分離加 GAME 每首約 20 到 40 秒，所以每次最多 80 首或 25 分鐘，排名高的先做，每 10 首存一次 |
+| AI 美學評分 | 模型約 750 MB，第一次執行先下載再存進 Actions 快取；之後每次最多 400 首或 20 分鐘，排名高的先做，每 10 首存一次 |
 | 出版資訊 | 國家圖書館每首 2 到 6 秒、MusicBrainz 每首 2 到 7 秒，每次最多 20 分鐘，每 25 首存一次 |
 
 **什麼時候會執行**：每天排程一次；推送 `site/`、`scraper/`、`tests/` 或工作流程檔的變更時；以及在 Actions 頁面按 **Run workflow** 手動執行。目前不會自己再開一次 Action 接續，所以首次補齊約需 5 次執行。之後每天新進榜的歌約 10 到 30 首，一次就能查完。想加快補齊，可以手動多執行幾次；同一時間只會跑一個，其他會排隊。
@@ -434,7 +477,7 @@ iTunes 每分鐘約只接受 20 次請求，第一次要查的歌有約 1,400 �
 gh workflow run update.yml
 ```
 
-**時間限制**：曲風查詢最多 25 分鐘，Spotify 查詢最多 10 分鐘，出版資訊最多 20 分鐘，BPM 與 hashtag 分析各最多 20 分鐘，音域分析最多 25 分鐘，每個步驟另有自己的逾時上限。整個 job 上限 165 分鐘，遠低於 GitHub 單一 job 的 6 小時，所以不會因為歌曲太多而逾時。
+**時間限制**：曲風查詢最多 25 分鐘，Spotify 查詢最多 10 分鐘，出版資訊最多 20 分鐘，BPM 與 hashtag 分析各最多 20 分鐘，音域分析最多 25 分鐘，AI 美學評分最多 20 分鐘，每個步驟另有自己的逾時上限。整個 job 上限 165 分鐘，遠低於 GitHub 單一 job 的 6 小時，所以不會因為歌曲太多而逾時。
 
 ## 專案結構
 
@@ -453,6 +496,7 @@ scraper/               Python 抓取程式
   hashtags.py          模型分數轉成 hashtag 的門檻與規則（只用標準函式庫）
   vocal.py             人聲分離與 GAME 音域分析，需要 ffmpeg、numpy、onnxruntime
   singrange.py         鬼點過濾與男女生建議（只用標準函式庫）
+  songeval.py          SongEval AI 美學評分，需要 ffmpeg、numpy、onnxruntime
   rangeindex.py        合併所有排行榜的音域清單 site/data/range.json（只用標準函式庫）
   net.py               HTTP 請求、重試與請求間隔
   __main__.py          進入點，寫出 site/data/*.json
@@ -471,9 +515,10 @@ data/musicbrainz.json  MusicBrainz 詞曲資料
 data/bpm.json          BPM 快取
 data/essentia.json     Essentia 模型分數快取
 data/vocal-range.json  音域快取
+data/songeval.json     AI 美學評分快取
 data/vtuber-covers.json VTuber 翻唱播放清單快照
 data/vtuber-songs.json  翻唱標題的 iTunes 辨識快取
-requirements-bpm.txt   BPM、hashtag 與音域分析需要的套件
+requirements-bpm.txt   BPM、hashtag、音域與美學評分需要的套件
 tests/                 離線單元測試
 docs/                  API 手冊
 .github/workflows/     每日排程與部署
@@ -574,10 +619,11 @@ VTuber 翻唱排行需要 YouTube Data API 金鑰：在 Google Cloud Console 啟
 - 排行榜資料取自各家官方網站的公開頁面與網站內部介面，著作權與相關權利屬原網站所有。這些介面沒有官方文件，網站改版時可能失效。
 - 曲風與 Apple Music 連結來自 Apple 的 iTunes Search API，曲風是 Apple 商店的分類，不是分析音訊得來的，也可能對到不同版本。
 - BPM、hashtag 與音域是模型分析 30 秒試聽的估計，可能出錯；男女生建議只是一般參考。
+- AI 美學評分是 SongEval 模型對 30 秒試聽的判斷，模型以 AI 生成的歌曲訓練，不代表歌曲好壞，也不影響排名。
 - 出版資訊依歌名與歌手自動比對國家圖書館 ISRC、MusicBrainz 與 Apple 的資料，可能對到翻唱或同名的錄音。
-- 網頁底部也有免責聲明：曲風、BPM、音域與男女生建議、特色標籤與出版資訊由人工智慧模型與自動比對產生，人工智慧有其極限，可能有錯誤或遺漏，僅供參考。
+- 網頁底部也有免責聲明：曲風、BPM、音域與男女生建議、特色標籤、AI 美學評分與出版資訊由人工智慧模型與自動比對產生，人工智慧有其極限，可能有錯誤或遺漏，僅供參考。
 - 如果你要自行部署或轉載資料，請先確認各網站的使用條款，並保留來源標示與連回官網的連結。
 
 ## 授權
 
-程式碼以 [MIT License](LICENSE) 授權。BPM 使用的 Beat This! 模型權重同樣是 MIT 授權，版權屬 Institute of Computational Perception, JKU Linz。Hashtag 使用的 Essentia 模型由 Music Technology Group（Universitat Pompeu Fabra）以 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授權，僅限非商業使用；本專案不散布模型檔，執行時才從官方網站下載（論文：Alonso-Jiménez, Serra & Bogdanov, ISMIR 2022）。音域使用的 GAME 模型由 [openvpi](https://github.com/openvpi/GAME) 以 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授權，僅限非商業使用；人聲分離使用 [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui) 收錄、KimberleyJensen 訓練的 MDX-Net Kim_Vocal_2 模型，架構來自 kuielab 的 MDX-Net。兩者都從 [aaatmy](https://huggingface.co/aaatmy) 的原樣鏡像下載，本專案不散布模型檔。按鈕上的 Apple Music 與 Spotify 圖示取自 [Simple Icons](https://simpleicons.org/)（CC0），KKBOX 圖示取自 KKBOX 官網的 App 圖示，商標皆屬各自的所有者，僅用來標示連往該服務的連結。出版資訊來自國家圖書館 ISRC 資料（[政府資料開放授權條款第 1 版](https://data.gov.tw/license)）、MusicBrainz（核心資料為 [CC0](https://creativecommons.org/publicdomain/zero/1.0/)）與 Apple 的 iTunes API。MIT 授權只涵蓋本專案的程式碼與文件，不涵蓋 `site/data/` 與 `data/history/` 中取自第三方網站的排行榜資料。
+程式碼以 [MIT License](LICENSE) 授權。BPM 使用的 Beat This! 模型權重同樣是 MIT 授權，版權屬 Institute of Computational Perception, JKU Linz。Hashtag 使用的 Essentia 模型由 Music Technology Group（Universitat Pompeu Fabra）以 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授權，僅限非商業使用；本專案不散布模型檔，執行時才從官方網站下載（論文：Alonso-Jiménez, Serra & Bogdanov, ISMIR 2022）。音域使用的 GAME 模型由 [openvpi](https://github.com/openvpi/GAME) 以 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授權，僅限非商業使用；人聲分離使用 [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui) 收錄、KimberleyJensen 訓練的 MDX-Net Kim_Vocal_2 模型，架構來自 kuielab 的 MDX-Net。兩者都從 [aaatmy](https://huggingface.co/aaatmy) 的原樣鏡像下載，本專案不散布模型檔。AI 美學評分使用的 [aaatmy/songeval-muq6-onnx](https://huggingface.co/aaatmy/songeval-muq6-onnx) 衍生自 Tencent AI Lab 的 [MuQ-large-msd-iter](https://huggingface.co/OpenMuQ/MuQ-large-msd-iter)（CC BY-NC 4.0，論文 [arXiv:2501.01108](https://arxiv.org/abs/2501.01108)）與 ASLP-lab 的 [SongEval](https://github.com/ASLP-lab/SongEval)（CC BY-NC-SA 4.0），以 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授權，僅限非商業使用；執行時才下載，本專案不散布模型檔。按鈕上的 Apple Music 與 Spotify 圖示取自 [Simple Icons](https://simpleicons.org/)（CC0），KKBOX 圖示取自 KKBOX 官網的 App 圖示，商標皆屬各自的所有者，僅用來標示連往該服務的連結。出版資訊來自國家圖書館 ISRC 資料（[政府資料開放授權條款第 1 版](https://data.gov.tw/license)）、MusicBrainz（核心資料為 [CC0](https://creativecommons.org/publicdomain/zero/1.0/)）與 Apple 的 iTunes API。MIT 授權只涵蓋本專案的程式碼與文件，不涵蓋 `site/data/` 與 `data/history/` 中取自第三方網站的排行榜資料。

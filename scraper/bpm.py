@@ -80,8 +80,8 @@ def _sha256(path: Path) -> str:
 
 # ---------- audio and spectrogram ----------
 
-def decode(data: bytes, suffix: str = ".m4a"):
-    """Any ffmpeg-readable audio -> float32 mono at 22,050 Hz."""
+def decode(data: bytes, suffix: str = ".m4a", rate: int = SAMPLE_RATE):
+    """Any ffmpeg-readable audio -> float32 mono at `rate` (22,050 Hz for Beat This!)."""
     import numpy as np
 
     with tempfile.NamedTemporaryFile(suffix=suffix) as f:  # m4a needs a seekable input
@@ -89,7 +89,7 @@ def decode(data: bytes, suffix: str = ".m4a"):
         f.flush()
         out = subprocess.run(
             ["ffmpeg", "-nostdin", "-loglevel", "error", "-i", f.name,
-             "-ac", "1", "-ar", str(SAMPLE_RATE), "-f", "f32le", "pipe:1"],
+             "-ac", "1", "-ar", str(rate), "-f", "f32le", "pipe:1"],
             capture_output=True, check=True,
         ).stdout
     return np.frombuffer(out, dtype=np.float32).copy()

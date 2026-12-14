@@ -127,6 +127,21 @@ jobs:
         timeout-minutes: 30
         run: python -m scraper.vocal --max 80 --budget 1500
 
+      # AI aesthetic rating (stars): SongEval's scorer on MuQ truncated to six layers
+      # (aaatmy/songeval-muq6-onnx, ~750 MB, pinned by SHA-256, CC BY-NC-SA 4.0). Each new
+      # song is scored once and cached for good in data/songeval.json.
+      - name: Cache SongEval model
+        uses: actions/cache@v4
+        with:
+          path: .cache/songeval
+          key: songeval-muq6-fp32-0439554c5b1e
+
+      - name: Score song aesthetics
+        if: steps.bpm-tools.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python -m scraper.songeval --max 400 --budget 1200
+
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"

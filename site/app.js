@@ -72,7 +72,32 @@ const I18N = {
     infoSrc_apple: "Apple Music",
     infoCredit: "出版資訊（詞曲、編曲、製作人、混音、錄音、發行公司、年份、ISRC）來自國家圖書館 ISRC 資料（政府資料開放授權條款第 1 版）、MusicBrainz（CC0）與 iTunes，自動比對歌名與歌手，可能有誤。歌詞受著作權保護，本站不收錄，只連到 KKBOX 等授權歌詞頁。",
     nameSep: "、",
-    aiDisclaimer: "免責聲明：本站的曲風、BPM、音域與男女生建議、特色標籤與出版資訊，是由人工智慧模型與自動比對程式產生的。人工智慧有其極限，結果可能有錯誤或遺漏，僅供參考，請以唱片公司、KTV 業者與各官方來源公布的資料為準。",
+    aesTotal: "綜合評分",
+    aes_coh: "連貫性",
+    aes_mus: "音樂性",
+    aes_mem: "記憶點",
+    aes_cla: "清晰度",
+    aes_nat: "自然度",
+    aesDim_coh: "段落銜接與整體結構是否流暢一致",
+    aesDim_mus: "旋律、和聲與編曲的整體音樂品質",
+    aesDim_mem: "旋律或副歌是否讓人印象深刻、容易記住",
+    aesDim_cla: "人聲與樂器是否清楚、混音是否乾淨",
+    aesDim_nat: "演唱與聲音是否自然、不生硬",
+    aesHint: "AI 美學評估：SongEval 模型分析 30 秒試聽，五個面向各 1–5 分，綜合評分是五項的平均。只代表模型的判斷，僅供參考。",
+    aesAria: "AI 美學評估綜合 {avg} 分（滿分 5）：{list}",
+    listJoin: "、",
+    aboutAesTitle: "關於 AI 美學評分（星等）",
+    aboutAesIntro: "每首歌右邊的星等是 AI 美學評分：SongEval 模型從五個面向各給 1 到 5 分，「綜合評分」是五項的平均。星星依分數比例填滿，例如 3.4 分就是 3 顆滿星加 0.4 顆。",
+    aboutAesModel: "模型：SongEval 是 ASLP-lab 發表的歌曲美學評估資料集與評分模型。官方評分器先用騰訊 AI Lab 的音樂表徵模型 MuQ-large-msd-iter（12 層 Conformer）抽取第 6 層的特徵，再接一個小型評分頭。本站使用 aaatmy/songeval-muq6-onnx：因為第 7 到 12 層不影響分數，只保留前 6 層並轉成 ONNX，和官方 PyTorch 版本的分數差距在 0.00011 以內。",
+    aboutAesSteps: "算法：",
+    aboutAesStep1: "取 iTunes 的 30 秒試聽，轉成 24 kHz 單聲道。",
+    aboutAesStep2: "計算 128 個頻帶的 log-mel 頻譜（n_fft 2048、hop 240、HTK mel 刻度、10·log10），去掉最後一格，再依 MuQ 訓練時的平均值與標準差正規化。",
+    aboutAesStep3: "把頻譜送進模型，輸出五個 1 到 5 的分數。",
+    aboutAesStep4: "綜合評分 = 五項分數的算術平均，網頁顯示到小數點後一位。",
+    aboutAesLimits: "限制：官方評分器是整首歌一次評分，本站只有 30 秒試聽，片段的分數不等於整首的分數（模型說明實測偏移約 +0.05 到 +0.4 分）。模型是用 AI 生成的中英文歌訓練的，對真人錄音與其他語言可能不準，也可能受音量等和音樂品質無關的因素影響。分數只代表模型的判斷，不代表歌曲好壞，也不影響排名。",
+    aboutAesLicense: "授權：本站使用的 ONNX 模型衍生自 MuQ-large-msd-iter（騰訊 AI Lab，CC BY-NC 4.0）與 SongEval（ASLP-lab，CC BY-NC-SA 4.0），以 CC BY-NC-SA 4.0 授權，僅限非商業使用。本站是非商業的個人專案，依授權條款標示出處。",
+    aboutAesDemo: "在瀏覽器試用同一個模型",
+    aiDisclaimer: "免責聲明：本站的曲風、BPM、音域與男女生建議、特色標籤、AI 美學評分與出版資訊，是由人工智慧模型與自動比對程式產生的。人工智慧有其極限，結果可能有錯誤或遺漏，僅供參考，請以唱片公司、KTV 業者與各官方來源公布的資料為準。",
     rangeLabel: "副歌音域",
     rangeHint: "GAME 模型分析 30 秒試聽（多半是副歌）的人聲，過濾鬼點後的最低音與最高音。整首歌的音域可能更寬。點一下打開鋼琴鍵盤、移調試算與男女生建議",
     rangeSemis: "{n} 個半音",
@@ -237,7 +262,32 @@ const I18N = {
     infoSrc_apple: "Apple Music",
     infoCredit: "Publishing details (songwriters, arranger, producer, mixing, recording, label, year, ISRC) come from Taiwan's National Central Library ISRC records (Open Government Data License v1), MusicBrainz (CC0) and iTunes, matched automatically by title and artist, so some may be wrong. Lyrics are copyrighted, so the site does not copy them and only links to licensed lyrics pages such as KKBOX.",
     nameSep: ", ",
-    aiDisclaimer: "Disclaimer: genres, BPM, vocal ranges and voice advice, song tags and publishing details on this site are produced by AI models and automatic matching. AI has limits, so results may contain errors or omissions. Treat them as a reference only and rely on information published by labels, KTV operators and other official sources.",
+    aesTotal: "Overall",
+    aes_coh: "Coherence",
+    aes_mus: "Musicality",
+    aes_mem: "Memorability",
+    aes_cla: "Clarity",
+    aes_nat: "Naturalness",
+    aesDim_coh: "how smoothly the sections connect and the structure holds together",
+    aesDim_mus: "overall musical quality of melody, harmony and arrangement",
+    aesDim_mem: "how catchy and memorable the melody or chorus is",
+    aesDim_cla: "how clear the vocals and instruments are and how clean the mix is",
+    aesDim_nat: "how natural the singing and sound feel",
+    aesHint: "AI aesthetic rating: the SongEval model scores the 30-second preview from 1 to 5 on five aspects; the overall score is their average. It is only the model's view.",
+    aesAria: "AI aesthetic rating {avg} out of 5: {list}",
+    listJoin: ", ",
+    aboutAesTitle: "About the AI aesthetic rating (stars)",
+    aboutAesIntro: "The stars on the right of each song are an AI aesthetic rating: the SongEval model scores five aspects from 1 to 5, and “Overall” is their average. Stars fill in proportion to the score, so 3.4 shows three full stars and 0.4 of the fourth.",
+    aboutAesModel: "Model: SongEval is ASLP-lab's song aesthetics dataset and scorer. The official scorer takes layer-6 features from Tencent AI Lab's music representation model MuQ-large-msd-iter (a 12-layer Conformer) and feeds them into a small scoring head. This site uses aaatmy/songeval-muq6-onnx: layers 7 to 12 never affect the score, so only the first six are kept and exported to ONNX, with scores within 0.00011 of the official PyTorch version.",
+    aboutAesSteps: "Algorithm:",
+    aboutAesStep1: "Take the 30-second iTunes preview and convert it to 24 kHz mono.",
+    aboutAesStep2: "Compute a 128-band log-mel spectrogram (n_fft 2048, hop 240, HTK mel scale, 10·log10), drop the last frame, and normalize it with MuQ's training mean and standard deviation.",
+    aboutAesStep3: "Run the model on the spectrogram to get five scores from 1 to 5.",
+    aboutAesStep4: "Overall = the arithmetic mean of the five scores, shown to one decimal place.",
+    aboutAesLimits: "Limits: the official scorer rates a whole song in one pass, but this site only has a 30-second preview, and segment scores are not the same as whole-song scores (the model card measured shifts of about +0.05 to +0.4). The model was trained on AI-generated Chinese and English songs, so it may be unreliable on human recordings and other languages, and it can react to things unrelated to musical quality, such as loudness. The scores are only the model's view: they do not say whether a song is good and do not affect the rankings.",
+    aboutAesLicense: "License: the ONNX model used here is derived from MuQ-large-msd-iter (Tencent AI Lab, CC BY-NC 4.0) and SongEval (ASLP-lab, CC BY-NC-SA 4.0) and is licensed under CC BY-NC-SA 4.0 for non-commercial use only. This site is a non-commercial personal project and credits the sources as the licenses require.",
+    aboutAesDemo: "Try the same model in your browser",
+    aiDisclaimer: "Disclaimer: genres, BPM, vocal ranges and voice advice, song tags, AI aesthetic ratings and publishing details on this site are produced by AI models and automatic matching. AI has limits, so results may contain errors or omissions. Treat them as a reference only and rely on information published by labels, KTV operators and other official sources.",
     rangeLabel: "Chorus range",
     rangeHint: "Lowest and highest sung note in the 30-second preview (usually the chorus), from the GAME model after filtering ghost notes. The full song may span more. Click for a keyboard, key changes and advice for male and female voices",
     rangeSemis: "{n} semitones",
@@ -402,7 +452,32 @@ const I18N = {
     infoSrc_apple: "Apple Music",
     infoCredit: "出版情報（作詞・作曲・編曲・プロデューサー・ミックス・レコーディング・レーベル・発売年・ISRC）は台湾国家図書館の ISRC データ（政府資料開放授権条款 第1版）、MusicBrainz（CC0）、iTunes から曲名と歌手名で自動照合しているため、誤りがある場合があります。歌詞は著作権で保護されているため掲載せず、KKBOX などの正規の歌詞ページへリンクしています。",
     nameSep: "、",
-    aiDisclaimer: "免責事項：本サイトのジャンル、BPM、音域と男女別アドバイス、特徴タグ、出版情報は AI モデルと自動照合によって生成されています。AI には限界があり、誤りや抜けが含まれる場合があります。参考情報としてご利用いただき、正確な情報はレコード会社・カラオケ事業者などの公式発表をご確認ください。",
+    aesTotal: "総合評価",
+    aes_coh: "一貫性",
+    aes_mus: "音楽性",
+    aes_mem: "印象度",
+    aes_cla: "明瞭さ",
+    aes_nat: "自然さ",
+    aesDim_coh: "セクションのつながりと全体の構成がまとまっているか",
+    aesDim_mus: "メロディ・ハーモニー・アレンジの総合的な音楽的品質",
+    aesDim_mem: "メロディやサビが印象に残り覚えやすいか",
+    aesDim_cla: "歌声と楽器がはっきり聞こえ、ミックスがクリアか",
+    aesDim_nat: "歌唱やサウンドが自然で不自然さがないか",
+    aesHint: "AI 美的評価：SongEval モデルが 30 秒の試聴音源を 5 つの観点でそれぞれ 1〜5 点で評価し、総合評価はその平均です。モデルの判断にすぎず、参考情報です。",
+    aesAria: "AI 美的評価 総合 {avg} 点（5 点満点）：{list}",
+    listJoin: "、",
+    aboutAesTitle: "AI 美的評価（星）について",
+    aboutAesIntro: "各曲の右側の星は AI 美的評価です。SongEval モデルが 5 つの観点をそれぞれ 1〜5 点で評価し、「総合評価」はその平均です。星は点数に比例して塗られ、たとえば 3.4 点なら星 3 つと 4 つ目の 0.4 です。",
+    aboutAesModel: "モデル：SongEval は ASLP-lab が公開した楽曲の美的評価データセットと採点モデルです。公式の採点器は Tencent AI Lab の音楽表現モデル MuQ-large-msd-iter（12 層 Conformer）の第 6 層の特徴を取り出し、小さな採点ヘッドに入力します。本サイトでは aaatmy/songeval-muq6-onnx を使用しています。第 7〜12 層は点数に影響しないため最初の 6 層だけを残して ONNX に変換したもので、公式の PyTorch 版との差は 0.00011 以内です。",
+    aboutAesSteps: "アルゴリズム：",
+    aboutAesStep1: "iTunes の 30 秒の試聴音源を 24 kHz モノラルに変換します。",
+    aboutAesStep2: "128 バンドの log-mel スペクトログラム（n_fft 2048、hop 240、HTK メル尺度、10·log10）を計算し、最後のフレームを除いて、MuQ の学習時の平均と標準偏差で正規化します。",
+    aboutAesStep3: "スペクトログラムをモデルに入力し、1〜5 の 5 つの点数を得ます。",
+    aboutAesStep4: "総合評価 = 5 つの点数の算術平均で、小数点以下 1 桁まで表示します。",
+    aboutAesLimits: "限界：公式の採点器は曲全体を一度に評価しますが、本サイトには 30 秒の試聴音源しかなく、部分の点数は曲全体の点数と同じではありません（モデルの説明では約 +0.05〜+0.4 点のずれが測定されています）。モデルは AI が生成した中国語と英語の曲で学習されているため、人間の録音や他の言語では不正確な場合があり、音量など音楽の質と関係ない要因にも反応することがあります。点数はモデルの判断にすぎず、曲の良し悪しを示すものではなく、ランキングにも影響しません。",
+    aboutAesLicense: "ライセンス：本サイトで使う ONNX モデルは MuQ-large-msd-iter（Tencent AI Lab、CC BY-NC 4.0）と SongEval（ASLP-lab、CC BY-NC-SA 4.0）の派生物で、CC BY-NC-SA 4.0 ライセンス（非商用のみ）です。本サイトは非営利の個人プロジェクトで、ライセンスに従い出典を表示しています。",
+    aboutAesDemo: "同じモデルをブラウザで試す",
+    aiDisclaimer: "免責事項：本サイトのジャンル、BPM、音域と男女別アドバイス、特徴タグ、AI 美的評価、出版情報は AI モデルと自動照合によって生成されています。AI には限界があり、誤りや抜けが含まれる場合があります。参考情報としてご利用いただき、正確な情報はレコード会社・カラオケ事業者などの公式発表をご確認ください。",
     rangeLabel: "サビ音域",
     rangeHint: "GAME モデルで 30 秒の試聴音源（主にサビ）の歌声を分析し、ゴーストノートを除いた最低音と最高音。曲全体ではもっと広い場合があります。クリックで鍵盤、キー変更、男女別のアドバイス",
     rangeSemis: "{n} 半音",
@@ -1318,6 +1393,35 @@ function linkRow(row, songRow) {
   return el("div", { class: "song-links" }, ...links);
 }
 
+// SongEval aesthetic scores, 1 to 5 each: row.aes = [coherence, musicality, memorability,
+// clarity, naturalness]. Shown as stars with the average of the five as the overall score.
+const AES_KEYS = ["coh", "mus", "mem", "cla", "nat"];
+
+function stars(score, size) {
+  const pct = (Math.min(Math.max(score, 0), 5) / 5) * 100;
+  return el("span", { class: `stars stars-${size}`, "aria-hidden": "true" },
+    "★★★★★",
+    el("span", { class: "stars-fill", style: `width:${pct.toFixed(1)}%`, text: "★★★★★" }));
+}
+
+function scoreBlock(row) {
+  const s = row.aes;
+  if (!Array.isArray(s) || s.length !== AES_KEYS.length || !s.every(Number.isFinite)) return null;
+  const avg = s.reduce((a, b) => a + b, 0) / s.length;
+  const fmt = (n) => n.toFixed(1);
+  const dims = AES_KEYS.map((k, i) => el("div", { class: "aes-dim", title: t("aes_" + k) + t("colon") + t("aesDim_" + k) },
+    el("span", { class: "aes-name", text: t("aes_" + k) }),
+    stars(s[i], "sm"),
+    el("span", { class: "aes-num", text: fmt(s[i]) })));
+  const label = t("aesAria", { avg: fmt(avg), list: AES_KEYS.map((k, i) => `${t("aes_" + k)} ${fmt(s[i])}`).join(t("listJoin")) });
+  return el("div", { class: "aes", role: "group", "aria-label": label },
+    el("div", { class: "aes-total", title: t("aesHint") },
+      el("span", { class: "aes-label", text: t("aesTotal") }),
+      el("strong", { class: "aes-avg", text: fmt(avg) }),
+      stars(avg, "lg")),
+    el("div", { class: "aes-dims" }, ...dims));
+}
+
 // Long charts (the VTuber covers list every song) render 100 rows at a time; the next
 // batch is added when its "show more" row scrolls near the screen, or when it is clicked.
 const ROWS_PER_BATCH = 100;
@@ -1328,13 +1432,16 @@ function renderRows(chart, tbody, start) {
   const frag = document.createDocumentFragment();
   const end = Math.min(start + ROWS_PER_BATCH, chart.rows.length);
   for (const row of chart.rows.slice(start, end)) {
-    const songCellNode = el("td", { class: "col-song" }, ...songCell(row));
-    if (chart.kind === RANGE_ID) songCellNode.insertBefore(seenLine(row), songCellNode.children[2] ?? null);
+    // The song's details, with its aesthetic scores (when known) in a column on the right.
+    const main = el("div", { class: "song-main" }, ...songCell(row));
+    if (chart.kind === RANGE_ID) main.insertBefore(seenLine(row), main.children[2] ?? null);
+    const score = scoreBlock(row);
+    const songCellNode = el("td", { class: score ? "col-song has-aes" : "col-song" }, main, score);
     const tr = el("tr", { class: row.rank <= 3 ? "podium" : null },
       el("td", { class: "col-rank", text: String(row.rank) }),
       el("td", { class: "col-change" }, chart.kind === RANGE_ID ? keyCell(row) : changeCell(row, chart)),
       songCellNode);
-    songCellNode.append(linkRow(row, tr));
+    main.append(linkRow(row, tr));
     frag.append(tr);
   }
   if (end < chart.rows.length) {

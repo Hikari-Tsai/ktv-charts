@@ -9,7 +9,7 @@ from unittest import mock
 import datetime as dt
 
 import scraper.__main__ as main
-from scraper import bpm, covers, credits, enrich, hashtags, info, match, rangeindex, singrange, spotify
+from scraper import bpm, covers, credits, enrich, hashtags, info, match, rangeindex, singrange, songeval, spotify
 from scraper.history import History, period_key, song_key
 from scraper.sources import dam, joysound, kkbox, vtuber
 
@@ -569,6 +569,58 @@ class VocalRangeTest(unittest.TestCase):
         enrich.annotate(sites, {}, {}, ranges={key: {"status": "none"}})
         self.assertNotIn("range", row)
 
+
+class SongEvalTest(unittest.TestCase):
+    def test_annotate_adds_scores(self):
+        key = match.song_key("晴天", "周杰倫")
+        sites = {"holiday": {"charts": [{"id": "b", "rows": [{"rank": 1, "title": "晴天", "artist": "周杰倫"}]}]}}
+        scores = [3.214, 3.456, 3.1, 3.6, 3.333]
+        counts = enrich.annotate(sites, {}, {}, aes={key: {"status": "ok", "scores": scores}})
+        row = sites["holiday"]["charts"][0]["rows"][0]
+        self.assertEqual(row["aes"], [3.21, 3.46, 3.1, 3.6, 3.33])
+        self.assertEqual(counts["aes"], 1)
+        enrich.annotate(sites, {}, {}, aes={key: {"status": "none", "reason": "too_short"}})
+        self.assertNotIn("aes", row)
+        enrich.annotate(sites, {}, {}, aes={key: {"status": "ok", "scores": [3.0, 3.0]}})  # malformed
+        self.assertNotIn("aes", row)
+
+
+@unittest.skipUnless(HAVE_NUMPY, "numpy not installed")
+class SongEvalFrontEndTest(unittest.TestCase):
+    def test_htk_filters(self):
+        import numpy as np
+
+        fb = songeval.mel_filters()
+        self.assertEqual(fb.shape, (1025, 128))
+        self.assertTrue(np.all(fb >= 0) and fb.max() <= 1.0)
+        self.assertEqual(fb[0].max(), 0.0)  # 0 Hz is the left edge of the first band
+        self.assertTrue(np.all(fb.sum(axis=0) > 0))  # no empty band at n_fft 2048
+
+    def test_log_mel_shape_and_scale(self):
+        import numpy as np
+
+        t = np.arange(songeval.SAMPLE_RATE * 2) / songeval.SAMPLE_RATE
+        audio = (0.3 * np.sin(2 * np.pi * 440 * t)).astype(np.float32)
+        mel = songeval.log_mel(audio, songeval.mel_filters())
+        self.assertEqual(mel.shape, (1, 128, len(audio) // songeval.HOP))  # 1 + L // hop frames, last dropped
+        self.assertEqual(mel.dtype, np.float32)
+        band = int(np.argmax(mel[0, :, 100]))  # 440 Hz lands in a low band
+        self.assertLess(band, 30)
+        silent = songeval.log_mel(np.zeros(48000, dtype=np.float32), songeval.mel_filters())
+        self.assertAlmostEqual(float(silent.max()), (-100 - songeval.MEAN) / songeval.STD, places=4)
+
+    def test_score_skips_short_or_silent_audio(self):
+        import numpy as np
+
+        session = mock.Mock()
+        session.run.return_value = [np.array([[0.5, 3.21234, 4.0, 5.7, 2.0]], dtype=np.float32)]
+        filters = songeval.mel_filters()
+        self.assertIsNone(songeval.score(session, filters, np.zeros(24000 * 10, dtype=np.float32)))
+        self.assertIsNone(songeval.score(session, filters, np.ones(24000 * 2, dtype=np.float32) * 0.1))
+        noise = np.random.default_rng(0).standard_normal(24000 * 10).astype(np.float32) * 0.1
+        self.assertEqual(songeval.score(session, filters, noise), [1.0, 3.212, 4.0, 5.0, 2.0])  # clamped to 1-5
+        self.assertEqual(session.run.call_args[0][0], ["score"])
+        self.assertIn("mel", session.run.call_args[0][1])
 
 class CoverTitleTest(unittest.TestCase):
     def test_segments(self):
