@@ -597,13 +597,69 @@ flowchart LR
 4. 封面、試聽、出版資訊、BPM、標籤、音域與 AI 評分都跟著新曲目自動重做：這些快取都會檢查對到的曲目有沒有變。
 5. 從檔案刪掉某一筆後，那首歌會清掉人工指定的結果，下次照一般規則重新搜尋。
 
-**新增一筆的步驟**：
+**手動映射的步驟**：
 
-1. 在網頁上找到沒有封面、Apple Music 按鈕是灰色虛線「搜尋」的歌，記下歌名與歌手。
-2. 在 Apple Music 找到原唱的錄音（不要選 live、伴奏、翻唱或音樂盒版本），複製網址裡的商店代碼與 `?i=` 曲目 ID。
-3. 加一筆到 `data/itunes-overrides.json`，確認 JSON 格式正確（可以用 `python3 -m json.tool data/itunes-overrides.json` 檢查）。
-4. 想先在本機確認：`python3 -m scraper.enrich --max 0`（只套用例外表、不搜尋新歌），再開本機網頁看那首歌有沒有封面與 Apple Music 試聽。
-5. 推送到 `main`。改到 `data/itunes-overrides.json` 或 `data/vtuber-overrides.json` 的推送會觸發 Action，套用例外表並補上封面與音訊分析。
+1. **列出還沒對到的歌。** 網頁上沒有封面、Apple Music 按鈕是灰色虛線「搜尋」的就是。要一次列出全部，在專案資料夾執行：
+
+   ```bash
+   python3 -c "
+   from scraper import enrich, match
+   seen = {}
+   for src, chart, r in enrich.iter_rows(enrich.load_sites()):
+       if src != 'vtuber' and not r.get('apple'):
+           seen.setdefault(match.song_key(r['title'], r['artist']), (src, r['rank'], r['title'], r['artist']))
+   for row in sorted(seen.values()): print(*row, sep=' | ')
+   "
+   ```
+
+   已經寫成 `"apple": null` 的歌也會列出來，跳過即可。
+
+2. **搜尋曲目。** 可以在 Apple Music 網頁搜尋，也可以直接開 iTunes Search API（瀏覽器打開就是 JSON）：
+
+   ```text
+   https://itunes.apple.com/search?term=雪の華+中島美嘉&country=jp&media=music&entity=song&limit=10
+   ```
+
+   結果的 `trackId` 是曲目 ID，`trackName`、`artistName`、`collectionName`、`releaseDate` 用來判斷版本。搜不到時依序試：
+
+   - **換寫法**：改成正確歌名（雪の花→雪の華、革命途中→革命道中），或換成歌手在那個商店的名字：日文名（鄧麗君→テレサ・テン）、本名或舊名義（松任谷由実早期作品→荒井由実）、英文或韓文名（玄彬→Hyun Bin、河莉秀→Harisu）。
+   - **換商店**：日文歌用 `jp`、華語用 `tw`、西洋歌用 `us`、韓文歌可以試 `kr`。同一首歌在不同商店可能有不同名字。
+   - **翻歌手的全部作品**：新歌或歌手名字不同時，搜尋常常找不到，但歌手作品裡有。先用 `entity=musicArtist` 找歌手 ID，再列出他的歌，在結果裡找歌名：
+
+     ```text
+     https://itunes.apple.com/search?term=潘姵莉&country=tw&entity=musicArtist&limit=3
+     https://itunes.apple.com/lookup?id=1492673005&country=tw&entity=song&limit=200
+     ```
+
+     例如潘姵莉在 iTunes 上是「潘佩莉」，三首新歌都是這樣找到的。
+   - **翻專輯曲目**：KKBOX 歌手寫「Various Artists」或遊戲、影集名稱的歌，多半是合輯或原聲帶。先查任一首已知曲目的 `collectionId`，再列出整張專輯：`https://itunes.apple.com/lookup?id=<collectionId>&country=us&entity=song`。《Grand Theft Auto VI: The Album》的 18 首就是這樣對到實際演唱者。
+
+   iTunes API 每分鐘大約只能查 20 次，連續查詢時每次間隔幾秒，太快會暫時被擋。
+
+3. **挑對版本。** 選原唱的錄音室版本，單曲或原收錄專輯優先。不要選：live、remix、`mix`、重錄（Rerecorded、2024 New Mix）、From THE FIRST TAKE、伴奏、カラオケ、オルゴール、鋼琴版、翻唱（Cover、歌っちゃ王 這類 KTV 伴奏廠牌）。榜上指定版本的歌（例如「右肩の蝶〈レンver.〉」）選對應的版本。榜上歌手名和 iTunes 不同時，確認是同一個人或同一組合（チャゲ&飛鳥＝CHAGE and ASKA）。
+
+4. **確認曲目 ID。** 用 Lookup API 查一次，確認歌名與歌手正確：
+
+   ```text
+   https://itunes.apple.com/lookup?id=1535611619&country=jp
+   ```
+
+5. **決定要不要寫。**
+   - 找到原唱錄音：寫 `"apple": "商店代碼/曲目 ID"`。
+   - 確定 iTunes 上不會有，例如廣告歌、沒有固定原唱的童謠：寫 `"apple": null`，以後不再搜尋。
+   - 只找到其他版本、或無法確定是不是同一首（同名不同歌、歌名差一個字）：**不要寫**。網頁會顯示 Apple Music 搜尋連結，比指定一首錯的歌好；之後上架了再補。
+
+6. **加進 `data/itunes-overrides.json`。** `title`、`artist` 從網頁或排行榜照抄，`note` 寫為什麼要指定（例如「正確歌名是『雪の華』」「iTunes 歌手名是『潘佩莉』」），方便以後檢查。改完用 `python3 -m json.tool data/itunes-overrides.json` 確認 JSON 格式正確。
+
+7. **在本機確認。** 執行：
+
+   ```bash
+   python3 -m scraper.enrich --max 0
+   ```
+
+   這只會套用例外表、不搜尋新歌。輸出第一行是「N overrides, M looked up」；如果出現 `Bad iTunes override`（格式錯）或 `iTunes override not found`（ID 查不到）的警告，回頭檢查那一筆。要在本機看到封面，再執行 `python3 -m scraper.credits --only apple` 與 `python3 -m scraper.enrich --no-network`，然後開本機網頁看那首歌。
+
+8. **推送到 `main`。** 改到 `data/itunes-overrides.json` 或 `data/vtuber-overrides.json` 的推送會觸發 Action，套用例外表並補上封面與音訊分析。
 
 注意：歌名去掉括號與副標後只剩符號的歌（例如 DAM 的「～↑↑ -KARAAGE-」，song key 的歌名是空的）不能寫進例外表，會被當成格式錯誤略過。KKBOX 上歌手寫「Various Artists」或遊戲名稱（例如「Grand Theft Auto VI」）的歌，照榜上寫法填，曲目指定實際演唱的版本即可。
 
