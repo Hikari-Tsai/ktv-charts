@@ -9,10 +9,11 @@ from difflib import SequenceMatcher
 _BRACKETS = re.compile(r"\s*[\(\[（【〔｛{＜<].*?[\)\]）】〕｝}＞>]")
 _SUBTITLE = re.compile(r"\s+[-‐–—~〜]\s*.*$")   # "曲名 - 影集主題曲", "怪獣の花唄 - replica -"
 _FEAT = re.compile(r"\s+(feat\.?|ft\.?|featuring|with)\s+.*$", re.I)
-_ARTIST_SPLIT = re.compile(r"\s*(?:、|,|，|&|＆|/|／|×|\+|;|\s(?:feat\.?|ft\.?)\s)\s*", re.I)
+_ARTIST_SPLIT = re.compile(r"\s*(?:、|,|，|&|＆|/|／|×|\+|;|\s(?:feat|ft)\.\s*|\s(?:feat|ft)\s)\s*", re.I)  # "supercell feat.初音ミク"
+_BRACKET_TEXT = re.compile(r"[\(\[（【〔｛{＜<]([^\)\]）】〕｝}＞>]*)[\)\]）】〕｝}＞>]")
 _NON_WORD = re.compile(r"[\W_]+")
 _BAD_VERSION = re.compile(
-    r"\b(live|instrumental|inst\.?|karaoke|off\s*vocal|backing\s*track|remix|acoustic(\s*ver(sion)?)?|tv\s*size|cover)\b"
+    r"\b(live|instrumental|inst\.?|karaoke|off\s*vocal|backing\s*track|remix|mix|acoustic(\s*ver(sion)?)?|tv\s*size|cover)\b"
     r"|カラオケ|オフボーカル|伴奏|純音樂|演奏|ライブ|現場",
     re.I,
 )
@@ -48,7 +49,7 @@ def norm(text: str | None) -> str:
 # titled 晚餐歌 or 戀愛裁判 still matches 晩餐歌 / 恋愛裁判 on iTunes. Only for comparing; keys
 # made with norm() stay as they are.
 _KANJI_FOLD = str.maketrans({
-    "晚": "晩", "顏": "顔", "戀": "恋", "說": "説", "歲": "歳", "黑": "黒", "圖": "図", "樂": "楽", "戰": "戦", "單": "単",
+    "妳": "你", "晚": "晩", "顏": "顔", "戀": "恋", "說": "説", "歲": "歳", "黑": "黒", "圖": "図", "樂": "楽", "戰": "戦", "單": "単",
     "劍": "剣", "國": "国", "會": "会", "體": "体", "氣": "気", "學": "学", "變": "変", "號": "号", "鐵": "鉄", "舊": "旧",
     "與": "与", "實": "実", "發": "発", "澤": "沢", "櫻": "桜", "聲": "声", "繪": "絵", "讀": "読", "廣": "広", "轉": "転",
     "傳": "伝", "亞": "亜", "惡": "悪", "惠": "恵", "壞": "壊", "戲": "戯", "歡": "歓", "權": "権", "擊": "撃", "殘": "残",
@@ -79,6 +80,17 @@ def fold(text: str | None) -> str:
 def song_key(title: str | None, artist: str | None) -> str:
     """Identity of a song across sources: normalized clean title + full clean artist."""
     return norm(clean_title(title)) + "|" + norm(clean_artist(artist))
+
+
+def artist_names(artist: str | None) -> list[str]:
+    """The first artist plus any other name given in brackets: "太妍 (TAEYEON)" -> ["太妍", "TAEYEON"],
+    "ryo (supercell)" -> ["ryo", "supercell"]. Stores and KTV charts often write only one of them."""
+    out = [first_artist(artist)]
+    for inner in _BRACKET_TEXT.findall(nfkc(artist)):
+        name = first_artist(inner)
+        if norm(name) and name not in out:
+            out.append(name)
+    return [n for n in out if n]
 
 
 def similarity(a: str, b: str) -> float:

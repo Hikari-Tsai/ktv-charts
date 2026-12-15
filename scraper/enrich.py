@@ -46,6 +46,8 @@ OTHER = {"tw": "jp", "jp": "tw"}
 ITUNES = "https://itunes.apple.com/search?"
 ITUNES_DELAY = 3.2  # seconds between requests: Apple allows roughly 20 per minute
 RETRY_DAYS = 30
+MATCH_VERSION = 2  # 2: kanji variants, other artist names and the US store; older misses retry once
+_LATIN = re.compile(r"^[\x00-\x7f\u00c0-\u024f\u2018-\u201d\s]*$")  # titles and names in the Latin script only
 TZ = dt.timezone(dt.timedelta(hours=8))
 
 
@@ -123,20 +125,25 @@ def collect_kkbox_ids(sites: dict[str, dict], known: dict[str, str]) -> int:
 
 # ---------- iTunes ----------
 
+def _artist_keys(artist: str | None) -> set[str]:
+    """Every way to compare an artist: the full name, the first artist and names in brackets."""
+    keys = {match.fold(match.clean_artist(artist))} | {match.fold(n) for n in match.artist_names(artist)}
+    return {k for k in keys if k}
+
+
 def pick_best(results: list[dict], title: str, artist: str) -> dict | None:
-    """Choose the result that is the same recording, or None."""
+    """Choose the result that is the same recording, or None. Titles and artists are compared
+    with kanji variants folded together (淚/涙) and with any other name in brackets (太妍 (TAEYEON))."""
     q_title_raw = match.nfkc(title).casefold()
-    q_title = match.norm(match.clean_title(title))
-    q_artist = match.norm(match.first_artist(artist))
-    q_artist_full = match.norm(match.clean_artist(artist))
+    q_title = match.fold(match.clean_title(title))
+    q_artists = _artist_keys(artist)
     best, best_score = None, None
     for r in results:
         if r.get("kind") not in (None, "song"):
             continue
         name, singer = r.get("trackName", ""), r.get("artistName", "")
-        t_sim = match.similarity(q_title, match.norm(match.clean_title(name)))
-        a_res = match.norm(match.clean_artist(singer))
-        a_sim = max(match.similarity(q_artist, a_res), match.similarity(q_artist_full, a_res))
+        t_sim = match.similarity(q_title, match.fold(match.clean_title(name)))
+        a_sim = max((match.similarity(q, a) for q in q_artists for a in _artist_keys(singer)), default=0.0)
         if t_sim < 0.85 or a_sim < 0.6:
             continue
         bad = match.is_bad_version(name, r.get("collectionName"))
@@ -149,8 +156,8 @@ def pick_best(results: list[dict], title: str, artist: str) -> dict | None:
     return best
 
 
-def search_itunes(title: str, artist: str, country: str) -> dict | None:
-    term = f"{match.clean_title(title)} {match.first_artist(artist)}".strip()
+def search_itunes(title: str, artist: str, country: str, term: str | None = None) -> dict | None:
+    term = term or f"{match.clean_title(title)} {match.first_artist(artist)}".strip()
     query = urllib.parse.urlencode({
         "term": term, "country": country, "media": "music", "entity": "song", "limit": 10, "lang": "en_us",
     })
@@ -164,6 +171,26 @@ def search_itunes(title: str, artist: str, country: str) -> dict | None:
         time.sleep(ITUNES_DELAY)
     results = json.loads(body).get("results", [])
     return pick_best(results, title, artist)
+
+
+def search_plan(title: str, artist: str, region: str) -> list[tuple[str, str]]:
+    """(term, store) to try in order until one finds the song.
+
+    1. "title artist" in the chart's own store, then the other one (tw / jp).
+    2. The same with kanji in their Japanese forms (淚そうそう -> 涙そうそう), and with each
+       other name of the artist (太妍 (TAEYEON) -> TAEYEON).
+    3. Titles and artists in the Latin script also in the US store: the tw and jp stores name
+       Western artists in Chinese or Japanese (Britney Spears -> 布蘭妮·斯皮爾斯), which never match."""
+    name = match.clean_title(title)
+    names = match.artist_names(artist) or [""]
+    base = f"{name} {names[0]}".strip()
+    terms = [base, match.nfkc(base).translate(match._KANJI_FOLD)] + [f"{name} {n}".strip() for n in names[1:]]
+    plan = []
+    for term in dict.fromkeys(terms):
+        plan += [(term, region), (term, OTHER[region])]
+    if _LATIN.match(f"{title} {artist}"):
+        plan.append((base, "us"))
+    return plan
 
 
 def candidates(sites: dict[str, dict], cache: dict, today: dt.date) -> list[dict]:
@@ -184,7 +211,7 @@ def candidates(sites: dict[str, dict], cache: dict, today: dt.date) -> list[dict
                     continue
             else:
                 checked = dt.date.fromisoformat(entry.get("checked", "1970-01-01"))
-                if (today - checked).days < RETRY_DAYS:
+                if (today - checked).days < RETRY_DAYS and entry.get("v", 1) >= MATCH_VERSION:
                     continue
         cur = best.get(key)
         if cur is None or row["rank"] < cur["rank"]:
@@ -202,8 +229,8 @@ def lookup(todo: list[dict], cache: dict, max_songs: int, budget: float, save_ev
             break
         try:
             hit, used = None, None
-            for country in (item["region"], OTHER[item["region"]]):
-                hit = search_itunes(item["title"], item["artist"], country)
+            for term, country in search_plan(item["title"], item["artist"], item["region"]):
+                hit = search_itunes(item["title"], item["artist"], country, term)
                 if hit:
                     used = country
                     break
@@ -229,7 +256,7 @@ def lookup(todo: list[dict], cache: dict, max_songs: int, budget: float, save_ev
         elif cache.get(item["key"], {}).get("status") == "ok":
             cache[item["key"]]["rechecked"] = today  # keep the old match; don't downgrade
         else:
-            cache[item["key"]] = {"status": "none", "checked": today}
+            cache[item["key"]] = {"status": "none", "checked": today, "v": MATCH_VERSION}
         if stats["looked_up"] % save_every == 0:
             save_cache(ITUNES_CACHE, cache)
             print(f"  ... {stats['looked_up']} looked up, {stats['found']} found", flush=True)

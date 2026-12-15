@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>KTV 點歌排行榜</title>
   <meta name="description" content="好樂迪、錢櫃、JOYSOUND、DAM 與 KKBOX 每日更新的點歌與串流排行榜">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2026121502">
 </head>
 <body>
   <header class="top">
@@ -42,7 +42,6 @@
         <thead>
           <tr>
             <th class="col-rank" scope="col" data-i18n="colRank">名次</th>
-            <th class="col-change" scope="col" data-i18n="colChange">升降</th>
             <th class="col-song" scope="col" data-i18n="colSong">歌曲</th>
           </tr>
         </thead>
@@ -124,6 +123,7 @@
     <p class="author"><span data-i18n="authorLabel">作者</span><span data-i18n="colon">：</span><a href="https://github.com/Hikari-Tsai" target="_blank" rel="noopener">Hikari (@Hikari-Tsai)</a> · <a href="https://github.com/Hikari-Tsai/ktv-charts" target="_blank" rel="noopener" data-i18n="sourceCode">GitHub 原始碼</a></p>
   </footer>
 
-  <script src="app.js"></script>
+  <!-- Bump ?v= when app.js or style.css change in a way the HTML depends on, so no visitor mixes a new page with a cached old script. -->
+  <script src="app.js?v=2026121502"></script>
 </body>
 </html>

@@ -331,12 +331,12 @@ thead th {
 }
 tbody tr + tr td { border-top: 1px solid var(--border); }
 
-.col-rank { width: 3.2rem; text-align: right; }
-td.col-rank { font-weight: 700; font-variant-numeric: tabular-nums; font-size: 1.05rem; text-align: right; }
-tbody tr.podium td.col-rank { color: var(--accent); }
-
-.col-change { width: 4.2rem; text-align: center; }
-td.col-change { font-size: 0.82rem; font-variant-numeric: tabular-nums; text-align: center; white-space: nowrap; }
+/* Rank with its movement (or the key change in the range finder) under it */
+.col-rank { width: 3.8rem; text-align: center; }
+td.col-rank { font-variant-numeric: tabular-nums; text-align: center; vertical-align: top; padding-top: 30px; }  /* level with the cover, not the middle of a tall row */
+.rank-num { font-weight: 700; font-size: 1.35rem; line-height: 1.1; }
+tbody tr.podium .rank-num { color: var(--accent); font-size: 1.55rem; }
+.rank-change { margin-top: 3px; font-size: 0.78rem; white-space: nowrap; }
 .up { color: var(--up); }
 .down { color: var(--down); }
 .same, .none { color: var(--muted); }
@@ -617,7 +617,7 @@ td.col-change { font-size: 0.82rem; font-variant-numeric: tabular-nums; text-ali
 .btn.search { --c: var(--muted); border-style: dashed; }
 .btn[aria-expanded="true"] { background: var(--c); color: #fff; }
 
-tbody tr.player-row td { border-top: 0; padding-top: 0; padding-bottom: 12px; padding-left: calc(3.2rem + 4.2rem + 10px); }
+tbody tr.player-row td { border-top: 0; padding-top: 0; padding-bottom: 12px; padding-left: calc(3.8rem + 10px); }
 .player {
   display: block;
   width: 100%;
@@ -664,18 +664,23 @@ td.col-song.has-aes { display: flex; gap: 14px; align-items: flex-start; }
 .song-main { flex: 1 1 auto; min-width: 0; }
 
 /* Cover art from Apple, unchanged (no crop or filter), linking to the song on Apple Music */
-.song-body { display: flex; gap: 12px; align-items: flex-start; flex: 1 1 auto; min-width: 0; }
+.song-body { display: flex; gap: 14px; align-items: flex-start; flex: 1 1 auto; min-width: 0; }
 .song-art {
   flex: 0 0 auto;
-  width: 60px;
-  height: 60px;
+  width: 88px;
+  height: 88px;
   margin-top: 2px;
-  border-radius: 6px;
+  border-radius: 8px;
   overflow: hidden;
-  background: var(--border);
+  background: var(--bg);
+  /* the frame sits around the cover so dark covers stand out from a dark page; the image itself is untouched */
+  box-shadow: 0 0 0 1px var(--border), 0 2px 6px rgb(0 0 0 / 0.18);
+  transition: box-shadow 0.15s;
 }
+a.song-art:hover, a.song-art:focus-visible { box-shadow: 0 0 0 2px var(--accent), 0 3px 10px rgb(0 0 0 / 0.25); outline: none; }
 .song-art img { display: block; width: 100%; height: 100%; }
-.song-art-empty { opacity: 0.5; }
+.song-art-empty { display: grid; place-items: center; color: var(--muted); box-shadow: 0 0 0 1px var(--border); }
+.song-art-empty svg { width: 34%; height: 34%; opacity: 0.55; }
 .aes {
   flex: 0 0 auto;
   width: 9.6rem;
@@ -722,8 +727,8 @@ td.col-song.has-aes { display: flex; gap: 14px; align-items: flex-start; }
 @media (max-width: 600px) {
   td.col-song.has-aes { flex-direction: column; gap: 8px; }
   td.col-song.has-aes .song-body { align-self: stretch; }
-  .song-body { gap: 9px; }
-  .song-art { width: 44px; height: 44px; }
+  .song-body { gap: 10px; }
+  .song-art { width: 56px; height: 56px; border-radius: 6px; }
   .aes { width: auto; align-self: stretch; padding: 6px 8px; }
   .aes-total { display: flex; align-items: center; gap: 8px; }
   .aes-total .stars { order: 3; }
@@ -734,10 +739,12 @@ td.col-song.has-aes { display: flex; gap: 14px; align-items: flex-start; }
   th, td { padding: 8px 4px; }
   th:first-child, td:first-child { padding-left: 8px; }
   th:last-child, td:last-child { padding-right: 8px; }
-  .col-rank { width: 2rem; }
-  .col-change { width: 2.6rem; }
+  .col-rank { width: 2.6rem; }
   tbody tr.player-row td { padding-left: 8px; }
-  td.col-rank { font-size: 0.95rem; }
+  td.col-rank { padding-top: 18px; }
+  .rank-num { font-size: 1.1rem; }
+  tbody tr.podium .rank-num { font-size: 1.25rem; }
+  .rank-change { font-size: 0.72rem; }
   .song-title { font-size: 0.92rem; }
   .song-sub { font-size: 0.78rem; }
   .song-links { gap: 5px; }

@@ -159,6 +159,48 @@ class ItunesPickTest(unittest.TestCase):
         self.assertEqual(enrich.pick_best(res, "甲乙丙丁Strangers - 你我怎麼兩清", "李佳薇 (Jess Lee)")["trackId"], 9)
 
 
+    def test_other_artist_name_kanji_variants_and_feat(self):
+        self.assertEqual(enrich.pick_best([self.r("Unspecial", "TAEYEON", tid=3)], "Unspecial", "太妍 (TAEYEON)")["trackId"], 3)
+        self.assertEqual(enrich.pick_best([self.r("涙そうそう", "夏川りみ", tid=4)], "淚そうそう", "夏川りみ")["trackId"], 4)
+        self.assertEqual(enrich.pick_best([self.r("喜歡妳", "Beyond", tid=5)], "喜歡你", "Beyond")["trackId"], 5)
+        self.assertEqual(enrich.pick_best([self.r("メルト", "ryo (supercell)", tid=6)], "メルト", "supercell feat.初音ミク")["trackId"], 6)
+        self.assertEqual(match.artist_names("太妍 (TAEYEON)"), ["太妍", "TAEYEON"])
+        self.assertEqual(match.first_artist("wowaka feat.初音ミク"), "wowaka")
+
+    def test_search_plan(self):
+        self.assertEqual(enrich.search_plan("Toxic", "Britney Spears", "tw"),
+                         [("Toxic Britney Spears", "tw"), ("Toxic Britney Spears", "jp"), ("Toxic Britney Spears", "us")])
+        self.assertEqual(enrich.search_plan("淚そうそう", "太妍 (TAEYEON)", "jp"),
+                         [("淚そうそう 太妍", "jp"), ("淚そうそう 太妍", "tw"), ("涙そうそう 太妍", "jp"), ("涙そうそう 太妍", "tw"),
+                          ("淚そうそう TAEYEON", "jp"), ("淚そうそう TAEYEON", "tw")])
+
+    def test_lookup_tries_the_us_store(self):
+        local = {"kind": "song", "trackId": 1, "trackName": "Toxic", "artistName": "ブリトニー・スピアーズ"}
+        us = dict(local, trackId=2, artistName="Britney Spears", primaryGenreName="Pop")
+
+        def fake(url, headers=None):
+            return json.dumps({"results": [us if "country=us" in url else local]})
+
+        cache = {}
+        todo = [{"key": "k", "title": "TOXIC", "artist": "BRITNEY SPEARS", "region": "jp"}]
+        with mock.patch.object(enrich, "get_text", side_effect=fake) as got, mock.patch.object(enrich.time, "sleep"), \
+                mock.patch.object(enrich, "save_cache"):
+            enrich.lookup(todo, cache, 10, 60)
+        self.assertEqual((cache["k"]["id"], cache["k"]["cc"], got.call_count), (2, "us", 3))
+
+    def test_skips_mixes(self):
+        res = [self.r("メルト 10th ANNIVERSARY MIX", "ryo (supercell) × やなぎなぎ", tid=8)]
+        self.assertIsNone(enrich.pick_best(res, "メルト", "supercell feat.初音ミク"))
+
+    def test_old_misses_retry_once(self):
+        sites = {"holiday": {"charts": [{"id": "a", "rows": [{"rank": 1, "title": "Toxic", "artist": "Britney Spears"}]}]}}
+        key = match.song_key("Toxic", "Britney Spears")
+        today = dt.date(2026, 12, 15)
+        cache = {key: {"status": "none", "checked": "2026-12-10"}}
+        self.assertEqual(len(enrich.candidates(sites, cache, today)), 1)
+        cache[key]["v"] = enrich.MATCH_VERSION
+        self.assertEqual(enrich.candidates(sites, cache, today), [])
+
 class EnrichTest(unittest.TestCase):
     def sites(self):
         return {
@@ -172,7 +214,7 @@ class EnrichTest(unittest.TestCase):
     def test_candidates_order_and_retry(self):
         sites = self.sites()
         today = dt.date(2026, 11, 4)
-        cache = {match.song_key("擱淺", "周杰倫"): {"status": "none", "checked": "2026-11-01"}}
+        cache = {match.song_key("擱淺", "周杰倫"): {"status": "none", "checked": "2026-11-01", "v": enrich.MATCH_VERSION}}
         keys = [c["key"] for c in enrich.candidates(sites, cache, today)]
         self.assertNotIn(match.song_key("擱淺", "周杰倫"), keys)  # not found 3 days ago: wait
         cache[match.song_key("擱淺", "周杰倫")]["checked"] = "2026-09-01"

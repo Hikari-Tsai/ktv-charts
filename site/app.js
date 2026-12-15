@@ -805,16 +805,23 @@ function artUrl(art, size) {
   return art.startsWith("http") ? art : `${ART_HOST}${art}/${size}x${size}bb.jpg`;
 }
 
+const NOTE_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 17.5V6.2l10-2.2v11.3a3 3 0 1 1-2-2.83V7.3l-6 1.33v8.87a3 3 0 1 1-2-2.83z"/></svg>';
+
 function coverArt(row) {
-  if (!row.art || !row.apple) return el("span", { class: "song-art song-art-empty", "aria-hidden": "true" });
+  if (!row.art || !row.apple) {
+    // No Apple track: a note in place of the cover keeps the rows lined up.
+    const empty = el("span", { class: "song-art song-art-empty", "aria-hidden": "true" });
+    empty.innerHTML = NOTE_ICON;
+    return empty;
+  }
   const label = t("artHint", { title: row.title });
   return el("a", { class: "song-art", href: appleLink(row).href, target: "_blank", rel: "noopener", title: label, "aria-label": label },
     el("img", {
-      src: artUrl(row.art, 60),
-      srcset: `${artUrl(row.art, 60)} 1x, ${artUrl(row.art, 120)} 2x`,
+      src: artUrl(row.art, 88),
+      srcset: `${artUrl(row.art, 88)} 1x, ${artUrl(row.art, 176)} 2x`,
       alt: "",
-      width: "60",
-      height: "60",
+      width: "88",
+      height: "88",
       loading: "lazy",
       decoding: "async",
       referrerpolicy: "no-referrer",
@@ -1036,7 +1043,7 @@ function togglePlayer(songRow, button, kind, src, query) {
     referrerpolicy: "strict-origin-when-cross-origin",
   });
   iframe.style.height = cfg.height + "px";
-  const row = el("tr", { class: "player-row" }, el("td", { colspan: "3", class: "player-cell" }, iframe));
+  const row = el("tr", { class: "player-row" }, el("td", { colspan: "2", class: "player-cell" }, iframe));
   songRow.after(row);
   button.setAttribute("aria-expanded", "true");
   openPlayer = { row, button };
@@ -1466,15 +1473,16 @@ function renderRows(chart, tbody, start) {
     const body = el("div", { class: "song-body" }, coverArt(row), main);
     const songCellNode = el("td", { class: score ? "col-song has-aes" : "col-song" }, body, score);
     const tr = el("tr", { class: row.rank <= 3 ? "podium" : null },
-      el("td", { class: "col-rank", text: String(row.rank) }),
-      el("td", { class: "col-change" }, chart.kind === RANGE_ID ? keyCell(row) : changeCell(row, chart)),
+      el("td", { class: "col-rank" },
+        el("div", { class: "rank-num", text: String(row.rank) }),
+        el("div", { class: "rank-change" }, chart.kind === RANGE_ID ? keyCell(row) : changeCell(row, chart))),
       songCellNode);
     main.append(linkRow(row, tr));
     frag.append(tr);
   }
   if (end < chart.rows.length) {
     const button = el("button", { type: "button", class: "more-rows", text: t("moreRows", { n: chart.rows.length - end }) });
-    const tr = el("tr", { class: "more-row" }, el("td", { colspan: "3" }, button));
+    const tr = el("tr", { class: "more-row" }, el("td", { colspan: "2" }, button));
     const next = () => {
       moreRowsObserver?.disconnect();
       tr.remove();
@@ -1725,7 +1733,8 @@ async function render() {
   if (!state.index) return;
   renderSourceTabs();
   renderSourceIntro();
-  $("#ranking .col-change").textContent = t(state.source === RANGE_ID ? "colKey" : "colChange");
+  // One column: the rank with its movement (or, in the range finder, the key change) under it.
+  $("#ranking th.col-rank").textContent = t(state.source === RANGE_ID ? "colKey" : "colRank");
   if (state.source === RANGE_ID) {
     await renderRangeFinder(token);
     return;
