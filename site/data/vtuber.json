@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "cover",
  "site_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
- "checked_at": "2026-12-15T12:00:51+08:00",
+ "checked_at": "2026-12-15T17:18:04+08:00",
  "errors": [],
  "charts": [
   {
@@ -12903,12 +12903,21 @@
       ]
      },
      "info": {
+      "lyricist": [
+       "蝶々P"
+      ],
+      "composer": [
+       "蝶々P"
+      ],
       "year": "2011",
-      "released": "2011-11-02",
+      "released": "2011-08-03",
       "label": "EXIT TUNES",
       "album": "Glorious World",
+      "isrc": "JPC231100235",
       "copyright": "℗ 2011 EXIT TUNES",
+      "mb": "1badbeae-ca1a-446e-a3f7-fbc08c3546df",
       "src": [
+       "mb",
        "apple"
       ]
      }
@@ -17349,7 +17358,7 @@
    ],
    "period_key": "2026-12-15",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T12:00:51+08:00",
+   "fetched_at": "2026-12-15T17:18:04+08:00",
    "stale": false
   },
   {
@@ -17361,7 +17370,7 @@
    },
    "period": "2026/09/17 ~ 2026/12/15",
    "source_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
-   "videos": 225,
+   "videos": 226,
    "rows": [
     {
      "rank": 1,
@@ -18288,6 +18297,21 @@
      ],
      "last_rank": 5,
      "is_new": false
+    },
+    {
+     "rank": 15,
+     "title": "恋だろ",
+     "artist": "",
+     "covers": 1,
+     "cover_video": "KyRvqsO-5zM",
+     "performers": [
+      [
+       "塞西埃伊 CirceAeaea",
+       "KyRvqsO-5zM"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true
     },
     {
      "rank": 15,
@@ -23708,7 +23732,7 @@
     },
     {
      "rank": 15,
-     "title": "*. デビットビット",
+     "title": "デビットビット",
      "artist": "",
      "covers": 1,
      "cover_video": "crGFaCXbKgg",
@@ -23718,8 +23742,8 @@
        "crGFaCXbKgg"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true
     },
     {
      "rank": 15,
@@ -28308,12 +28332,21 @@
       ]
      },
      "info": {
+      "lyricist": [
+       "蝶々P"
+      ],
+      "composer": [
+       "蝶々P"
+      ],
       "year": "2011",
-      "released": "2011-11-02",
+      "released": "2011-08-03",
       "label": "EXIT TUNES",
       "album": "Glorious World",
+      "isrc": "JPC231100235",
       "copyright": "℗ 2011 EXIT TUNES",
+      "mb": "1badbeae-ca1a-446e-a3f7-fbc08c3546df",
       "src": [
+       "mb",
        "apple"
       ]
      }
@@ -28534,7 +28567,7 @@
    ],
    "period_key": "2026-09-17_2026-12-15",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T12:00:51+08:00",
+   "fetched_at": "2026-12-15T17:18:04+08:00",
    "stale": false
   }
  ]
