@@ -585,7 +585,7 @@ flowchart LR
 ```
 
 - `title`、`artist`：照排行榜上的寫法填（從網頁複製最保險）。比對時和全站一樣用 song key（`match.song_key()`：去掉括號與副標、不分大小寫、空白與符號），所以 `White Christmas [ホワイト・クリスマス]` 寫成 `White Christmas` 也可以。同一首歌在不同榜寫法不同（例如 JOYSOUND 全大寫、DAM 加日文譯名），song key 一樣時寫一筆就好，不一樣時每種寫法各寫一筆。
-- `apple`：`商店代碼/曲目 ID`，從 Apple Music 歌曲網址取得：`https://music.apple.com/jp/album/…?i=1535611619` 的商店代碼是 `jp`、曲目 ID 是 `?i=` 後面的數字。台灣、日本、美國商店（`tw`、`jp`、`us`）都可以。
+- `apple`：`商店代碼/曲目 ID`，從 Apple Music 歌曲網址取得：`https://music.apple.com/jp/album/…?i=1535611619` 的商店代碼是 `jp`、曲目 ID 是 `?i=` 後面的數字。台灣、日本、美國商店（`tw`、`jp`、`us`）最常用；只有其他國家商店才有的歌（例如韓國 `kr`）也可以。
 - `apple: null`：確定 iTunes 上沒有（廣告歌、KTV 自製曲、未上架的歌），以後不再搜尋，網頁顯示搜尋連結。也可以用來擋掉自動比對對錯的歌。
 - `note`：給人看的備註，程式不讀。建議寫為什麼要指定，例如「正確歌名是『雪の華』」「iTunes 上是 CHAGE and ASKA」。
 
