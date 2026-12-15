@@ -208,8 +208,8 @@ def query(segs: list[str]) -> str:
 def pick(results: list[dict], segs: list[str]) -> dict | None:
     """The iTunes result whose title is one piece of the cover title and whose artist is another
     piece or appears elsewhere in it. With no artist in the title, only an exact title match counts."""
-    keys = [match.norm(match.clean_title(s)) for s in segs[:5]]
-    whole = match.norm(" ".join(segs))
+    keys = [match.fold(match.clean_title(s)) for s in segs[:5]]
+    whole = match.fold(" ".join(segs))
     best, best_score = None, None
     for order, r in enumerate(results):
         if r.get("kind") not in (None, "song"):
@@ -217,8 +217,8 @@ def pick(results: list[dict], segs: list[str]) -> dict | None:
         name, artist = r.get("trackName", ""), r.get("artistName", "")
         if match.is_bad_version(name, r.get("collectionName")) and not match.is_bad_version(*segs):
             continue
-        n_name = match.norm(match.clean_title(name))
-        a_full, a_first = match.norm(match.clean_artist(artist)), match.norm(match.first_artist(artist))
+        n_name = match.fold(match.clean_title(name))  # 晚餐歌 in the cover title, 晩餐歌 on iTunes
+        a_full, a_first = match.fold(match.clean_artist(artist)), match.fold(match.first_artist(artist))
         if not n_name:
             continue
         sims = [match.similarity(k, n_name) for k in keys]
@@ -253,7 +253,7 @@ def display_title(name: str) -> str:
 def song_group(name: str, artist: str) -> str:
     """Grouping key for an identified song: clean title plus first artist, so single and album
     releases of the same song fall together."""
-    return match.norm(match.clean_title(name)) + "|" + match.norm(match.first_artist(artist))
+    return match.fold(match.clean_title(name)) + "|" + match.fold(match.first_artist(artist))
 
 
 def guess(segs: list[str], known_artists: set[str]) -> tuple[str, str]:
@@ -261,6 +261,6 @@ def guess(segs: list[str], known_artists: set[str]) -> tuple[str, str]:
     known artist is the title; the other one, if any, the artist."""
     if not segs:
         return "", ""
-    if len(segs) > 1 and match.norm(match.first_artist(segs[0])) in known_artists:
+    if len(segs) > 1 and match.fold(match.first_artist(segs[0])) in known_artists:
         return segs[1], segs[0]
     return segs[0], (segs[1] if len(segs) > 1 else "")

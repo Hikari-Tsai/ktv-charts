@@ -771,6 +771,73 @@ class VtuberChartTest(unittest.TestCase):
         self.assertEqual(artists, {"Mela!": "緑黃色社會", "Lemon": "米津玄師", "海の幽霊": "米津玄師",
                                    "知らない歌": "米津玄師"})
 
+    def test_channel_alias_is_not_a_song(self):
+        songs_sung = ["Stellar Stellar", "悪魔の子", "勿忘", "プロポーズ"]
+        videos = {f"r{i}": {"t": f"凌潮 raxio 『{name}』cover", "ch": "凌潮", "pub": f"2026-11-0{i + 1}"}
+                  for i, name in enumerate(songs_sung)}
+        # A channel that sings many songs of one artist writes her name every time: not an alias.
+        videos.update({f"s{i}": {"t": f"{name} / 星街すいせい cover", "ch": "S", "pub": f"2026-10-0{i + 1}"}
+                       for i, name in enumerate(["comet", "ビビデバ", "Stellar Stellar"])})
+        # Two titles are not enough to call a piece a name.
+        videos.update({f"t{i}": {"t": f"Tilu 『{name}』cover", "ch": "T Ch.", "pub": f"2026-09-0{i + 1}"}
+                       for i, name in enumerate(["晴天", "Lemon"])})
+        songs = {match.norm("Stellar Stellar 星街すいせい"): {"status": "ok", "name": "Stellar Stellar",
+                                                         "artist": "星街すいせい", "id": 1}}
+        aliases = vtuber.channel_aliases(videos, songs)
+        self.assertEqual(aliases, {"凌潮": {"raxio"}})  # not 星街すいせい, not Tilu
+        self.assertEqual(vtuber.term_of(videos["r0"], aliases)[0], ["Stellar Stellar"])
+        self.assertIn("星街すいせい", vtuber.term_of(videos["s0"], aliases)[0])
+        titles = {g["title"]: len(g["videos"]) for g in vtuber.group_covers(videos, songs).values()}
+        self.assertNotIn("raxio", titles)
+        self.assertEqual(titles["Stellar Stellar"], 2)  # 凌潮's cover joins the S channel's
+
+    def test_kanji_variants_fold_together(self):
+        self.assertEqual(match.fold("晚餐歌"), match.fold("晩餐歌"))
+        self.assertEqual(match.fold("偽顏"), match.fold("偽顔"))
+        self.assertEqual(match.fold("戀愛裁判"), "恋愛裁判")
+        self.assertEqual(match.norm("晚餐歌"), "晚餐歌")  # cache keys are untouched
+        videos = {
+            "v1": {"t": "晩餐歌 / tuki. cover by A", "ch": "A", "pub": "2026-11-01"},
+            "v2": {"t": "晚餐歌 / tuki (cover)", "ch": "B", "pub": "2026-11-02"},   # Traditional 晚, not on iTunes
+        }
+        songs = {match.norm(vtuber.term_of(videos["v1"])[1]): {"status": "ok", "name": "晩餐歌", "artist": "tuki.", "id": 1},
+                 match.norm(vtuber.term_of(videos["v2"])[1]): {"status": "none"}}
+        groups = list(vtuber.group_covers(videos, songs).values())
+        self.assertEqual([(g["title"], sorted(g["videos"])) for g in groups], [("晩餐歌", ["v1", "v2"])])
+        hit = covers.pick([{"kind": "song", "trackName": "偽顔", "artistName": "yama"}], ["偽顏", "yama"])
+        self.assertEqual(hit["trackName"], "偽顔")
+
+    def test_override_names_the_song(self):
+        videos = {
+            "v1": {"t": "I Really Want to Stay at Your House【歌ってみた】", "ch": "A", "pub": "2026-11-01"},
+            "v2": {"t": "I Really Want To Stay At Your House / cover by B", "ch": "B", "pub": "2026-11-02"},
+            "v3": {"t": "Lemon / 米津玄師 cover by C", "ch": "C", "pub": "2026-11-03"},
+        }
+        term = lambda v: match.norm(vtuber.term_of(videos[v])[1])
+        songs = {term("v1"): {"status": "ok", "name": "I Really Want to Stay at Your House (Cover)",
+                              "artist": "JustCosplaySings", "id": 9},
+                 term("v2"): {"status": "none"},
+                 term("v3"): {"status": "ok", "name": "Lemon", "artist": "米津玄師", "id": 2}}
+        overrides = [{"title": "I Really Want to Stay at Your House", "cc": "us", "id": 5}]
+        itunes = {match.song_key("I Really Want to Stay At Your House", "Rosa Walton"): {"status": "none"}}
+        with mock.patch.object(vtuber, "get_text", return_value=json.dumps({"results": [
+                {"trackId": 5, "trackName": "I Really Want to Stay At Your House", "artistName": "Rosa Walton",
+                 "primaryGenreName": "Soundtrack"}]})), mock.patch.object(vtuber.time, "sleep"):
+            self.assertEqual(vtuber.resolve_overrides(overrides, songs, itunes, dt.date(2026, 12, 15)), 1)
+            self.assertEqual(vtuber.resolve_overrides(overrides, songs, itunes, dt.date(2026, 12, 15)), 0)  # cached
+        self.assertEqual(songs["apple:us/5"]["artist"], "Rosa Walton")
+        self.assertEqual(itunes[match.song_key("I Really Want to Stay At Your House", "Rosa Walton")]["id"], 5)
+        groups = {g["title"]: (g["artist"], sorted(g["videos"])) for g in vtuber.group_covers(videos, songs, overrides).values()}
+        self.assertEqual(groups, {"I Really Want to Stay At Your House": ("Rosa Walton", ["v1", "v2"]),
+                                  "Lemon": ("米津玄師", ["v3"])})
+
+    def test_load_overrides_skips_bad_entries(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "o.json"
+            path.write_text(json.dumps({"songs": [{"title": "A", "apple": "jp/123"}, {"title": "B", "apple": "123"},
+                                                  {"apple": "jp/1"}]}), encoding="utf-8")
+            self.assertEqual([(o["title"], o["cc"], o["id"]) for o in vtuber.load_overrides(path)], [("A", "jp", 123)])
+
     def test_identify_caches_and_shares_with_itunes(self):
         videos = {"v1": {"t": "Lemon / 米津玄師 cover by H", "ch": "H"},
                   "v2": {"t": "Lemon / 米津玄師【Cover】I", "ch": "I"},
