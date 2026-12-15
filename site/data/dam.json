@@ -8,7 +8,7 @@
  "region": "jp",
  "kind": "ktv",
  "site_url": "https://www.clubdam.com/",
- "checked_at": "2026-12-15T17:05:00+08:00",
+ "checked_at": "2026-12-15T17:45:01+08:00",
  "errors": [],
  "charts": [
   {
@@ -6489,7 +6489,7 @@
    ],
    "period_key": "2026-12-14",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:04:51+08:00",
+   "fetched_at": "2026-12-15T17:44:52+08:00",
    "stale": false
   },
   {
@@ -12960,7 +12960,7 @@
    ],
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:04:51+08:00",
+   "fetched_at": "2026-12-15T17:44:52+08:00",
    "stale": false
   },
   {
@@ -19420,7 +19420,7 @@
    ],
    "period_key": "2026-11-01_2026-11-30",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:04:51+08:00",
+   "fetched_at": "2026-12-15T17:44:52+08:00",
    "stale": false
   },
   {
@@ -20945,6 +20945,33 @@
      "genre": "J-Pop",
      "apple": "jp/307224652",
      "art": "Music124/v4/d8/b4/78/d8b47829-d6b0-4fad-9221-6332a120fd4e/mzi.cjaybjxk.jpg",
+     "bpm": 150,
+     "range": {
+      "low": 59,
+      "high": 69,
+      "m": {
+       "v": "high",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.96,
+      3.6,
+      3.75,
+      3.68,
+      3.7
+     ],
+     "tags": {
+      "genre": [
+       "Pop Rock",
+       "AOR"
+      ]
+     },
      "info": {
       "year": "1984",
       "released": "1984-01-01",
@@ -24523,6 +24550,40 @@
      "genre": "Rock",
      "apple": "jp/259672926",
      "art": "Music/04/75/1b/mzi.zuzyecrg.jpg",
+     "bpm": 195,
+     "range": {
+      "low": 57,
+      "high": 67,
+      "m": {
+       "v": "high",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.06,
+      3.87,
+      3.87,
+      3.78,
+      3.77
+     ],
+     "tags": {
+      "genre": [
+       "Punk"
+      ],
+      "mood": [
+       "happy"
+      ],
+      "instrument": [
+       "bass",
+       "electricguitar",
+       "drums"
+      ]
+     },
      "info": {
       "lyricist": [
        "真島昌利"
@@ -25488,7 +25549,7 @@
    ],
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:04:53+08:00",
+   "fetched_at": "2026-12-15T17:44:53+08:00",
    "stale": false
   },
   {
@@ -28556,6 +28617,32 @@
      "apple": "jp/6835302493",
      "art": "Music211/v4/3b/0a/f4/3b0af4e7-c5ed-5326-ee46-2400008daa79/29851.jpg",
      "spotify": "6hubv4ZErO7ZyO1iZ9rBlw",
+     "bpm": 147,
+     "range": {
+      "low": 52,
+      "high": 62,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 1,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.82,
+      3.5,
+      3.52,
+      3.49,
+      3.55
+     ],
+     "tags": {
+      "instrument": [
+       "synthesizer"
+      ]
+     },
      "info": {
       "lyricist": [
        "松井五郎"
@@ -30614,6 +30701,36 @@
      "genre": "Soundtrack",
      "apple": "jp/1436801362",
      "art": "Music116/v4/19/6b/26/196b26f1-375f-4272-d5e3-6d8c1d3b64d9/18UMGIM48431.rgb.jpg",
+     "bpm": 98,
+     "range": {
+      "low": 59,
+      "high": 67,
+      "m": {
+       "v": "high",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.13,
+      3.9,
+      3.87,
+      3.77,
+      3.54
+     ],
+     "tags": {
+      "genre": [
+       "Renaissance"
+      ],
+      "mood": [
+       "relaxed",
+       "sad"
+      ]
+     },
      "info": {
       "lyricist": [
        "Glenn Slater"
@@ -31917,7 +32034,7 @@
    ],
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:04:54+08:00",
+   "fetched_at": "2026-12-15T17:44:55+08:00",
    "stale": false
   },
   {
@@ -35816,6 +35933,44 @@
      "apple": "jp/726965333",
      "art": "Features115/v4/fe/3f/43/fe3f43b1-02d2-5549-c614-e4322aa5a089/dj.lhooxknc.jpg",
      "spotify": "0vENG11oPsLk9PCCH28M7S",
+     "bpm": 95,
+     "range": {
+      "low": 57,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.65,
+      3.26,
+      3.48,
+      3.36,
+      3.49
+     ],
+     "tags": {
+      "genre": [
+       "Punk"
+      ],
+      "mood": [
+       "aggressive",
+       "danceable",
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "bass",
+       "electricguitar"
+      ]
+     },
      "info": {
       "year": "2010",
       "released": "2010-11-14",
@@ -37167,6 +37322,39 @@
      "genre": "J-Pop",
      "apple": "jp/456037044",
      "art": "Music/68/44/f2/mzi.ypxrpnnx.jpg",
+     "bpm": 171,
+     "range": {
+      "low": 58,
+      "high": 78,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "vhigh"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.46,
+      2.92,
+      3.0,
+      3.16,
+      3.06
+     ],
+     "tags": {
+      "genre": [
+       "Folk Metal"
+      ],
+      "mood": [
+       "aggressive"
+      ],
+      "instrument": [
+       "guitar",
+       "synthesizer"
+      ]
+     },
      "info": {
       "year": "2011",
       "released": "2011-05-18",
@@ -37989,7 +38177,7 @@
    ],
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:04:55+08:00",
+   "fetched_at": "2026-12-15T17:44:56+08:00",
    "stale": false
   },
   {
@@ -44410,7 +44598,7 @@
    ],
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:04:56+08:00",
+   "fetched_at": "2026-12-15T17:44:57+08:00",
    "stale": false
   },
   {
@@ -50100,7 +50288,7 @@
    ],
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:04:57+08:00",
+   "fetched_at": "2026-12-15T17:44:59+08:00",
    "stale": false
   },
   {
@@ -51721,7 +51909,7 @@
      "apple": "tw/1444029870",
      "art": "Music116/v4/00/77/11/00771162-0324-9508-ca3f-f703791eb97b/15UMGIM52165.rgb.jpg",
      "spotify": "27RYrbL6S02LNVhDWVl38b",
-     "bpm": 147,
+     "bpm": 148,
      "range": {
       "low": 52,
       "high": 66,
@@ -51736,11 +51924,11 @@
       "fit": "m"
      },
      "aes": [
-      4.29,
-      4.14,
-      4.27,
-      3.96,
-      3.97
+      3.87,
+      3.73,
+      3.92,
+      3.5,
+      3.69
      ],
      "tags": {
       "genre": [
@@ -56383,7 +56571,7 @@
    ],
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:04:58+08:00",
+   "fetched_at": "2026-12-15T17:45:00+08:00",
    "stale": false
   },
   {
@@ -58040,6 +58228,36 @@
      "genre": "Soundtrack",
      "apple": "jp/1436801362",
      "art": "Music116/v4/19/6b/26/196b26f1-375f-4272-d5e3-6d8c1d3b64d9/18UMGIM48431.rgb.jpg",
+     "bpm": 98,
+     "range": {
+      "low": 59,
+      "high": 67,
+      "m": {
+       "v": "high",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.13,
+      3.9,
+      3.87,
+      3.77,
+      3.54
+     ],
+     "tags": {
+      "genre": [
+       "Renaissance"
+      ],
+      "mood": [
+       "relaxed",
+       "sad"
+      ]
+     },
      "info": {
       "lyricist": [
        "Glenn Slater"
@@ -60925,6 +61143,32 @@
      "genre": "J-Pop",
      "apple": "jp/389314746",
      "art": "Music/2f/7d/a8/mzi.uocmjjff.jpg",
+     "bpm": 144,
+     "range": {
+      "low": 48,
+      "high": 61,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": -1,
+       "oct": 12
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.79,
+      3.64,
+      3.63,
+      3.49,
+      3.27
+     ],
+     "tags": {
+      "mood": [
+       "relaxed"
+      ]
+     },
      "info": {
       "year": "2004",
       "released": "2004-01-21",
@@ -62204,6 +62448,34 @@
      "genre": "Soundtrack",
      "apple": "jp/1465034099",
      "art": "Music211/v4/df/eb/f1/dfebf11f-2967-e464-1a18-240ab569bb0a/19UMGIM46379.rgb.jpg",
+     "bpm": 118,
+     "range": {
+      "low": 47,
+      "high": 74,
+      "m": {
+       "v": "vhigh"
+      },
+      "f": {
+       "v": "wide"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.31,
+      4.16,
+      4.17,
+      4.04,
+      3.98
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed",
+       "sad"
+      ]
+     },
      "info": {
       "year": "2019",
       "released": "2019-05-31",
@@ -62218,7 +62490,7 @@
    ],
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:05:00+08:00",
+   "fetched_at": "2026-12-15T17:45:01+08:00",
    "stale": false
   }
  ]

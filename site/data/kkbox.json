@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "streaming",
  "site_url": "https://kma.kkbox.com/charts/?terr=tw&lang=tc",
- "checked_at": "2026-12-15T17:05:22+08:00",
+ "checked_at": "2026-12-15T17:45:24+08:00",
  "errors": [],
  "charts": [
   {
@@ -3045,7 +3045,7 @@
    ],
    "period_key": "2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:05:01+08:00",
+   "fetched_at": "2026-12-15T17:45:03+08:00",
    "stale": false
   },
   {
@@ -6130,7 +6130,7 @@
    ],
    "period_key": "2026-12-04_2026-12-10",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:05:03+08:00",
+   "fetched_at": "2026-12-15T17:45:04+08:00",
    "stale": false
   },
   {
@@ -9537,7 +9537,7 @@
    ],
    "period_key": "2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:05:05+08:00",
+   "fetched_at": "2026-12-15T17:45:06+08:00",
    "stale": false
   },
   {
@@ -12877,7 +12877,7 @@
    ],
    "period_key": "2026-12-04_2026-12-10",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:05:06+08:00",
+   "fetched_at": "2026-12-15T17:45:08+08:00",
    "stale": false
   },
   {
@@ -15468,7 +15468,7 @@
    ],
    "period_key": "2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:05:08+08:00",
+   "fetched_at": "2026-12-15T17:45:10+08:00",
    "stale": false
   },
   {
@@ -18345,7 +18345,7 @@
    ],
    "period_key": "2026-12-04_2026-12-10",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:05:10+08:00",
+   "fetched_at": "2026-12-15T17:45:11+08:00",
    "stale": false
   },
   {
@@ -21611,7 +21611,7 @@
    ],
    "period_key": "2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:05:11+08:00",
+   "fetched_at": "2026-12-15T17:45:13+08:00",
    "stale": false
   },
   {
@@ -24889,7 +24889,7 @@
    ],
    "period_key": "2026-12-04_2026-12-10",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:05:13+08:00",
+   "fetched_at": "2026-12-15T17:45:15+08:00",
    "stale": false
   },
   {
@@ -25095,6 +25095,40 @@
      "genre": "K-Pop",
      "apple": "jp/1843518968",
      "art": "Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg",
+     "bpm": 101,
+     "range": {
+      "low": 61,
+      "high": 71,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.58,
+      4.41,
+      4.46,
+      4.33,
+      4.33
+     ],
+     "tags": {
+      "genre": [
+       "Synth-pop",
+       "Dance-pop"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "guitar"
+      ]
+     },
      "info": {
       "year": "2025",
       "released": "2025-10-15",
@@ -25238,6 +25272,40 @@
      "apple": "tw/6835781901",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "7dvxFnqujilfkzyHkfht5b",
+     "bpm": 85,
+     "range": {
+      "low": 57,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.49,
+      4.34,
+      4.44,
+      4.28,
+      4.18
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "danceable"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -25317,6 +25385,37 @@
      "apple": "tw/6835781902",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "5YHMcUwUMlbHCBHahelF9K",
+     "bpm": 110,
+     "range": {
+      "low": 54,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 3,
+       "oct": -12
+      },
+      "f": {
+       "v": "high"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.49,
+      4.37,
+      4.45,
+      4.19,
+      4.28
+     ],
+     "tags": {
+      "genre": [
+       "Dance-pop"
+      ],
+      "mood": [
+       "danceable",
+       "party",
+       "happy"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -25493,6 +25592,40 @@
      "apple": "tw/6835781905",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "3WtpVl9VyAaQUtwJQbO4Zl",
+     "bpm": 109,
+     "range": {
+      "low": 59,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.55,
+      4.31,
+      4.42,
+      4.32,
+      4.14
+     ],
+     "tags": {
+      "genre": [
+       "Indie Pop"
+      ],
+      "mood": [
+       "danceable"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -25516,6 +25649,39 @@
      "apple": "tw/6835781904",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "7pyir8hmqwsHAr6OvRw3hx",
+     "bpm": 107,
+     "range": {
+      "low": 59,
+      "high": 76,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -4,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.48,
+      4.38,
+      4.49,
+      4.36,
+      4.28
+     ],
+     "tags": {
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "percussion",
+       "keyboard"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -25662,6 +25828,37 @@
      "apple": "tw/6835781906",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "6SPYKQHlz8JICUN1wbf3PA",
+     "bpm": 125,
+     "range": {
+      "low": 67,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": 0,
+       "oct": -12
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.48,
+      4.22,
+      4.46,
+      4.17,
+      4.1
+     ],
+     "tags": {
+      "mood": [
+       "danceable"
+      ],
+      "instrument": [
+       "guitar"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -25685,6 +25882,37 @@
      "apple": "tw/6835781909",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "5jTjnJMTAadgEew2wPQT2J",
+     "bpm": 186,
+     "range": {
+      "low": 59,
+      "high": 75,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -3,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.34,
+      4.09,
+      4.19,
+      3.98,
+      4.1
+     ],
+     "tags": {
+      "genre": [
+       "Contemporary R&B"
+      ],
+      "mood": [
+       "danceable"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -25708,6 +25936,42 @@
      "apple": "tw/6835781908",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "4199uCxkQfYGVZI3mLwl10",
+     "bpm": 110,
+     "range": {
+      "low": 55,
+      "high": 69,
+      "m": {
+       "v": "high",
+       "key": 2,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.24,
+      4.06,
+      4.2,
+      4.02,
+      4.0
+     ],
+     "tags": {
+      "genre": [
+       "Tropical House",
+       "House"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "bass",
+       "drums",
+       "synthesizer"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -25731,6 +25995,42 @@
      "apple": "tw/6835781913",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "7kBEiO6s9KVdOxmx9Fc8aY",
+     "bpm": 86,
+     "range": {
+      "low": 57,
+      "high": 76,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -4,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.56,
+      4.44,
+      4.55,
+      4.38,
+      4.31
+     ],
+     "tags": {
+      "genre": [
+       "Indie Pop",
+       "Indie Rock"
+      ],
+      "mood": [
+       "relaxed",
+       "love"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -25754,6 +26054,42 @@
      "apple": "tw/6835781918",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "0dOooWmpsu3r6zz1BvumqG",
+     "bpm": 119,
+     "range": {
+      "low": 62,
+      "high": 77,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "vhigh",
+       "key": 3,
+       "oct": -12
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.54,
+      4.39,
+      4.44,
+      4.4,
+      4.28
+     ],
+     "tags": {
+      "genre": [
+       "Dance-pop",
+       "Synth-pop"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "keyboard"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -25831,6 +26167,34 @@
      "apple": "tw/6835781917",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "5WOdSye5ChfIZXhhIsT4ys",
+     "bpm": 146,
+     "range": {
+      "low": 61,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.18,
+      3.99,
+      4.13,
+      3.79,
+      3.97
+     ],
+     "tags": {
+      "mood": [
+       "relaxed"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -25854,6 +26218,37 @@
      "apple": "tw/6835781915",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "1VekxXMUKXNm9aC4WCJxxd",
+     "bpm": 112,
+     "range": {
+      "low": 57,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.54,
+      4.43,
+      4.59,
+      4.31,
+      4.23
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -25877,6 +26272,32 @@
      "apple": "tw/6835781910",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "2u7QDzuy6gKZDJUWCntX7G",
+     "bpm": 85,
+     "range": {
+      "low": 54,
+      "high": 69,
+      "m": {
+       "v": "high",
+       "key": -3,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.03,
+      4.04,
+      4.07,
+      3.92,
+      3.94
+     ],
+     "tags": {
+      "mood": [
+       "danceable"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -27532,7 +27953,7 @@
    ],
    "period_key": "2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:05:15+08:00",
+   "fetched_at": "2026-12-15T17:45:17+08:00",
    "stale": false
   },
   {
@@ -27738,6 +28159,40 @@
      "genre": "K-Pop",
      "apple": "jp/1843518968",
      "art": "Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg",
+     "bpm": 101,
+     "range": {
+      "low": 61,
+      "high": 71,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.58,
+      4.41,
+      4.46,
+      4.33,
+      4.33
+     ],
+     "tags": {
+      "genre": [
+       "Synth-pop",
+       "Dance-pop"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "guitar"
+      ]
+     },
      "info": {
       "year": "2025",
       "released": "2025-10-15",
@@ -27881,6 +28336,40 @@
      "apple": "tw/6835781901",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "7dvxFnqujilfkzyHkfht5b",
+     "bpm": 85,
+     "range": {
+      "low": 57,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.49,
+      4.34,
+      4.44,
+      4.28,
+      4.18
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "danceable"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -27904,6 +28393,37 @@
      "apple": "tw/6835781902",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "5YHMcUwUMlbHCBHahelF9K",
+     "bpm": 110,
+     "range": {
+      "low": 54,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 3,
+       "oct": -12
+      },
+      "f": {
+       "v": "high"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.49,
+      4.37,
+      4.45,
+      4.19,
+      4.28
+     ],
+     "tags": {
+      "genre": [
+       "Dance-pop"
+      ],
+      "mood": [
+       "danceable",
+       "party",
+       "happy"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -28018,6 +28538,40 @@
      "apple": "tw/6835781905",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "3WtpVl9VyAaQUtwJQbO4Zl",
+     "bpm": 109,
+     "range": {
+      "low": 59,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.55,
+      4.31,
+      4.42,
+      4.32,
+      4.14
+     ],
+     "tags": {
+      "genre": [
+       "Indie Pop"
+      ],
+      "mood": [
+       "danceable"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -28103,6 +28657,39 @@
      "apple": "tw/6835781904",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "7pyir8hmqwsHAr6OvRw3hx",
+     "bpm": 107,
+     "range": {
+      "low": 59,
+      "high": 76,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -4,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.48,
+      4.38,
+      4.49,
+      4.36,
+      4.28
+     ],
+     "tags": {
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "percussion",
+       "keyboard"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -28182,6 +28769,37 @@
      "apple": "tw/6835781906",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "6SPYKQHlz8JICUN1wbf3PA",
+     "bpm": 125,
+     "range": {
+      "low": 67,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": 0,
+       "oct": -12
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.48,
+      4.22,
+      4.46,
+      4.17,
+      4.1
+     ],
+     "tags": {
+      "mood": [
+       "danceable"
+      ],
+      "instrument": [
+       "guitar"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -28205,6 +28823,42 @@
      "apple": "tw/6835781908",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "4199uCxkQfYGVZI3mLwl10",
+     "bpm": 110,
+     "range": {
+      "low": 55,
+      "high": 69,
+      "m": {
+       "v": "high",
+       "key": 2,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.24,
+      4.06,
+      4.2,
+      4.02,
+      4.0
+     ],
+     "tags": {
+      "genre": [
+       "Tropical House",
+       "House"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "bass",
+       "drums",
+       "synthesizer"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -28228,6 +28882,37 @@
      "apple": "tw/6835781909",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "5jTjnJMTAadgEew2wPQT2J",
+     "bpm": 186,
+     "range": {
+      "low": 59,
+      "high": 75,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -3,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.34,
+      4.09,
+      4.19,
+      3.98,
+      4.1
+     ],
+     "tags": {
+      "genre": [
+       "Contemporary R&B"
+      ],
+      "mood": [
+       "danceable"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -28251,6 +28936,42 @@
      "apple": "tw/6835781913",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "7kBEiO6s9KVdOxmx9Fc8aY",
+     "bpm": 86,
+     "range": {
+      "low": 57,
+      "high": 76,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -4,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.56,
+      4.44,
+      4.55,
+      4.38,
+      4.31
+     ],
+     "tags": {
+      "genre": [
+       "Indie Pop",
+       "Indie Rock"
+      ],
+      "mood": [
+       "relaxed",
+       "love"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -28274,6 +28995,37 @@
      "apple": "tw/6835781915",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "1VekxXMUKXNm9aC4WCJxxd",
+     "bpm": 112,
+     "range": {
+      "low": 57,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.54,
+      4.43,
+      4.59,
+      4.31,
+      4.23
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -28297,6 +29049,32 @@
      "apple": "tw/6835781910",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "2u7QDzuy6gKZDJUWCntX7G",
+     "bpm": 85,
+     "range": {
+      "low": 54,
+      "high": 69,
+      "m": {
+       "v": "high",
+       "key": -3,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.03,
+      4.04,
+      4.07,
+      3.92,
+      3.94
+     ],
+     "tags": {
+      "mood": [
+       "danceable"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -28320,6 +29098,42 @@
      "apple": "tw/6835781918",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "0dOooWmpsu3r6zz1BvumqG",
+     "bpm": 119,
+     "range": {
+      "low": 62,
+      "high": 77,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "vhigh",
+       "key": 3,
+       "oct": -12
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.54,
+      4.39,
+      4.44,
+      4.4,
+      4.28
+     ],
+     "tags": {
+      "genre": [
+       "Dance-pop",
+       "Synth-pop"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "keyboard"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -28343,6 +29157,34 @@
      "apple": "tw/6835781917",
      "art": "Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png",
      "spotify": "5WOdSye5ChfIZXhhIsT4ys",
+     "bpm": 146,
+     "range": {
+      "low": 61,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.18,
+      3.99,
+      4.13,
+      3.79,
+      3.97
+     ],
+     "tags": {
+      "mood": [
+       "relaxed"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-30",
@@ -30153,7 +30995,7 @@
    ],
    "period_key": "2026-12-04_2026-12-10",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:05:17+08:00",
+   "fetched_at": "2026-12-15T17:45:19+08:00",
    "stale": false
   },
   {
@@ -33218,7 +34060,7 @@
    ],
    "period_key": "2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:05:18+08:00",
+   "fetched_at": "2026-12-15T17:45:20+08:00",
    "stale": false
   },
   {
@@ -36244,7 +37086,7 @@
    ],
    "period_key": "2026-12-04_2026-12-10",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:05:20+08:00",
+   "fetched_at": "2026-12-15T17:45:22+08:00",
    "stale": false
   },
   {
@@ -38968,7 +39810,7 @@
    ],
    "period_key": "2026-12-04_2026-12-10",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:05:22+08:00",
+   "fetched_at": "2026-12-15T17:45:24+08:00",
    "stale": false
   }
  ]

@@ -8,7 +8,7 @@
  "region": "jp",
  "kind": "ktv",
  "site_url": "https://www.joysound.com/",
- "checked_at": "2026-12-15T17:04:49+08:00",
+ "checked_at": "2026-12-15T17:44:51+08:00",
  "errors": [],
  "charts": [
   {
@@ -6350,7 +6350,7 @@
    ],
    "period_key": "2026-12-14",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:04:39+08:00",
+   "fetched_at": "2026-12-15T17:44:40+08:00",
    "stale": false
   },
   {
@@ -12733,7 +12733,7 @@
    ],
    "period_key": "2026-12-07_2026-12-13",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:04:41+08:00",
+   "fetched_at": "2026-12-15T17:44:42+08:00",
    "stale": false
   },
   {
@@ -19151,7 +19151,7 @@
    ],
    "period_key": "2026-11",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:04:43+08:00",
+   "fetched_at": "2026-12-15T17:44:44+08:00",
    "stale": false
   },
   {
@@ -22957,6 +22957,32 @@
      "apple": "jp/6835302493",
      "art": "Music211/v4/3b/0a/f4/3b0af4e7-c5ed-5326-ee46-2400008daa79/29851.jpg",
      "spotify": "6hubv4ZErO7ZyO1iZ9rBlw",
+     "bpm": 147,
+     "range": {
+      "low": 52,
+      "high": 62,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 1,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.82,
+      3.5,
+      3.52,
+      3.49,
+      3.55
+     ],
+     "tags": {
+      "instrument": [
+       "synthesizer"
+      ]
+     },
      "info": {
       "lyricist": [
        "松井五郎"
@@ -24324,6 +24350,38 @@
      "apple": "tw/1645125155",
      "art": "Music112/v4/28/ea/9a/28ea9a5c-a08a-6696-9265-5ccf2dc00d61/22UMGIM94890.rgb.jpg",
      "spotify": "0k7Shopj669EbywEjsqoqm",
+     "bpm": 125,
+     "range": {
+      "low": 47,
+      "high": 74,
+      "m": {
+       "v": "vhigh"
+      },
+      "f": {
+       "v": "wide"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.3,
+      4.21,
+      4.31,
+      4.1,
+      4.02
+     ],
+     "tags": {
+      "genre": [
+       "Vocal Pop",
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "instrument": [
+       "piano"
+      ]
+     },
      "info": {
       "lyricist": [
        "Tim Rice"
@@ -25406,7 +25464,7 @@
    ],
    "period_key": "2026-12-07_2026-12-13",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:04:44+08:00",
+   "fetched_at": "2026-12-15T17:44:46+08:00",
    "stale": false
   },
   {
@@ -29055,6 +29113,35 @@
      "apple": "jp/1194947577",
      "art": "Music114/v4/98/ad/49/98ad4915-8486-e74a-3f36-694a509fd48e/1400_1400.jpg",
      "spotify": "2qEjAi2IIV6BNX7OY3Z2Ma",
+     "bpm": 122,
+     "range": {
+      "low": 61,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.01,
+      3.98,
+      3.83,
+      3.9,
+      3.85
+     ],
+     "tags": {
+      "mood": [
+       "relaxed"
+      ],
+      "instrument": [
+       "piano"
+      ]
+     },
      "info": {
       "lyricist": [
        "Orangestar"
@@ -29284,6 +29371,40 @@
      "apple": "jp/1838916808",
      "art": "Music221/v4/d9/0b/99/d90b99c6-f6c8-efe8-5caa-5528f26ecee2/25UMGIM91945.rgb.jpg",
      "spotify": "6JFD96zWsIdGPqLOTVE1uU",
+     "bpm": 174,
+     "range": {
+      "low": 54,
+      "high": 69,
+      "m": {
+       "v": "high",
+       "key": -3,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.59,
+      3.35,
+      3.33,
+      3.27,
+      3.54
+     ],
+     "tags": {
+      "genre": [
+       "Synth-pop"
+      ],
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
      "info": {
       "lyricist": [
        "syudou"
@@ -29953,6 +30074,44 @@
      "apple": "jp/726965333",
      "art": "Features115/v4/fe/3f/43/fe3f43b1-02d2-5549-c614-e4322aa5a089/dj.lhooxknc.jpg",
      "spotify": "0vENG11oPsLk9PCCH28M7S",
+     "bpm": 95,
+     "range": {
+      "low": 57,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.65,
+      3.26,
+      3.48,
+      3.36,
+      3.49
+     ],
+     "tags": {
+      "genre": [
+       "Punk"
+      ],
+      "mood": [
+       "aggressive",
+       "danceable",
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "bass",
+       "electricguitar"
+      ]
+     },
      "info": {
       "year": "2010",
       "released": "2010-11-14",
@@ -31153,7 +31312,7 @@
    ],
    "period_key": "2026-12-07_2026-12-13",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:04:46+08:00",
+   "fetched_at": "2026-12-15T17:44:48+08:00",
    "stale": false
   },
   {
@@ -35522,6 +35681,39 @@
      "genre": "J-Pop",
      "apple": "jp/381677105",
      "art": "Features/57/e7/12/dj.xrgcmikh.jpg",
+     "bpm": 110,
+     "range": {
+      "low": 48,
+      "high": 65,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 5,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.97,
+      3.81,
+      3.81,
+      3.75,
+      3.53
+     ],
+     "tags": {
+      "genre": [
+       "City Pop",
+       "Ballad"
+      ],
+      "mood": [
+       "sad"
+      ],
+      "instrument": [
+       "piano"
+      ]
+     },
      "info": {
       "year": "1992",
       "released": "1992-01-01",
@@ -36766,7 +36958,7 @@
    ],
    "period_key": "2026-12-07_2026-12-13",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:04:47+08:00",
+   "fetched_at": "2026-12-15T17:44:49+08:00",
    "stale": false
   },
   {
@@ -36980,6 +37172,38 @@
      "apple": "tw/1645125155",
      "art": "Music112/v4/28/ea/9a/28ea9a5c-a08a-6696-9265-5ccf2dc00d61/22UMGIM94890.rgb.jpg",
      "spotify": "0k7Shopj669EbywEjsqoqm",
+     "bpm": 125,
+     "range": {
+      "low": 47,
+      "high": 74,
+      "m": {
+       "v": "vhigh"
+      },
+      "f": {
+       "v": "wide"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.3,
+      4.21,
+      4.31,
+      4.1,
+      4.02
+     ],
+     "tags": {
+      "genre": [
+       "Vocal Pop",
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "instrument": [
+       "piano"
+      ]
+     },
      "info": {
       "lyricist": [
        "Tim Rice"
@@ -37715,7 +37939,7 @@
      "apple": "tw/1444029870",
      "art": "Music116/v4/00/77/11/00771162-0324-9508-ca3f-f703791eb97b/15UMGIM52165.rgb.jpg",
      "spotify": "27RYrbL6S02LNVhDWVl38b",
-     "bpm": 147,
+     "bpm": 148,
      "range": {
       "low": 52,
       "high": 66,
@@ -37730,11 +37954,11 @@
       "fit": "m"
      },
      "aes": [
-      4.29,
-      4.14,
-      4.27,
-      3.96,
-      3.97
+      3.87,
+      3.73,
+      3.92,
+      3.5,
+      3.69
      ],
      "tags": {
       "genre": [
@@ -41289,6 +41513,41 @@
      "apple": "us/1422675690",
      "art": "Music221/v4/c7/8c/76/c78c76fe-7df5-f37d-8246-4ce337ba0d94/12UMGIM26179.rgb.jpg",
      "spotify": "1Vixb2G70s0J2Irf6hi8VE",
+     "bpm": 110,
+     "range": {
+      "low": 59,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.42,
+      4.11,
+      4.29,
+      4.17,
+      3.93
+     ],
+     "tags": {
+      "genre": [
+       "Dance-pop"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "guitar"
+      ]
+     },
      "info": {
       "year": "2012",
       "released": "2012-04-16",
@@ -42593,6 +42852,43 @@
      "apple": "us/1440639422",
      "art": "Music126/v4/8c/fa/65/8cfa6553-c2f6-0fd2-51a6-b2572eb1990b/10DMGIM01899.rgb.jpg",
      "spotify": "6HuyP5a5QXQNWV9vf4GkUJ",
+     "bpm": 103,
+     "range": {
+      "low": 60,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.28,
+      4.3,
+      4.28,
+      4.28,
+      3.94
+     ],
+     "tags": {
+      "genre": [
+       "Folk"
+      ],
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "instrument": [
+       "piano",
+       "violin"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
      "info": {
       "lyricist": [
        "Glenn Slater"
@@ -43050,7 +43346,7 @@
    ],
    "period_key": "2026-12-07_2026-12-13",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:04:49+08:00",
+   "fetched_at": "2026-12-15T17:44:51+08:00",
    "stale": false
   }
  ]

@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "ktv",
  "site_url": "https://www.holiday.com.tw/",
- "checked_at": "2026-12-15T17:04:29+08:00",
+ "checked_at": "2026-12-15T17:44:31+08:00",
  "errors": [],
  "charts": [
   {
@@ -2027,7 +2027,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:04:05+08:00",
+   "fetched_at": "2026-12-15T17:44:06+08:00",
    "stale": false
   },
   {
@@ -3861,6 +3861,39 @@
      "genre": "Chinese Hip-Hop",
      "apple": "tw/1152894316",
      "art": "Music71/v4/fd/ce/a3/fdcea342-22d0-136b-4479-bd86390b0461/DJ_CK_x_MIXTAPE_Vol.1_Cover2400.jpg",
+     "bpm": 130,
+     "range": {
+      "low": 54,
+      "high": 64,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "both"
+     },
+     "aes": [
+      3.78,
+      3.44,
+      3.37,
+      3.78,
+      3.69
+     ],
+     "tags": {
+      "genre": [
+       "Hands Up",
+       "House"
+      ],
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
      "info": {
       "year": "2016",
       "released": "2016-09-11",
@@ -3875,7 +3908,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:04:08+08:00",
+   "fetched_at": "2026-12-15T17:44:10+08:00",
    "stale": false
   },
   {
@@ -4126,6 +4159,35 @@
      "genre": "Cantopop",
      "apple": "tw/1464504124",
      "art": "Music125/v4/fe/95/73/fe957371-e8c8-acd2-f711-e7dd26274e77/08UMGIM02297.rgb.jpg",
+     "bpm": 78,
+     "range": {
+      "low": 52,
+      "high": 64,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 1,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      4.13,
+      3.73,
+      3.84,
+      3.75,
+      3.52
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "instrument": [
+       "guitar"
+      ]
+     },
      "info": {
       "lyricist": [
        "黃家駒"
@@ -4599,6 +4661,35 @@
      "genre": "Pop",
      "apple": "tw/892674692",
      "art": "Music115/v4/dc/66/d2/dc66d2d3-e623-b80b-07b8-38d999228f87/825646271405.jpg",
+     "bpm": 130,
+     "range": {
+      "low": 45,
+      "high": 63,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": -3,
+       "oct": 12
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.36,
+      3.3,
+      2.9,
+      3.13,
+      2.79
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
      "info": {
       "year": "1994",
       "released": "1994-01-01",
@@ -5658,7 +5749,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:04:11+08:00",
+   "fetched_at": "2026-12-15T17:44:13+08:00",
    "stale": false
   },
   {
@@ -7107,6 +7198,43 @@
      "apple": "us/251948354",
      "art": "Music125/v4/38/8b/7a/388b7a8f-10ff-a4e0-7624-65e29ac6a793/828765374828.jpg",
      "spotify": "6I9VzXrHxO9rA9A5euc8Ak",
+     "bpm": 143,
+     "range": {
+      "low": 60,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.37,
+      4.09,
+      4.27,
+      3.98,
+      4.1
+     ],
+     "tags": {
+      "genre": [
+       "Dance-pop",
+       "Ballad"
+      ],
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
      "info": {
       "lyricist": [
        "Cathy Dennis",
@@ -7646,7 +7774,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:04:15+08:00",
+   "fetched_at": "2026-12-15T17:44:17+08:00",
    "stale": false
   },
   {
@@ -9272,7 +9400,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:04:18+08:00",
+   "fetched_at": "2026-12-15T17:44:20+08:00",
    "stale": false
   },
   {
@@ -9432,6 +9560,40 @@
      "apple": "us/854911644",
      "art": "Music125/v4/18/6e/c6/186ec634-8a11-959d-12f5-47ac99f551ce/asset.jpg",
      "spotify": "0t7kjpVLgOYITrSfFCoBEA",
+     "bpm": 100,
+     "range": {
+      "low": 58,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.22,
+      3.84,
+      4.02,
+      4.04,
+      3.87
+     ],
+     "tags": {
+      "genre": [
+       "Dance-pop",
+       "Ballad"
+      ],
+      "mood": [
+       "party",
+       "danceable",
+       "energetic"
+      ]
+     },
      "info": {
       "year": "2009",
       "released": "2009-01-05",
@@ -10883,7 +11045,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:04:21+08:00",
+   "fetched_at": "2026-12-15T17:44:23+08:00",
    "stale": false
   },
   {
@@ -11697,7 +11859,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:04:23+08:00",
+   "fetched_at": "2026-12-15T17:44:25+08:00",
    "stale": false
   },
   {
@@ -13514,7 +13676,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:04:26+08:00",
+   "fetched_at": "2026-12-15T17:44:28+08:00",
    "stale": false
   },
   {
@@ -15246,7 +15408,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:04:29+08:00",
+   "fetched_at": "2026-12-15T17:44:31+08:00",
    "stale": false
   }
  ]

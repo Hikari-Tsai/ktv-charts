@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "cover",
  "site_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
- "checked_at": "2026-12-15T17:18:04+08:00",
+ "checked_at": "2026-12-15T17:58:05+08:00",
  "errors": [],
  "charts": [
   {
@@ -20,7 +20,7 @@
    },
    "period": "2026/12/15",
    "source_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
-   "videos": 1072,
+   "videos": 1074,
    "rows": [
     {
      "rank": 1,
@@ -7099,6 +7099,95 @@
     },
     {
      "rank": 57,
+     "title": "愛言葉",
+     "artist": "Deco*27",
+     "covers": 5,
+     "cover_video": "ctU3ngkZz1k",
+     "performers": [
+      [
+       "奧蕾莉婭",
+       "ctU3ngkZz1k"
+      ],
+      [
+       "夏羽由里_ゆり Yuri",
+       "BuPURn7tPFc"
+      ],
+      [
+       "永眠",
+       "WlO5bFxwTpo"
+      ],
+      [
+       "Devilith Violustre",
+       "NHGZskeTY4g"
+      ],
+      [
+       "安子ᴀɴᴢ",
+       "WrN2r80CkTQ"
+      ]
+     ],
+     "last_rank": 90,
+     "is_new": false,
+     "genre": "Anime",
+     "apple": "tw/1060487181",
+     "art": "Music69/v4/0d/a8/6a/0da86a98-a3d0-c467-f32e-46ebde8179f3/QWCE_00517_itunes.png",
+     "spotify": "78Kmvc9j6E8e0B1wNPVN8k",
+     "bpm": 137,
+     "range": {
+      "low": 49,
+      "high": 58,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 0,
+       "oct": 12
+      },
+      "fit": "m"
+     },
+     "aes": [
+      4.16,
+      3.8,
+      3.98,
+      3.98,
+      3.96
+     ],
+     "tags": {
+      "genre": [
+       "Synth-pop"
+      ],
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "synthesizer",
+       "drums"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "DECO*27"
+      ],
+      "composer": [
+       "DECO*27"
+      ],
+      "year": "2011",
+      "released": "2011-11-30",
+      "label": "EXIT TUNES",
+      "album": "EXIT TUNES PRESENTS ACTORS4【通常版】",
+      "isrc": "JPE561301089",
+      "copyright": "℗ EXIT TUNES",
+      "mb": "8a45d975-820b-4405-bf7c-2cdff632ec03",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 57,
      "title": "ワールドイズマイン",
      "artist": "ryo (supercell), かぐや(cv.夏吉ゆうこ), 超かぐや姫! & 月見ヤチヨ(cv.早見沙織)",
      "covers": 5,
@@ -8643,7 +8732,76 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
+     "title": "蜜月アン・ドゥ・トロワ",
+     "artist": "DATEKEN feat. 下田麻美",
+     "covers": 4,
+     "cover_video": "RKB0x2c7vwA",
+     "performers": [
+      [
+       "瑪格麗特 · 諾爾絲",
+       "RKB0x2c7vwA"
+      ],
+      [
+       "天堂鳥 叶う Strelitziakanau",
+       "qYB9LsQ2XIU"
+      ],
+      [
+       "祈Iruni",
+       "Ahk0DrGUVEk"
+      ],
+      [
+       "玖月 悠梨娜",
+       "u3cuuAkjKYI"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "アニメ",
+     "apple": "jp/1333438903",
+     "art": "Music128/v4/d2/2e/bf/d22ebf32-b5e6-a6a8-8676-c6312caafdd5/QWCE_00663_2.jpg",
+     "spotify": "2C4AUUbJk0Gd82sJYZrOx8",
+     "bpm": 178,
+     "aes": [
+      3.49,
+      3.17,
+      3.23,
+      3.34,
+      3.19
+     ],
+     "tags": {
+      "mood": [
+       "relaxed"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "instrumental"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "DATEKEN"
+      ],
+      "composer": [
+       "DATEKEN"
+      ],
+      "year": "2017",
+      "released": "2017-12-20",
+      "label": "EXIT TUNES",
+      "album": "EXIT TUNES PRESENTS Kagaminext feat. 鏡音リン、鏡音レン ―10th ANNIVERSARY BEST―",
+      "isrc": "JPC231700388",
+      "copyright": "℗ 2017 EXIT TUNES",
+      "mb": "b74d4b80-a407-43e1-94f9-b86c34d17f49",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 90,
      "title": "星降る海",
      "artist": "Aqu3ra, 超かぐや姫! & 月見ヤチヨ(cv.早見沙織)",
      "covers": 4,
@@ -8731,7 +8889,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "TEST ME",
      "artist": "ちゃんみな",
      "covers": 4,
@@ -8822,7 +8980,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "新時代",
      "artist": "Ado",
      "covers": 4,
@@ -8908,7 +9066,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "リードコントロール",
      "artist": "なるみや",
      "covers": 4,
@@ -8993,7 +9151,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "想和你看五月的晚霞",
      "artist": "陳華",
      "covers": 4,
@@ -9084,7 +9242,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "おもかげ",
      "artist": "milet, Aimer & 幾田りら",
      "covers": 4,
@@ -9172,7 +9330,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "心予報",
      "artist": "Eve",
      "covers": 4,
@@ -9266,7 +9424,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "キャットラビング",
      "artist": "香椎モイミ",
      "covers": 4,
@@ -9346,7 +9504,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "モエチャッカファイア",
      "artist": "弌誠",
      "covers": 4,
@@ -9429,7 +9587,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "Departures",
      "artist": "EGOIST",
      "covers": 4,
@@ -9516,7 +9674,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "Mela!",
      "artist": "緑黃色社會",
      "covers": 4,
@@ -9616,7 +9774,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "点描の唄",
      "artist": "Mrs. GREEN APPLE",
      "covers": 4,
@@ -9702,7 +9860,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "赤伶",
      "artist": "HITA",
      "covers": 4,
@@ -9778,7 +9936,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "ダーリン",
      "artist": "須田景凪",
      "covers": 4,
@@ -9867,7 +10025,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "晴る",
      "artist": "ヨルシカ",
      "covers": 4,
@@ -9954,7 +10112,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "月陽-ツキアカリ-",
      "artist": "",
      "covers": 4,
@@ -9981,7 +10139,7 @@
      "is_new": false
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "Ref:rain",
      "artist": "Aimer",
      "covers": 4,
@@ -10059,92 +10217,7 @@
      }
     },
     {
-     "rank": 89,
-     "title": "愛言葉",
-     "artist": "Deco*27",
-     "covers": 4,
-     "cover_video": "ctU3ngkZz1k",
-     "performers": [
-      [
-       "奧蕾莉婭",
-       "ctU3ngkZz1k"
-      ],
-      [
-       "夏羽由里_ゆり Yuri",
-       "BuPURn7tPFc"
-      ],
-      [
-       "永眠",
-       "WlO5bFxwTpo"
-      ],
-      [
-       "Devilith Violustre",
-       "NHGZskeTY4g"
-      ]
-     ],
-     "last_rank": 90,
-     "is_new": false,
-     "genre": "Anime",
-     "apple": "tw/1060487181",
-     "art": "Music69/v4/0d/a8/6a/0da86a98-a3d0-c467-f32e-46ebde8179f3/QWCE_00517_itunes.png",
-     "spotify": "78Kmvc9j6E8e0B1wNPVN8k",
-     "bpm": 137,
-     "range": {
-      "low": 49,
-      "high": 58,
-      "m": {
-       "v": "ok"
-      },
-      "f": {
-       "v": "low",
-       "key": 0,
-       "oct": 12
-      },
-      "fit": "m"
-     },
-     "aes": [
-      4.16,
-      3.8,
-      3.98,
-      3.98,
-      3.96
-     ],
-     "tags": {
-      "genre": [
-       "Synth-pop"
-      ],
-      "mood": [
-       "danceable",
-       "party",
-       "energetic"
-      ],
-      "instrument": [
-       "synthesizer",
-       "drums"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "DECO*27"
-      ],
-      "composer": [
-       "DECO*27"
-      ],
-      "year": "2011",
-      "released": "2011-11-30",
-      "label": "EXIT TUNES",
-      "album": "EXIT TUNES PRESENTS ACTORS4【通常版】",
-      "isrc": "JPE561301089",
-      "copyright": "℗ EXIT TUNES",
-      "mb": "8a45d975-820b-4405-bf7c-2cdff632ec03",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 89,
+     "rank": 90,
      "title": "ラビットホール",
      "artist": "DECO*27",
      "covers": 4,
@@ -10227,7 +10300,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "LAST STARDUST",
      "artist": "Aimer",
      "covers": 4,
@@ -10309,7 +10382,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "ずうっといっしょ!",
      "artist": "キタニタツヤ",
      "covers": 4,
@@ -10399,7 +10472,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "好想愛這個世界啊",
      "artist": "華晨宇",
      "covers": 4,
@@ -10472,7 +10545,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "KiLLKiSS",
      "artist": "Ave Mujica",
      "covers": 4,
@@ -10558,7 +10631,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "Ready Steady",
      "artist": "Giga",
      "covers": 4,
@@ -10640,7 +10713,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "アイデンティティ",
      "artist": "Kanaria",
      "covers": 4,
@@ -10724,7 +10797,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "平行線",
      "artist": "Eve × suis from ヨルシカ",
      "covers": 4,
@@ -10817,7 +10890,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "花になって",
      "artist": "緑黄色社会",
      "covers": 4,
@@ -10911,7 +10984,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "メリーゴーランド",
      "artist": "優里",
      "covers": 4,
@@ -10997,7 +11070,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "Rewrite the Stars",
      "artist": "Zac Efron & Zendaya",
      "covers": 4,
@@ -11090,7 +11163,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "ベテルギウス",
      "artist": "優里",
      "covers": 4,
@@ -11174,7 +11247,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "星座になれたら",
      "artist": "結束バンド",
      "covers": 4,
@@ -11259,7 +11332,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "黑暗的巴洛克",
      "artist": "",
      "covers": 4,
@@ -11286,7 +11359,7 @@
      "is_new": false
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "小さな恋のうた",
      "artist": "MONGOL800",
      "covers": 4,
@@ -11372,7 +11445,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "光るなら",
      "artist": "Goose house",
      "covers": 4,
@@ -11457,7 +11530,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "Snow halation",
      "artist": "μ's",
      "covers": 4,
@@ -11530,7 +11603,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "ぎゅっと。",
      "artist": "もさを。",
      "covers": 4,
@@ -11606,7 +11679,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "老公天下第一",
      "artist": "",
      "covers": 4,
@@ -11633,7 +11706,7 @@
      "is_new": false
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "fiction模樣",
      "artist": "計畫通行",
      "covers": 4,
@@ -11661,7 +11734,7 @@
      "spotify": "414ppeE0FCSLhRLofqsO3d"
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "デーモンロード",
      "artist": "Kanaria",
      "covers": 4,
@@ -11741,7 +11814,7 @@
      }
     },
     {
-     "rank": 89,
+     "rank": 90,
      "title": "ロキ",
      "artist": "みきとP",
      "covers": 4,
@@ -11818,7 +11891,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "Avid",
      "artist": "SawanoHiroyuki[nZk]",
      "covers": 3,
@@ -11900,7 +11973,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "怪獣の花唄",
      "artist": "Vaundy",
      "covers": 3,
@@ -11989,7 +12062,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "虎視眈々",
      "artist": "梅とら",
      "covers": 3,
@@ -12065,7 +12138,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "MORE",
      "artist": "K/DA, Madison Beer & i-dle",
      "covers": 3,
@@ -12140,7 +12213,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "百花繚乱",
      "artist": "幾田りら",
      "covers": 3,
@@ -12221,7 +12294,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "セレナーデ",
      "artist": "なとり",
      "covers": 3,
@@ -12302,7 +12375,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "ただ声一つ",
      "artist": "ロクデナシ",
      "covers": 3,
@@ -12386,7 +12459,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "星の消えた夜に",
      "artist": "Aimer",
      "covers": 3,
@@ -12464,7 +12537,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "The Story of Us",
      "artist": "milet",
      "covers": 3,
@@ -12544,7 +12617,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "少女A",
      "artist": "椎名もた",
      "covers": 3,
@@ -12621,7 +12694,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "跳樓機",
      "artist": "LBI利比",
      "covers": 3,
@@ -12690,7 +12763,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "小夜子",
      "artist": "みきとP",
      "covers": 3,
@@ -12774,7 +12847,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "ブレーメン",
      "artist": "ヨルシカ",
      "covers": 3,
@@ -12845,7 +12918,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "心拍数#0822",
      "artist": "蝶々P",
      "covers": 3,
@@ -12923,7 +12996,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "クリームソーダとシャンデリア",
      "artist": "Mei & Henrii",
      "covers": 3,
@@ -12999,7 +13072,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "怪獣",
      "artist": "サカナクション",
      "covers": 3,
@@ -13077,7 +13150,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "夢と葉桜",
      "artist": "",
      "covers": 3,
@@ -13100,7 +13173,7 @@
      "is_new": false
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "夏霞",
      "artist": "あたらよ",
      "covers": 3,
@@ -13184,7 +13257,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "青のすみか",
      "artist": "キタニタツヤ",
      "covers": 3,
@@ -13272,7 +13345,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "泥中に咲く",
      "artist": "ウォルピスカーター",
      "covers": 3,
@@ -13354,7 +13427,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "あの夏が飽和する",
      "artist": "カンザキイオリ",
      "covers": 3,
@@ -13436,7 +13509,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "Soranji",
      "artist": "Mrs. GREEN APPLE",
      "covers": 3,
@@ -13528,7 +13601,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "星になる",
      "artist": "Islet",
      "covers": 3,
@@ -13595,7 +13668,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "不可幸力",
      "artist": "Vaundy",
      "covers": 3,
@@ -13671,7 +13744,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "畫地為牢",
      "artist": "",
      "covers": 3,
@@ -13694,7 +13767,7 @@
      "is_new": false
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "オレンジ",
      "artist": "SPYAIR",
      "covers": 3,
@@ -13765,7 +13838,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "AIZO",
      "artist": "King Gnu",
      "covers": 3,
@@ -13850,7 +13923,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "Teeth",
      "artist": "5 Seconds of Summer",
      "covers": 3,
@@ -13941,7 +14014,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "大正浪漫",
      "artist": "YOASOBI",
      "covers": 3,
@@ -14032,7 +14105,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "アヤノの幸福理論",
      "artist": "じん",
      "covers": 3,
@@ -14108,7 +14181,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "Your Idol",
      "artist": "Saja boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee & KPop Demon Hunters Cast",
      "covers": 3,
@@ -14209,7 +14282,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "お呪い",
      "artist": "なきそ",
      "covers": 3,
@@ -14291,7 +14364,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "ハッピーシンセサイザ",
      "artist": "EasyPop",
      "covers": 3,
@@ -14372,7 +14445,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "THERE IS A REASON",
      "artist": "鈴木このみ",
      "covers": 3,
@@ -14454,7 +14527,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "ローリンガール",
      "artist": "wowaka",
      "covers": 3,
@@ -14531,7 +14604,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "Bad Apple!! feat.nomico",
      "artist": "Alstroemeria Records",
      "covers": 3,
@@ -14603,7 +14676,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "化け猫",
      "artist": "キタニタツヤ",
      "covers": 3,
@@ -14694,7 +14767,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "貴方の恋人になりたい",
      "artist": "チョーキューメイ",
      "covers": 3,
@@ -14766,7 +14839,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "惑星ループ",
      "artist": "ナユタン星人×Sou",
      "covers": 3,
@@ -14833,7 +14906,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "Soda Pop",
      "artist": "Saja boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee & KPop Demon Hunters Cast",
      "covers": 3,
@@ -14920,72 +14993,7 @@
      }
     },
     {
-     "rank": 129,
-     "title": "蜜月アン・ドゥ・トロワ",
-     "artist": "DATEKEN feat. 下田麻美",
-     "covers": 3,
-     "cover_video": "qYB9LsQ2XIU",
-     "performers": [
-      [
-       "天堂鳥 叶う Strelitziakanau",
-       "qYB9LsQ2XIU"
-      ],
-      [
-       "祈Iruni",
-       "Ahk0DrGUVEk"
-      ],
-      [
-       "玖月 悠梨娜",
-       "u3cuuAkjKYI"
-      ]
-     ],
-     "last_rank": null,
-     "is_new": true,
-     "genre": "アニメ",
-     "apple": "jp/1333438903",
-     "art": "Music128/v4/d2/2e/bf/d22ebf32-b5e6-a6a8-8676-c6312caafdd5/QWCE_00663_2.jpg",
-     "spotify": "2C4AUUbJk0Gd82sJYZrOx8",
-     "bpm": 178,
-     "aes": [
-      3.49,
-      3.17,
-      3.23,
-      3.34,
-      3.19
-     ],
-     "tags": {
-      "mood": [
-       "relaxed"
-      ],
-      "instrument": [
-       "piano"
-      ],
-      "vocal": [
-       "instrumental"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "DATEKEN"
-      ],
-      "composer": [
-       "DATEKEN"
-      ],
-      "year": "2017",
-      "released": "2017-12-20",
-      "label": "EXIT TUNES",
-      "album": "EXIT TUNES PRESENTS Kagaminext feat. 鏡音リン、鏡音レン ―10th ANNIVERSARY BEST―",
-      "isrc": "JPC231700388",
-      "copyright": "℗ 2017 EXIT TUNES",
-      "mb": "b74d4b80-a407-43e1-94f9-b86c34d17f49",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 129,
+     "rank": 130,
      "title": "Eye",
      "artist": "Kanaria",
      "covers": 3,
@@ -15065,7 +15073,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "Free",
      "artist": "Rumi, JINU, EJAE, Andrew Choi & KPop Demon Hunters Cast",
      "covers": 3,
@@ -15150,7 +15158,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "母系社會",
      "artist": "a-mei",
      "covers": 3,
@@ -15210,7 +15218,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "暮色迴響",
      "artist": "吉星出租",
      "covers": 3,
@@ -15279,7 +15287,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "How It’s Done",
      "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
      "covers": 3,
@@ -15382,7 +15390,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "サマータイムレコード",
      "artist": "じん",
      "covers": 3,
@@ -15465,7 +15473,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "ほろよい",
      "artist": "Sanghee",
      "covers": 3,
@@ -15534,7 +15542,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "勿忘",
      "artist": "Awesome City Club",
      "covers": 3,
@@ -15610,7 +15618,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "春日影",
      "artist": "MyGO!!!!!",
      "covers": 3,
@@ -15689,7 +15697,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "はいよろこんで",
      "artist": "こっちのけんと",
      "covers": 3,
@@ -15769,7 +15777,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "テトリス",
      "artist": "柊マグネタイト",
      "covers": 3,
@@ -15854,7 +15862,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "行星",
      "artist": "理想混蛋",
      "covers": 3,
@@ -15937,7 +15945,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "Pretender",
      "artist": "Official鬍子男dism",
      "covers": 3,
@@ -16001,7 +16009,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "妄想税",
      "artist": "Deco*27",
      "covers": 3,
@@ -16089,7 +16097,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "GETCHA!",
      "artist": "Giga & KIRA",
      "covers": 3,
@@ -16174,7 +16182,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "愛して愛して愛して",
      "artist": "きくお",
      "covers": 3,
@@ -16239,7 +16247,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "祝福",
      "artist": "YOASOBI",
      "covers": 3,
@@ -16319,7 +16327,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "在加納共和國離婚",
      "artist": "菲道爾 & DIOR 大穎",
      "covers": 3,
@@ -16384,7 +16392,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "Bling-Bang-Bang-Born",
      "artist": "Creepy Nuts",
      "covers": 3,
@@ -16465,7 +16473,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "踊",
      "artist": "Ado",
      "covers": 3,
@@ -16531,7 +16539,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "紅蓮華",
      "artist": "LiSA",
      "covers": 3,
@@ -16623,7 +16631,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "unravel",
      "artist": "TK from 凛として時雨",
      "covers": 3,
@@ -16692,7 +16700,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "「僕は...」",
      "artist": "あたらよ",
      "covers": 3,
@@ -16783,7 +16791,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "ロウワー",
      "artist": "ぬゆり",
      "covers": 3,
@@ -16866,7 +16874,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "ギターと孤独と蒼い惑星",
      "artist": "結束バンド",
      "covers": 3,
@@ -16948,7 +16956,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "ボルテッカー",
      "artist": "DECO*27 & 初音ミク",
      "covers": 3,
@@ -17035,7 +17043,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "彼女は旅に出る",
      "artist": "Sana",
      "covers": 3,
@@ -17107,7 +17115,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "幽霊東京",
      "artist": "Ayase",
      "covers": 3,
@@ -17203,7 +17211,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "バレンタイン・キッス",
      "artist": "渡り廊下走り隊7",
      "covers": 3,
@@ -17280,7 +17288,7 @@
      }
     },
     {
-     "rank": 129,
+     "rank": 130,
      "title": "ラブカ?",
      "artist": "柊キライ",
      "covers": 3,
@@ -17358,7 +17366,7 @@
    ],
    "period_key": "2026-12-15",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:18:04+08:00",
+   "fetched_at": "2026-12-15T17:58:05+08:00",
    "stale": false
   },
   {
@@ -17370,7 +17378,7 @@
    },
    "period": "2026/09/17 ~ 2026/12/15",
    "source_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
-   "videos": 226,
+   "videos": 227,
    "rows": [
     {
      "rank": 1,
@@ -18301,7 +18309,7 @@
     {
      "rank": 15,
      "title": "恋だろ",
-     "artist": "",
+     "artist": "wacci",
      "covers": 1,
      "cover_video": "KyRvqsO-5zM",
      "performers": [
@@ -18311,7 +18319,117 @@
       ]
      ],
      "last_rank": null,
-     "is_new": true
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/1651436674",
+     "art": "Music122/v4/6d/c1/88/6dc188cd-9ab8-2025-be93-ee56393583d7/4547366592696.jpg",
+     "spotify": "0ir7DGXo3hxaPa82h1vrOj",
+     "bpm": 72,
+     "range": {
+      "low": 47,
+      "high": 66,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 6,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      4.51,
+      4.41,
+      4.32,
+      4.26,
+      4.29
+     ],
+     "tags": {
+      "mood": [
+       "love"
+      ],
+      "instrument": [
+       "electricguitar",
+       "acousticguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "橋口洋平"
+      ],
+      "composer": [
+       "橋口洋平"
+      ],
+      "year": "2022",
+      "released": "2022-06-15",
+      "label": "(12),2021(1,4,6,10,13),2022(2,3,5,7-9,11,14,15) Sony Music Labels Inc",
+      "album": "suits me! suits you!",
+      "isrc": "JPU902201259",
+      "copyright": "℗ 2020(12),2021(1,4,6,10,13),2022(2,3,5,7-9,11,14,15) Sony Music Labels Inc.",
+      "mb": "4f041406-11de-4aed-8470-5f23c09b3fdb",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 15,
+     "title": "蜜月アン・ドゥ・トロワ",
+     "artist": "DATEKEN feat. 下田麻美",
+     "covers": 1,
+     "cover_video": "RKB0x2c7vwA",
+     "performers": [
+      [
+       "瑪格麗特 · 諾爾絲",
+       "RKB0x2c7vwA"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "アニメ",
+     "apple": "jp/1333438903",
+     "art": "Music128/v4/d2/2e/bf/d22ebf32-b5e6-a6a8-8676-c6312caafdd5/QWCE_00663_2.jpg",
+     "spotify": "2C4AUUbJk0Gd82sJYZrOx8",
+     "bpm": 178,
+     "aes": [
+      3.49,
+      3.17,
+      3.23,
+      3.34,
+      3.19
+     ],
+     "tags": {
+      "mood": [
+       "relaxed"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "instrumental"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "DATEKEN"
+      ],
+      "composer": [
+       "DATEKEN"
+      ],
+      "year": "2017",
+      "released": "2017-12-20",
+      "label": "EXIT TUNES",
+      "album": "EXIT TUNES PRESENTS Kagaminext feat. 鏡音リン、鏡音レン ―10th ANNIVERSARY BEST―",
+      "isrc": "JPC231700388",
+      "copyright": "℗ 2017 EXIT TUNES",
+      "mb": "b74d4b80-a407-43e1-94f9-b86c34d17f49",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
      "rank": 15,
@@ -26935,6 +27053,43 @@
      "genre": "Anime",
      "apple": "jp/1861453534",
      "art": "Music211/v4/e5/07/72/e50772d0-e6c2-c4e6-9d5b-da77f640803f/4595985808100_cover.jpg",
+     "bpm": 103,
+     "range": {
+      "low": 62,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.84,
+      3.69,
+      3.74,
+      3.59,
+      3.4
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "danceable"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
      "info": {
       "year": "2025",
       "released": "2025-10-22",
@@ -28580,7 +28735,7 @@
    ],
    "period_key": "2026-09-17_2026-12-15",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:18:04+08:00",
+   "fetched_at": "2026-12-15T17:58:05+08:00",
    "stale": false
   }
  ]
