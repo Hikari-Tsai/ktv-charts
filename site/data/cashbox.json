@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "ktv",
  "site_url": "https://www.cashboxparty.com/",
- "checked_at": "2026-12-15T17:44:38+08:00",
+ "checked_at": "2026-12-15T18:27:46+08:00",
  "errors": [],
  "charts": [
   {
@@ -2031,7 +2031,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:44:34+08:00",
+   "fetched_at": "2026-12-15T18:27:41+08:00",
    "stale": false
   },
   {
@@ -3931,7 +3931,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:44:34+08:00",
+   "fetched_at": "2026-12-15T18:27:41+08:00",
    "stale": false
   },
   {
@@ -5775,7 +5775,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:44:36+08:00",
+   "fetched_at": "2026-12-15T18:27:44+08:00",
    "stale": false
   },
   {
@@ -5865,6 +5865,40 @@
      "genre": "Kayokyoku",
      "apple": "jp/111308297",
      "art": "Music/b1/46/66/mzi.ubmfnyql.tif",
+     "bpm": 76,
+     "range": {
+      "low": 60,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.36,
+      4.34,
+      4.33,
+      4.11,
+      4.01
+     ],
+     "tags": {
+      "mood": [
+       "relaxed"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
      "info": {
       "year": "2007",
       "released": "2007-09-27",
@@ -5887,6 +5921,42 @@
      "genre": "J-Pop",
      "apple": "jp/1535611619",
      "art": "Music114/v4/15/c8/21/15c82143-5974-7b3f-624b-c31c0b203a65/jacket_AIXX00263B00Z_550.jpg",
+     "bpm": 72,
+     "range": {
+      "low": 54,
+      "high": 68,
+      "m": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.65,
+      4.54,
+      4.54,
+      4.46,
+      4.42
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
      "info": {
       "year": "2003",
       "released": "2003-10-01",
@@ -5969,6 +6039,36 @@
      "apple": "jp/1443293700",
      "art": "Music118/v4/38/f2/54/38f254fe-62e0-5b89-b2da-786a1136a81c/00600406244888.rgb.jpg",
      "spotify": "3IcsQlSI5QmQfNVjhCKm8r",
+     "bpm": 72,
+     "range": {
+      "low": 56,
+      "high": 67,
+      "m": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.13,
+      3.99,
+      3.91,
+      3.79,
+      3.69
+     ],
+     "tags": {
+      "genre": [
+       "City Pop"
+      ],
+      "mood": [
+       "sad",
+       "relaxed"
+      ]
+     },
      "info": {
       "lyricist": [
        "荒木とよひさ"
@@ -6002,6 +6102,40 @@
      "genre": "J-Pop",
      "apple": "jp/1536102683",
      "art": "Music114/v4/1b/ad/1f/1bad1f55-771c-7e67-3fa1-38bc04f03625/jacket_DFCL01257B00Z_550.jpg",
+     "bpm": 101,
+     "range": {
+      "low": 47,
+      "high": 58,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 0,
+       "oct": 12
+      },
+      "fit": "m"
+     },
+     "aes": [
+      4.18,
+      4.1,
+      4.06,
+      4.02,
+      3.92
+     ],
+     "tags": {
+      "genre": [
+       "Vocal Pop"
+      ],
+      "mood": [
+       "relaxed",
+       "sad",
+       "love"
+      ],
+      "instrument": [
+       "piano"
+      ]
+     },
      "info": {
       "year": "2004",
       "released": "2004-04-28",
@@ -6383,6 +6517,39 @@
      "apple": "jp/1443323872",
      "art": "Music128/v4/57/2e/cf/572ecfdf-9868-dc47-9fd4-5428f62ee87a/00600406244260.rgb.jpg",
      "spotify": "7BvRirLX1FGRM7Ud03kQoU",
+     "bpm": 180,
+     "range": {
+      "low": 62,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.99,
+      3.71,
+      3.77,
+      3.63,
+      3.65
+     ],
+     "tags": {
+      "genre": [
+       "Ballad",
+       "City Pop"
+      ],
+      "mood": [
+       "relaxed"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
      "info": {
       "year": "1984",
       "released": "1984-01-21",
@@ -6833,6 +7000,36 @@
      "genre": "J-Pop",
      "apple": "jp/326133370",
      "art": "Music/eb/8d/91/mzi.jhflqeat.jpg",
+     "bpm": 84,
+     "range": {
+      "low": 53,
+      "high": 68,
+      "m": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.98,
+      3.75,
+      3.75,
+      3.67,
+      3.61
+     ],
+     "tags": {
+      "genre": [
+       "Pop Rock",
+       "Arena Rock"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
      "info": {
       "year": "1991",
       "released": "1991-07-24",
@@ -7362,7 +7559,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:44:36+08:00",
+   "fetched_at": "2026-12-15T18:27:44+08:00",
    "stale": false
   },
   {
@@ -9388,7 +9585,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:44:36+08:00",
+   "fetched_at": "2026-12-15T18:27:44+08:00",
    "stale": false
   },
   {
@@ -9736,6 +9933,33 @@
      "genre": "Pop",
      "apple": "tw/1862231385",
      "art": "Music221/v4/af/6a/e1/af6ae187-2ce4-8718-e377-fc8614774392/25UM1IM17308.rgb.jpg",
+     "bpm": 122,
+     "range": {
+      "low": 53,
+      "high": 65,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "both"
+     },
+     "aes": [
+      4.52,
+      4.39,
+      4.37,
+      4.37,
+      4.18
+     ],
+     "tags": {
+      "mood": [
+       "danceable"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
      "info": {
       "year": "2022",
       "released": "2022-01-11",
@@ -10589,6 +10813,37 @@
      "apple": "tw/1765756176",
      "art": "Music221/v4/27/12/3a/27123ac5-6d1f-f202-8960-6360a8af86ff/cover.jpg",
      "spotify": "0GkBZZM7JJLpsURg15mobh",
+     "bpm": 123,
+     "range": {
+      "low": 49,
+      "high": 58,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 0,
+       "oct": 12
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.95,
+      3.93,
+      4.03,
+      3.85,
+      3.6
+     ],
+     "tags": {
+      "mood": [
+       "relaxed",
+       "sad",
+       "love"
+      ],
+      "instrument": [
+       "guitar"
+      ]
+     },
      "info": {
       "year": "2024",
       "released": "2024-08-07",
@@ -11195,7 +11450,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:44:38+08:00",
+   "fetched_at": "2026-12-15T18:27:46+08:00",
    "stale": false
   },
   {
@@ -12792,7 +13047,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T17:44:38+08:00",
+   "fetched_at": "2026-12-15T18:27:46+08:00",
    "stale": false
   }
  ]

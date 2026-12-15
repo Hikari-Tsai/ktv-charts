@@ -8,7 +8,7 @@
  "region": "jp",
  "kind": "ktv",
  "site_url": "https://www.joysound.com/",
- "checked_at": "2026-12-15T17:44:51+08:00",
+ "checked_at": "2026-12-15T18:28:00+08:00",
  "errors": [],
  "charts": [
   {
@@ -5749,6 +5749,26 @@
      "apple": "jp/1440984088",
      "art": "Music116/v4/34/fe/02/34fe0265-c2b8-6975-0368-92b9ab477074/11UMGIM34574.rgb.jpg",
      "spotify": "3TpD7kfsRSbXYzYvug4yey",
+     "bpm": 79,
+     "aes": [
+      4.32,
+      4.17,
+      4.24,
+      4.12,
+      3.99
+     ],
+     "tags": {
+      "genre": [
+       "Alternative Rock",
+       "Pop Rock"
+      ],
+      "mood": [
+       "love"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
      "info": {
       "lyricist": [
        "清水依与吏"
@@ -6350,7 +6370,7 @@
    ],
    "period_key": "2026-12-14",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:44:40+08:00",
+   "fetched_at": "2026-12-15T18:27:49+08:00",
    "stale": false
   },
   {
@@ -12654,6 +12674,26 @@
      "apple": "jp/1440984088",
      "art": "Music116/v4/34/fe/02/34fe0265-c2b8-6975-0368-92b9ab477074/11UMGIM34574.rgb.jpg",
      "spotify": "3TpD7kfsRSbXYzYvug4yey",
+     "bpm": 79,
+     "aes": [
+      4.32,
+      4.17,
+      4.24,
+      4.12,
+      3.99
+     ],
+     "tags": {
+      "genre": [
+       "Alternative Rock",
+       "Pop Rock"
+      ],
+      "mood": [
+       "love"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
      "info": {
       "lyricist": [
        "清水依与吏"
@@ -12733,7 +12773,7 @@
    ],
    "period_key": "2026-12-07_2026-12-13",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:44:42+08:00",
+   "fetched_at": "2026-12-15T18:27:51+08:00",
    "stale": false
   },
   {
@@ -18041,6 +18081,26 @@
      "apple": "jp/1440984088",
      "art": "Music116/v4/34/fe/02/34fe0265-c2b8-6975-0368-92b9ab477074/11UMGIM34574.rgb.jpg",
      "spotify": "3TpD7kfsRSbXYzYvug4yey",
+     "bpm": 79,
+     "aes": [
+      4.32,
+      4.17,
+      4.24,
+      4.12,
+      3.99
+     ],
+     "tags": {
+      "genre": [
+       "Alternative Rock",
+       "Pop Rock"
+      ],
+      "mood": [
+       "love"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
      "info": {
       "lyricist": [
        "清水依与吏"
@@ -19151,7 +19211,7 @@
    ],
    "period_key": "2026-11",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:44:44+08:00",
+   "fetched_at": "2026-12-15T18:27:53+08:00",
    "stale": false
   },
   {
@@ -21252,6 +21312,40 @@
      "apple": "jp/1476007287",
      "art": "Music112/v4/3f/63/85/3f638520-ff23-530e-b48c-c88b8948d475/19UMGIM72146.rgb.jpg",
      "spotify": "5Px6UA0dmCRZeScW9HZ5re",
+     "bpm": 137,
+     "range": {
+      "low": 56,
+      "high": 75,
+      "m": {
+       "v": "vhigh",
+       "key": 1,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -3,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.29,
+      4.14,
+      4.2,
+      4.16,
+      3.98
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
      "info": {
       "year": "2013",
       "released": "2013-11-25",
@@ -21273,6 +21367,42 @@
      "genre": "Anime",
      "apple": "jp/520531141",
      "art": "Music/v4/b3/a0/36/b3a0363b-b540-eef6-fa5a-52638c252059/neca30071.jpg",
+     "bpm": 165,
+     "range": {
+      "low": 55,
+      "high": 68,
+      "m": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.21,
+      3.96,
+      3.92,
+      3.85,
+      3.94
+     ],
+     "tags": {
+      "genre": [
+       "Punk",
+       "Power Pop"
+      ],
+      "mood": [
+       "happy",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "bass",
+       "electricguitar"
+      ]
+     },
      "info": {
       "lyricist": [
        "千綿偉功"
@@ -22511,6 +22641,19 @@
      "genre": "J-Pop",
      "apple": "jp/1436009783",
      "art": "Music128/v4/de/07/02/de0702e7-5bbf-85c1-52c3-4db3a7eb4146/00602567987819.rgb.jpg",
+     "bpm": 152,
+     "aes": [
+      3.89,
+      3.7,
+      3.76,
+      3.41,
+      3.42
+     ],
+     "tags": {
+      "mood": [
+       "happy"
+      ]
+     },
      "info": {
       "lyricist": [
        "松任谷由実"
@@ -24568,6 +24711,23 @@
      "apple": "jp/1436031227",
      "art": "Music128/v4/44/a7/09/44a709cc-9da4-363b-a22c-c6024a41219d/00602567987796.rgb.jpg",
      "spotify": "4CGNt8OnZ7dNwauAiPQ0jk",
+     "bpm": 89,
+     "aes": [
+      3.81,
+      3.52,
+      3.5,
+      3.47,
+      3.35
+     ],
+     "tags": {
+      "mood": [
+       "relaxed",
+       "happy"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
      "info": {
       "lyricist": [
        "松任谷由実"
@@ -24927,6 +25087,25 @@
      "genre": "J-Pop",
      "apple": "jp/1574274118",
      "art": "Music125/v4/da/2f/11/da2f118d-fdaf-8166-e7f5-7d9234ebada0/COKM-43353.jpg",
+     "bpm": 143,
+     "aes": [
+      4.21,
+      4.03,
+      4.07,
+      3.88,
+      3.85
+     ],
+     "tags": {
+      "genre": [
+       "Pop Rock"
+      ],
+      "mood": [
+       "happy"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
      "info": {
       "year": "1979",
       "released": "1979-07-01",
@@ -25470,7 +25649,7 @@
    ],
    "period_key": "2026-12-07_2026-12-13",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:44:46+08:00",
+   "fetched_at": "2026-12-15T18:27:55+08:00",
    "stale": false
   },
   {
@@ -31337,7 +31516,7 @@
    ],
    "period_key": "2026-12-07_2026-12-13",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:44:48+08:00",
+   "fetched_at": "2026-12-15T18:27:57+08:00",
    "stale": false
   },
   {
@@ -36983,7 +37162,7 @@
    ],
    "period_key": "2026-12-07_2026-12-13",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:44:49+08:00",
+   "fetched_at": "2026-12-15T18:27:59+08:00",
    "stale": false
   },
   {
@@ -38025,6 +38204,26 @@
      "apple": "us/1725396179",
      "art": "Music221/v4/2c/22/42/2c224295-e7da-4b7b-82e2-841f659ba4a0/17UM1IM15005.rgb.jpg",
      "spotify": "6ajihXpsHpDnIdqtBXZYGN",
+     "bpm": 98,
+     "aes": [
+      3.3,
+      2.9,
+      3.19,
+      3.08,
+      2.84
+     ],
+     "tags": {
+      "genre": [
+       "Vocal Pop",
+       "Music Hall"
+      ],
+      "mood": [
+       "relaxed"
+      ],
+      "vocal": [
+       "male"
+      ]
+     },
      "info": {
       "lyricist": [
        "Irving Berlin"
@@ -38663,6 +38862,34 @@
      "apple": "us/1475517693",
      "art": "Music113/v4/3f/c2/45/3fc2454d-f1ef-8cef-a1f3-0c5a6d751e0a/19UMGIM69266.rgb.jpg",
      "spotify": "3spdoTYpuCpmq19tuD0bOe",
+     "bpm": 76,
+     "range": {
+      "low": 59,
+      "high": 66,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "both"
+     },
+     "aes": [
+      3.89,
+      3.79,
+      3.82,
+      3.67,
+      3.58
+     ],
+     "tags": {
+      "genre": [
+       "Vocal Pop",
+       "Easy Listening"
+      ],
+      "mood": [
+       "relaxed"
+      ]
+     },
      "info": {
       "lyricist": [
        "Paul Anka"
@@ -39011,6 +39238,41 @@
      "apple": "us/388151901",
      "art": "Music115/v4/82/f3/e9/82f3e968-8174-c5eb-7fc5-36384d050129/dj.mdauihuy.jpg",
      "spotify": "4eHbdreAnSOrDDsFfc4Fpm",
+     "bpm": 66,
+     "range": {
+      "low": 60,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.88,
+      3.73,
+      3.84,
+      3.67,
+      3.35
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
      "info": {
       "lyricist": [
        "Dolly Parton"
@@ -39737,6 +39999,34 @@
      "apple": "us/1440855562",
      "art": "Music122/v4/b7/25/76/b72576f1-072e-3da2-60d5-2724a9bccf4a/14UMGIM31673.rgb.jpg",
      "spotify": "5d6Mjuu2uCGRPYpFjGpCX5",
+     "bpm": 120,
+     "range": {
+      "low": 54,
+      "high": 65,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "both"
+     },
+     "aes": [
+      4.43,
+      4.23,
+      4.41,
+      4.18,
+      4.21
+     ],
+     "tags": {
+      "genre": [
+       "Indie Rock",
+       "Alternative Rock"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
      "info": {
       "lyricist": [
        "Ammo",
@@ -40387,6 +40677,19 @@
      "genre": "Pop",
      "apple": "us/193085066",
      "art": "Music115/v4/ee/49/ac/ee49accc-78bd-bcdb-1aff-c40c1ac3ccc4/074643959520.jpg",
+     "bpm": 77,
+     "aes": [
+      3.55,
+      3.63,
+      3.5,
+      3.44,
+      3.41
+     ],
+     "tags": {
+      "mood": [
+       "sad"
+      ]
+     },
      "info": {
       "year": "1984",
       "released": "1984-07-01",
@@ -41107,6 +41410,27 @@
      "apple": "us/1445749623",
      "art": "Music123/v4/6a/63/9b/6a639b03-d373-e1bd-aa35-10aa3404ef2e/06UMGIM11963.rgb.jpg",
      "spotify": "4M2ddj4XUsNX4dQqt4bAnV",
+     "bpm": 69,
+     "aes": [
+      4.23,
+      4.04,
+      4.04,
+      3.93,
+      3.57
+     ],
+     "tags": {
+      "genre": [
+       "Vocal Pop",
+       "Ballad"
+      ],
+      "mood": [
+       "sad",
+       "relaxed"
+      ],
+      "instrument": [
+       "piano"
+      ]
+     },
      "info": {
       "lyricist": [
        "James Horner",
@@ -41223,6 +41547,25 @@
      "apple": "us/1440858129",
      "art": "Music211/v4/3a/37/1a/3a371a7e-33fe-85db-0616-0c57ef26fb42/13UAEIM06265.rgb.jpg",
      "spotify": "7FXj7Qg3YorUxdrzvrcY25",
+     "bpm": 120,
+     "aes": [
+      3.86,
+      3.65,
+      3.87,
+      3.62,
+      3.31
+     ],
+     "tags": {
+      "mood": [
+       "relaxed"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "male"
+      ]
+     },
      "info": {
       "lyricist": [
        "Bart Howard"
@@ -43371,7 +43714,7 @@
    ],
    "period_key": "2026-12-07_2026-12-13",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T17:44:51+08:00",
+   "fetched_at": "2026-12-15T18:28:00+08:00",
    "stale": false
   }
  ]
