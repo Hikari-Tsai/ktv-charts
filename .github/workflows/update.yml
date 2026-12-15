@@ -12,6 +12,8 @@ on:
       - "scraper/**"
       - "tests/**"
       - "requirements-bpm.txt"
+      - "data/itunes-overrides.json"
+      - "data/vtuber-overrides.json"
       - ".github/workflows/update.yml"
 
 permissions:

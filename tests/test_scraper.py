@@ -544,6 +544,52 @@ class CreditsTest(unittest.TestCase):
         self.assertEqual([s["key"] for s in credits.songs(sites, "jp")], [])
 
 
+class ItunesOverrideTest(unittest.TestCase):
+    def overrides(self, songs):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "o.json"
+            path.write_text(json.dumps({"songs": songs}, ensure_ascii=False), encoding="utf-8")
+            with mock.patch("sys.stderr"):
+                return enrich.load_overrides(path)
+
+    def test_load_skips_bad_entries(self):
+        got = self.overrides([
+            {"title": "雪の花", "artist": "中島美嘉", "apple": "jp/1"},
+            {"title": "伯方の塩", "artist": "塩谷信廣", "apple": None},
+            {"title": "x", "artist": "", "apple": "jp/2"},       # no artist
+            {"title": "y", "artist": "z", "apple": "jp/abc"},    # not an id
+        ])
+        self.assertEqual(sorted(got), [match.song_key("伯方の塩", "塩谷信廣"), match.song_key("雪の花", "中島美嘉")])
+        self.assertEqual((got[match.song_key("雪の花", "中島美嘉")]["id"], got[match.song_key("伯方の塩", "塩谷信廣")]["id"]),
+                         (1, None))
+
+    def test_resolve_sets_cache_and_candidates_skip_it(self):
+        snow, salt = match.song_key("雪の花", "中島美嘉"), match.song_key("伯方の塩", "塩谷信廣")
+        old = match.song_key("Old", "Someone")
+        overrides = self.overrides([{"title": "雪の花", "artist": "中島美嘉", "apple": "jp/1"},
+                                    {"title": "伯方の塩", "artist": "塩谷信廣", "apple": None}])
+        cache = {snow: {"status": "none", "checked": "2026-12-15", "v": 3},
+                 old: {"status": "ok", "id": 9, "override": True}}  # taken out of the file
+        body = json.dumps({"results": [{"trackId": 1, "trackName": "雪の華", "artistName": "中島美嘉",
+                                        "primaryGenreName": "J-Pop"}]})
+        with mock.patch.object(enrich, "get_text", return_value=body) as got, mock.patch.object(enrich.time, "sleep"):
+            self.assertEqual(enrich.resolve_overrides(cache, overrides, dt.date(2026, 12, 15)), 1)
+            self.assertEqual(enrich.resolve_overrides(cache, overrides, dt.date(2026, 12, 16)), 0)  # cached
+        self.assertEqual(got.call_count, 1)
+        self.assertEqual((cache[snow]["name"], cache[snow]["cc"], cache[snow]["override"]), ("雪の華", "jp", True))
+        self.assertEqual((cache[salt]["status"], cache[salt]["override"]), ("none", True))
+        self.assertNotIn(old, cache)
+        sites = {"holiday": {"charts": [{"id": "a", "rows": [{"rank": 1, "title": "雪の花", "artist": "中島美嘉"},
+                                                              {"rank": 2, "title": "伯方の塩", "artist": "塩谷信廣"}]}]}}
+        self.assertEqual(enrich.candidates(sites, cache, dt.date(2027, 6, 1)), [])
+        enrich.annotate(sites, cache, {})
+        self.assertEqual(sites["holiday"]["charts"][0]["rows"][0]["apple"], "jp/1")
+
+    def test_us_store_for_titles_with_a_japanese_name(self):
+        plan = enrich.search_plan("White Christmas [ホワイト・クリスマス]", "Bing Crosby", "jp")
+        self.assertEqual(plan[-1], ("White Christmas Bing Crosby", "us"))
+
+
 class CoverArtTest(unittest.TestCase):
     URL = "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3d/2a/5f/3d2a/ANTCD-A0000003893.jpg/100x100bb.jpg"
 

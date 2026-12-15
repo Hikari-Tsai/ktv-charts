@@ -30,6 +30,7 @@ from .net import get_text
 ROOT = Path(__file__).resolve().parent.parent
 SITE_DATA = ROOT / "site" / "data"
 ITUNES_CACHE = ROOT / "data" / "itunes.json"
+OVERRIDES = ROOT / "data" / "itunes-overrides.json"  # hand-checked: this chart song is this iTunes track (or none)
 KKBOX_IDS = ROOT / "data" / "kkbox-ids.json"
 BPM_CACHE = ROOT / "data" / "bpm.json"  # written by scraper.bpm
 TAGS_CACHE = ROOT / "data" / "essentia.json"  # written by scraper.tags
@@ -44,9 +45,10 @@ SOURCES = ["holiday", "cashbox", "joysound", "dam", "kkbox", "vtuber"]
 REGION = {"holiday": "tw", "cashbox": "tw", "kkbox": "tw", "joysound": "jp", "dam": "jp", "vtuber": "tw"}
 OTHER = {"tw": "jp", "jp": "tw"}
 ITUNES = "https://itunes.apple.com/search?"
+LOOKUP = "https://itunes.apple.com/lookup?"
 ITUNES_DELAY = 3.2  # seconds between requests: Apple allows roughly 20 per minute
 RETRY_DAYS = 30
-MATCH_VERSION = 2  # 2: kanji variants, other artist names and the US store; older misses retry once
+MATCH_VERSION = 3  # 2: kanji variants, other artist names and the US store; 3: US store for "Title [タイトル]" too
 _LATIN = re.compile(r"^[\x00-\x7f\u00c0-\u024f\u2018-\u201d\s]*$")  # titles and names in the Latin script only
 TZ = dt.timezone(dt.timedelta(hours=8))
 
@@ -188,17 +190,82 @@ def search_plan(title: str, artist: str, region: str) -> list[tuple[str, str]]:
     plan = []
     for term in dict.fromkeys(terms):
         plan += [(term, region), (term, OTHER[region])]
-    if _LATIN.match(f"{title} {artist}"):
+    if _LATIN.match(f"{name} {names[0]}"):  # DAM adds the Japanese title: "White Christmas [ホワイト・クリスマス]"
         plan.append((base, "us"))
     return plan
 
 
+# ---------- overrides ----------
+
+def load_overrides(path: Path = OVERRIDES) -> dict[str, dict]:
+    """song key -> {"title", "artist", "cc", "id"} from data/itunes-overrides.json; "id" is None
+    for a song marked as not on iTunes ("apple": null). Entries without a title and artist,
+    or with an "apple" value that is not "cc/digits" or null, are skipped with a warning."""
+    if not path.exists():
+        return {}
+    out = {}
+    for item in json.loads(path.read_text(encoding="utf-8")).get("songs", []):
+        key = match.song_key(item.get("title"), item.get("artist"))
+        apple = item.get("apple")
+        cc, _, tid = str(apple or "").partition("/")
+        if key.startswith("|") or key.endswith("|") or (apple is not None and not (cc and tid.isdigit())):
+            print(f"::warning title=Bad iTunes override::{item}", file=sys.stderr)
+            continue
+        out[key] = {**item, "cc": cc or None, "id": int(tid) if apple else None}
+    return out
+
+
+def resolve_overrides(cache: dict, overrides: dict[str, dict], today: dt.date) -> int:
+    """Put each override in the iTunes cache, marked "override": a track is looked up once by
+    id (100 per request) for its name, artist and genre; "apple": null becomes a permanent
+    "not found". A song taken out of the file is searched again like any other."""
+    stamp = today.isoformat()
+    for key in [k for k, e in cache.items() if e.get("override") and k not in overrides]:
+        del cache[key]
+    todo: dict[str, list[tuple[str, dict]]] = {}
+    for key, item in overrides.items():
+        have = cache.get(key) or {}
+        if item["id"] is None:
+            if not (have.get("override") and have.get("status") == "none"):
+                cache[key] = {"status": "none", "checked": stamp, "override": True}
+        elif not (have.get("override") and have.get("id") == item["id"] and have.get("cc") == item["cc"]):
+            todo.setdefault(item["cc"], []).append((key, item))
+    looked = 0
+    for cc, items in todo.items():
+        for i in range(0, len(items), 100):
+            batch = items[i:i + 100]
+            query = urllib.parse.urlencode({"id": ",".join(str(it["id"]) for _, it in batch), "country": cc,
+                                            "entity": "song", "lang": "en_us"})
+            try:
+                body = get_text(LOOKUP + query, {"Accept": "application/json"})
+            except RuntimeError as exc:
+                print(f"::warning title=iTunes override lookup failed::{exc}", file=sys.stderr)
+                continue
+            finally:
+                time.sleep(ITUNES_DELAY)
+            found = {r.get("trackId"): r for r in json.loads(body).get("results", []) if r.get("trackId")}
+            for key, item in batch:
+                looked += 1
+                hit = found.get(item["id"])
+                if not hit:
+                    print(f"::warning title=iTunes override not found::{cc}/{item['id']} ({item.get('title')})",
+                          file=sys.stderr)
+                    continue
+                cache[key] = {"status": "ok", "genre": hit.get("primaryGenreName"), "id": item["id"], "cc": cc,
+                              "name": hit.get("trackName"), "artist": hit.get("artistName"), "checked": stamp,
+                              "override": True}
+    return looked
+
+
 def candidates(sites: dict[str, dict], cache: dict, today: dt.date) -> list[dict]:
-    """Songs never looked up (or not found long enough ago), best-ranked first."""
+    """Songs never looked up (or not found long enough ago), best-ranked first. Songs set by
+    hand in data/itunes-overrides.json are never searched."""
     best: dict[str, dict] = {}
     for src, _, row in iter_rows(sites):
         key = match.song_key(row.get("title"), row.get("artist"))
         if key.startswith("|") or key.endswith("|"):  # no title or no artist: too ambiguous to match
+            continue
+        if (cache.get(key) or {}).get("override"):
             continue
         entry = cache.get(key)
         if entry:
@@ -390,7 +457,10 @@ def main(argv: list[str] | None = None) -> int:
     if not args.no_network:
         sites = load_sites()
         cache = load_cache(ITUNES_CACHE)
-        todo = candidates(sites, cache, dt.datetime.now(TZ).date())
+        today = dt.datetime.now(TZ).date()
+        overrides = load_overrides()
+        print(f"{len(overrides)} overrides, {resolve_overrides(cache, overrides, today)} looked up", flush=True)
+        todo = candidates(sites, cache, today)
         print(f"{len(todo)} songs need a lookup; doing up to {args.max}", flush=True)
         stats = lookup(todo, cache, args.max, args.budget)
         save_cache(ITUNES_CACHE, cache)

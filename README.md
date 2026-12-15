@@ -107,10 +107,11 @@ GitHub Actions（每天 03:17 UTC，台灣時間 11:17）
    - 歌名與歌手都是拉丁字母時，再查美國商店。台灣與日本商店會把西洋歌手顯示成中文或日文譯名（Britney Spears → 布蘭妮·斯皮爾斯、ブリトニー・スピアーズ），歌手永遠對不上；美國商店顯示原名。連結與試聽就用美國商店的曲目。
 
    都沒有，就記為「查不到」，30 天後重查。比對規則改版時（`MATCH_VERSION`），以前查不到的歌會不等 30 天、直接用新規則重查一次。
+7. 規則救不了的歌（歌名寫法不同、歌手在 iTunes 上是另一個名字），可以寫進例外表 `data/itunes-overrides.json` 直接指定曲目，見「例外表與異體字表的維護」。
 
 KKBOX 曲目 ID 的跨來源對應：歌名歌手正規化後完全相同就套用；不同時，同一位歌手、其中一個歌名以另一個開頭、長度至少 3 個字、而且只對到一首，也會套用，例如「甲乙丙丁」對到「甲乙丙丁Strangers」。
 
-這些都是相似度判斷，不是百分之百準確。同名同歌手的不同版本可能選錯；KTV 的歌名寫法和原曲不同（雪の花／雪の華、瞳を閉じて／瞳をとじて），或歌手在 iTunes 上是完全不同的名字（チャゲ&飛鳥／CHAGE and ASKA）時，仍然查不到。有些日文歌在日本商店的資料本身就是羅馬拼音（back number〈チェックのワンピース〉是 Check No One Piece），歌名也對不上。前兩批在 GitHub 上查了 600 首，找到 559 首。
+這些都是相似度判斷，不是百分之百準確。同名同歌手的不同版本可能選錯；KTV 的歌名寫法和原曲不同（雪の花／雪の華、瞳を閉じて／瞳をとじて），或歌手在 iTunes 上是完全不同的名字（チャゲ&飛鳥／CHAGE and ASKA）時，仍然查不到。有些日文歌在日本商店的資料本身就是羅馬拼音（back number〈チェックのワンピース〉是 Check No One Piece），歌名也對不上。前兩批在 GitHub 上查了 600 首，找到 559 首。規則救不了的這類歌，改用例外表直接指定曲目（第 7 步）。
 
 ## Spotify 曲目
 
@@ -447,7 +448,7 @@ gh secret set SPOTIFY_CLIENT_SECRET --repo <你的帳號>/ktv-charts
 4. **辨識歌曲**：用前兩段向 iTunes 搜尋（有假名先查日本商店，否則先查台灣），結果的歌名要等於其中一段、歌手要等於另一段或出現在標題裡，才算找到。這樣不必猜哪段是歌名。查詢結果依搜尋字串永久快取，只查新出現的標題；找不到的 30 天後重試。
    - **異體字**：台灣的標題常把日文歌名寫成繁體字（晚餐歌、偽顏、戀愛裁判），iTunes 上是日文漢字（晩餐歌、偽顔、恋愛裁判）。比對歌名、歌手與分組時，`match.fold()` 先把約 200 組繁體與日文新字體的異體字統一；搜尋不到時，再用日文字形重查一次。這只用在 VTuber 翻唱的比對，其他快取的鍵（`match.norm()`）不變。
 5. **分組與排名**（累計榜不列翻唱少於 3 次的歌，近 90 天榜全部列出）：找到的歌依 iTunes 歌名（去掉括號副標）加第一位歌手分組，所以單曲與專輯版本算同一首。標題只寫歌名、沒寫原唱時，只接受歌名完全相同的結果，並選最早發行的版本，避免對到 iTunes 上別人的翻唱；但同名的老歌可能比較早（例如米津玄師的〈JANE DOE〉對到 Mr. Big 的同名歌），所以這種沒有原唱佐證的影片，以及 iTunes 找不到的影片，會併入標題有寫原唱、歌名相同的那首（有好幾首時併入翻唱最多的）。沒有這樣的歌時，同名的影片併在一起，iTunes 找不到的則以解析出的歌名自成一組。「標題有寫原唱」容許異體字與寫法差異（緑黄色社会／緑黃色社會、Official髭男dism／Official鬍子男dism）。這些沒有佐證的歌，只有原唱在清單裡別首歌被確認過時才顯示原唱名（例如米津玄師），否則網頁顯示「--」，也不拿來查曲風、BPM 與音域，以免顯示別首歌的資料。依翻唱次數排名，同次數同名次，最新翻唱較近的排前面。
-6. **例外表**：標題沒寫原唱的歌，iTunes 常先找到別人的翻唱或音樂盒版本，程式為了不顯示錯的資料，會把原唱標成「--」，也不分析音訊。確認過是哪一首原曲的歌，可以寫進 `data/vtuber-overrides.json`，指定 iTunes 曲目：
+6. **例外表**：標題沒寫原唱的歌，iTunes 常先找到別人的翻唱或音樂盒版本，程式為了不顯示錯的資料，會把原唱標成「--」，也不分析音訊。確認過是哪一首原曲的歌，可以寫進 `data/vtuber-overrides.json`，指定 iTunes 曲目（維護方式見「例外表與異體字表的維護」）：
 
    ```json
    {"songs": [
@@ -564,6 +565,85 @@ flowchart LR
 - 清單由社群整理，收錄範圍與時間以清單為準；同一首歌的不同語言版本（例如中文填詞）可能被算成另一首。
 - 「近 90 天」以影片在 YouTube 的發布日計算，不是加入清單的日期。
 
+## 例外表與異體字表的維護
+
+比對規則再怎麼調整，總有寫法特殊的歌。規則救不了的歌，用兩張人工維護的例外表直接指定；繁體與日文漢字的對照，則集中在一張異體字映射表。三者都是一般的文字檔，改完推送到 `main` 就會由 Action 套用。
+
+| 檔案 | 用在哪裡 | 用什麼對應 |
+|---|---|---|
+| `data/itunes-overrides.json` | 好樂迪、錢櫃、JOYSOUND、DAM、KKBOX（以及 VTuber 榜上原唱確定的歌） | 榜上的歌名＋歌手 |
+| `data/vtuber-overrides.json` | VTuber 翻唱榜 | 歌名（翻唱標題常沒寫原唱） |
+| `scraper/match.py` 的 `_KANJI_FOLD` | 所有 iTunes 與 Spotify 比對、VTuber 翻唱比對與分組 | 單一字元對單一字元 |
+
+### 全站 iTunes 例外表（`data/itunes-overrides.json`）
+
+```json
+{"songs": [
+  {"title": "雪の花", "artist": "中島美嘉", "apple": "jp/1535611619", "note": "正確歌名是「雪の華」"},
+  {"title": "伯方の塩", "artist": "塩谷信廣", "apple": null, "note": "廣告歌，iTunes 上沒有"}
+]}
+```
+
+- `title`、`artist`：照排行榜上的寫法填（從網頁複製最保險）。比對時和全站一樣用 song key（`match.song_key()`：去掉括號與副標、不分大小寫、空白與符號），所以 `White Christmas [ホワイト・クリスマス]` 寫成 `White Christmas` 也可以。同一首歌在不同榜寫法不同（例如 JOYSOUND 全大寫、DAM 加日文譯名），song key 一樣時寫一筆就好，不一樣時每種寫法各寫一筆。
+- `apple`：`商店代碼/曲目 ID`，從 Apple Music 歌曲網址取得：`https://music.apple.com/jp/album/…?i=1535611619` 的商店代碼是 `jp`、曲目 ID 是 `?i=` 後面的數字。台灣、日本、美國商店（`tw`、`jp`、`us`）都可以。
+- `apple: null`：確定 iTunes 上沒有（廣告歌、KTV 自製曲、未上架的歌），以後不再搜尋，網頁顯示搜尋連結。也可以用來擋掉自動比對對錯的歌。
+- `note`：給人看的備註，程式不讀。建議寫為什麼要指定，例如「正確歌名是『雪の華』」「iTunes 上是 CHAGE and ASKA」。
+
+**程式怎麼套用**（`enrich.load_overrides()`、`resolve_overrides()`）：
+
+1. 每次「查曲風與試聽連結」步驟開始時讀這個檔，格式錯的那筆略過並在 Action 紀錄留下警告（`Bad iTunes override`）。
+2. 新增或改了曲目的那筆，用 iTunes Lookup API 依曲目 ID 查一次曲名、歌手與曲風（一次最多 100 首），寫進 `data/itunes.json`，標記 `"override": true`。ID 查不到時留下警告（`iTunes override not found`），那首歌維持原狀。
+3. 標記過的歌不再自動搜尋，也不會被之後的比對規則蓋掉。
+4. 封面、試聽、出版資訊、BPM、標籤、音域與 AI 評分都跟著新曲目自動重做：這些快取都會檢查對到的曲目有沒有變。
+5. 從檔案刪掉某一筆後，那首歌會清掉人工指定的結果，下次照一般規則重新搜尋。
+
+**新增一筆的步驟**：
+
+1. 在網頁上找到沒有封面、Apple Music 按鈕是灰色虛線「搜尋」的歌，記下歌名與歌手。
+2. 在 Apple Music 找到原唱的錄音（不要選 live、伴奏、翻唱或音樂盒版本），複製網址裡的商店代碼與 `?i=` 曲目 ID。
+3. 加一筆到 `data/itunes-overrides.json`，確認 JSON 格式正確（可以用 `python3 -m json.tool data/itunes-overrides.json` 檢查）。
+4. 想先在本機確認：`python3 -m scraper.enrich --max 0`（只套用例外表、不搜尋新歌），再開本機網頁看那首歌有沒有封面與 Apple Music 試聽。
+5. 推送到 `main`。改到 `data/itunes-overrides.json` 或 `data/vtuber-overrides.json` 的推送會觸發 Action，套用例外表並補上封面與音訊分析。
+
+注意：歌名去掉括號與副標後只剩符號的歌（例如 DAM 的「～↑↑ -KARAAGE-」，song key 的歌名是空的）不能寫進例外表，會被當成格式錯誤略過。KKBOX 上歌手寫「Various Artists」或遊戲名稱（例如「Grand Theft Auto VI」）的歌，照榜上寫法填，曲目指定實際演唱的版本即可。
+
+### VTuber 翻唱例外表（`data/vtuber-overrides.json`）
+
+格式與欄位見「VTuber 翻唱排行」流程第 6 步。和全站例外表的差別：
+
+- 只寫歌名（`title`，可加 `aka` 列出其他寫法），不寫歌手，因為翻唱標題常沒寫原唱。榜上所有同歌名（不分大小寫、符號與異體字）的翻唱都會併進指定的曲目。
+- 歌名很普通的歌（例如 `MORE`、`Departures`）要小心：以後所有同名的翻唱都會算成同一首。
+- 新增的步驟同上：在 Apple Music 確認翻唱的是哪一個原唱版本，填 `apple`，推送後由 Action 套用。
+
+### 異體字映射表（`_KANJI_FOLD`）
+
+台灣的標題與 KTV 歌單常把日文歌名寫成繁體字（晚餐歌、偽顏、淚そうそう），iTunes 上是日文新字體（晩餐歌、偽顔、涙そうそう）。`scraper/match.py` 的 `_KANJI_FOLD` 是一張「繁體 → 日文新字體」的單字對照表（目前 199 組），`match.fold()` 先做 `norm()` 再查這張表，讓兩種寫法比對時相等。
+
+用在哪裡：
+
+- iTunes 與 Spotify 比對（`enrich.pick_best()`）的歌名與歌手相似度。
+- iTunes 搜尋找不到時，把搜尋字串換成日文字形再查一次（`enrich.search_plan()`、VTuber 的 `identify()`）。
+- VTuber 翻唱的比對、分組、原唱確認與例外表的歌名比對。
+
+**不會**用在快取的鍵：`match.norm()`、`match.song_key()` 不經過這張表，所以增減對照不會讓 BPM、音域、評分等快取失效。
+
+**新增對照的原則**：
+
+1. 一個字對一個字，左邊是台灣常用的繁體字，右邊是 iTunes 日文歌名用的字（`"戀": "恋"`）。
+2. 只加兩邊確實是同一個字的異體（`顏／顔`、`淚／涙`）。右邊的日文字如果在中文裡是另一個常用字，要先想清楚：例如日文的「缶」是「罐」的新字體，但中文的「缶」是另一個字，對照後不相關的中文歌名可能被當成相同，這種就不要加。表裡的 `藝→芸` 是少數例外：中文的「芸」很少出現在歌名，日文歌名的「芸」卻常見，所以保留。
+3. 少數同一個意思的繁體異體也可以加（`"妳": "你"`），讓〈喜歡妳〉與〈喜歡你〉相等。
+4. 同一個字不要同時出現在左邊和右邊，避免串接。
+5. 加完在 `tests/test_scraper.py` 補一個例子，跑測試：
+
+   ```bash
+   python3 -m unittest tests.test_scraper
+   ```
+
+**讓以前查不到的歌重查**：查不到的結果會快取 30 天。新增對照後想立刻生效：
+
+- 全站 iTunes：把 `scraper/enrich.py` 的 `MATCH_VERSION` 加 1，以前查不到的歌會在下次執行時用新規則重查一次（每次最多 300 首、20 分鐘，查不完下次接著查）。
+- VTuber 翻唱：已經用日文字形重查過的搜尋字串（快取裡有 `"folded": true`）會等 30 天後的例行重查；急的話可以從 `data/vtuber-songs.json` 刪掉那幾筆 `status: none` 的紀錄。
+
 ## 分批查詢機制
 
 iTunes 每分鐘約只接受 20 次請求，第一次要查的歌有約 1,400 首，所以查詢分成多次 Action 執行完成。
@@ -598,7 +678,7 @@ scraper/               Python 抓取程式
   sources/             每個來源一個模組：holiday、cashbox、joysound、dam、kkbox、vtuber
   covers.py            VTuber 翻唱標題解析與 iTunes 比對規則（只用標準函式庫）
   history.py           歷史快照與升降計算
-  match.py             歌名歌手正規化與相似度
+  match.py             歌名歌手正規化與相似度、異體字映射表 _KANJI_FOLD
   enrich.py            曲風、Apple Music 與 KKBOX 連結
   spotify.py           Spotify 曲目 ID 查詢
   credits.py           出版資訊查詢：Apple 專輯、國家圖書館 ISRC、MusicBrainz
@@ -619,6 +699,7 @@ site/                  靜態網頁，原樣發布到 GitHub Pages
   data/                抓取結果
 data/history/          歷史快照
 data/itunes.json       iTunes 查詢快取
+data/itunes-overrides.json 全站 iTunes 例外表（人工指定曲目）
 data/kkbox-ids.json    KKBOX 曲目 ID
 data/spotify.json      Spotify 曲目 ID
 data/apple-albums.json Apple 專輯、發行日期、版權標示與封面網址
@@ -630,6 +711,7 @@ data/vocal-range.json  音域快取
 data/songeval.json     AI 美學評分快取
 data/vtuber-covers.json VTuber 翻唱播放清單快照
 data/vtuber-songs.json  翻唱標題的 iTunes 辨識快取
+data/vtuber-overrides.json VTuber 翻唱例外表（人工指定曲目）
 requirements-bpm.txt   BPM、hashtag、音域與美學評分需要的套件
 tests/                 離線單元測試
 docs/                  API 手冊
