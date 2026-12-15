@@ -44,6 +44,7 @@ PROJECT_UA = "ktv-charts/1.0 ( https://github.com/Hikari-Tsai/ktv-charts )"
 
 ITUNES_LOOKUP = "https://itunes.apple.com/lookup?"
 APPLE_BATCH = 100
+APPLE_VERSION = 2  # 2: also keeps the cover art URL
 
 NCL_URL = "https://isrc-web.ncl.edu.tw/C200/C20004"
 NCL_DELAY = 1.5
@@ -113,7 +114,7 @@ def apple_todo(sites: dict, itunes: dict, cache: dict) -> list[dict]:
         if not hit or hit.get("status") != "ok" or not hit.get("id"):
             continue
         have = cache.get(item["key"])
-        if have and have.get("track") == f"{hit['cc']}/{hit['id']}":
+        if have and have.get("track") == f"{hit['cc']}/{hit['id']}" and have.get("v", 1) >= APPLE_VERSION:
             continue
         todo.append({**item, "cc": hit["cc"], "id": hit["id"]})
     return todo
@@ -144,7 +145,7 @@ def apple_lookup(todo: list[dict], cache: dict, budget: float) -> dict:
             albums = {r["collectionId"]: r for r in results if r.get("wrapperType") == "collection"}
             for item in batch:
                 stats["looked_up"] += 1
-                record = {"track": f"{cc}/{item['id']}", "checked": stamp}
+                record = {"track": f"{cc}/{item['id']}", "checked": stamp, "v": APPLE_VERSION}
                 tr = tracks.get(item["id"])
                 if not tr:
                     cache[item["key"]] = {**record, "status": "none"}
@@ -152,7 +153,8 @@ def apple_lookup(todo: list[dict], cache: dict, budget: float) -> dict:
                 al = albums.get(tr.get("collectionId"), {})
                 cache[item["key"]] = {**record, "status": "ok", "album": tr.get("collectionName"),
                                       "released": _date(tr.get("releaseDate") or al.get("releaseDate")),
-                                      "copyright": (al.get("copyright") or "").strip() or None}
+                                      "copyright": (al.get("copyright") or "").strip() or None,
+                                      "art": tr.get("artworkUrl100") or al.get("artworkUrl100") or None}
                 stats["found"] += 1
     return stats
 

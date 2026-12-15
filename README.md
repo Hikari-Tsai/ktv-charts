@@ -21,6 +21,7 @@
 - **六個來源 48 張榜**：好樂迪與錢櫃每榜 30 名，JOYSOUND 與 DAM 每榜 100 名，KKBOX 每榜 50 名，VTuber 翻唱累計榜列出翻唱至少 3 次的歌，近 90 天榜全部列出；網頁每次顯示 100 首，捲到底自動載入下一批。
 - **VTuber 翻唱排行**：統計社群整理的[台灣 Vtuber Cover 華語&港馬歌曲總整理](https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl)播放清單（約 3,000 部），依每首歌被翻唱的次數排名。歌手旁的「翻唱 N 次」連到最新的一部翻唱，下方列出翻唱者（上傳頻道的名稱，新的在前，點名字看那一部），見「VTuber 翻唱排行」。
 - **三種語言**：中文、English、日本語，純前端即時切換，預設中文。選擇會記在瀏覽器裡，也可以用 `?lang=en` 或 `?lang=ja` 直接指定。
+- **專輯封面**：每首歌左邊顯示 Apple 提供的專輯封面，點封面開啟這首歌的 Apple Music 頁面。沒有對到 iTunes 曲目的歌顯示空白方塊，見「曲風標籤與試聽連結的來源」。
 - **曲風標籤**：歌名後面以不同顏色標出曲風，例如華語流行、台語流行、J-Pop、演歌、動畫、搖滾。曲風取自 iTunes Search API 的 Apple Music 分類，同一曲風在三種語言下顏色一致。
 - **BPM**：歌手後面標出歌曲速度，用 [Beat This!](https://github.com/CPJKU/beat_this) 模型的 ONNX 版本 [aaatmy/beat-this-onnx](https://huggingface.co/aaatmy/beat-this-onnx) 分析 iTunes 的 30 秒試聽估算。
 - **副歌音域與男女生建議**：歌手下方顯示副歌的最低音到最高音（例如 `D3–D4`）、一條迷你音域條與「適合男生／適合女生／男女皆宜」，點行尾的「鍵盤・移調」按鈕展開鋼琴鍵盤圖、移調試算，以及男女生各自是否舒適、偏高或偏低與建議升降幾個 Key。先用 UVR MDX-Net 分離人聲，再用 openvpi 的 [GAME](https://github.com/openvpi/GAME) 模型轉成音符，並用演算法過濾鬼點，見「音域」。網頁底部附男女生音域範圍說明。
@@ -55,7 +56,7 @@ GitHub Actions（每天 03:17 UTC，台灣時間 11:17）
   ├─ python -m scraper.spotify 用 Spotify Web API 查新歌的曲目 ID
   │    └─ data/spotify.json   Spotify 曲目 ID 永久快取
   ├─ python -m scraper.credits 查出版資訊：Apple 專輯、國家圖書館 ISRC、MusicBrainz
-  │    ├─ data/apple-albums.json 專輯、發行日期與 ℗/© 版權標示
+  │    ├─ data/apple-albums.json 專輯、發行日期、℗/© 版權標示與封面網址
   │    ├─ data/ncl-isrc.json  國家圖書館 ISRC 紀錄（詞曲、編曲、製作人、發行公司）
   │    └─ data/musicbrainz.json MusicBrainz 詞曲與製作人
   ├─ python -m scraper.bpm    用 Beat This! 分析試聽音訊的 BPM，每次最多 300 首
@@ -81,6 +82,7 @@ GitHub Actions（每天 03:17 UTC，台灣時間 11:17）
 | 項目 | 來源 | 說明 |
 |---|---|---|
 | 曲風標籤 | iTunes Search API 回傳的 `primaryGenreName` | Apple 商店的分類，由唱片公司或發行商上架時填寫，不是分析音訊得來的。查詢時加 `lang=en_us` 取得英文名稱，網頁再翻成中文或日文 |
+| 專輯封面 | iTunes Lookup API 回傳的 `artworkUrl100` | 只存網址，不下載圖檔，由瀏覽器直接向 Apple 的 `mzstatic.com` 載入（60×60，高解析螢幕 120×120），捲到才載入。照 Apple 提供的樣子顯示，不裁切、不加濾鏡，點封面開啟該曲的 Apple Music 頁面。和 Apple Music 試聽是同一個曲目時才顯示 |
 | Apple Music 試聽 | iTunes 比對到的 `trackId` | 嵌入 `https://embed.music.apple.com/{tw 或 jp}/song/{trackId}`，可試聽 30 秒 |
 | KKBOX 試聽 | KKBOX 風雲榜的 `song_id`，以及好樂迪排行榜 `songurl` 裡的 KKBOX 曲目 ID | 嵌入 KKBOX 官方 widget。其他來源的同一首歌依歌名歌手套用 |
 | Spotify 試聽 | Spotify Web API 搜尋到的曲目 ID | 嵌入 `https://open.spotify.com/embed/track/{id}`，比對規則與 iTunes 相同 |
@@ -135,7 +137,7 @@ gh secret set SPOTIFY_CLIENT_SECRET --repo <你的帳號>/ktv-charts
 
 | 來源 | 查哪些歌 | 取得的欄位 | 方式與速度 |
 |---|---|---|---|
-| Apple（iTunes Lookup API） | 所有對到 iTunes 曲目的歌 | 專輯、發行日期、℗/© 版權標示（從中取出發行公司） | 一次查 100 首，間隔 3.2 秒 |
+| Apple（iTunes Lookup API） | 所有對到 iTunes 曲目的歌 | 專輯、發行日期、℗/© 版權標示（從中取出發行公司）、專輯封面網址 | 一次查 100 首，間隔 3.2 秒 |
 | [國家圖書館 ISRC 查詢系統](https://isrc-web.ncl.edu.tw/C200/C200) | 台灣來源中，歌名或歌手含中日文的歌 | 表演者、作詞、作曲、編曲、製作人、錄音員、發行公司、製作公司、發行日期、ISRC、出版類別 | 以「曲名 AND 表演者」查詢，查不到再只用曲名查，請求間隔 1.5 秒 |
 | [MusicBrainz](https://musicbrainz.org/) | 國家圖書館沒有詞曲資料的歌 | 作詞、作曲、編曲、製作人、混音、錄音、母帶後製、首次發行日期、ISRC | 搜尋錄音再查作品關聯，每秒 1 次 |
 
@@ -614,7 +616,7 @@ data/history/          歷史快照
 data/itunes.json       iTunes 查詢快取
 data/kkbox-ids.json    KKBOX 曲目 ID
 data/spotify.json      Spotify 曲目 ID
-data/apple-albums.json Apple 專輯、發行日期與版權標示
+data/apple-albums.json Apple 專輯、發行日期、版權標示與封面網址
 data/ncl-isrc.json     國家圖書館 ISRC 紀錄
 data/musicbrainz.json  MusicBrainz 詞曲資料
 data/bpm.json          BPM 快取
@@ -722,7 +724,7 @@ VTuber 翻唱排行需要 YouTube Data API 金鑰：在 Google Cloud Console 啟
 - 本專案與好樂迪、錢櫃、JOYSOUND（株式会社エクシング）、DAM（株式会社第一興商）、KKBOX、Spotify、YouTube 沒有任何關係，也和 VTuber 翻唱播放清單的整理者無關。
 - VTuber 翻唱排行依社群整理的公開播放清單計算，歌曲由標題自動辨識，可能算錯或漏算。
 - 排行榜資料取自各家官方網站的公開頁面與網站內部介面，著作權與相關權利屬原網站所有。這些介面沒有官方文件，網站改版時可能失效。
-- 曲風與 Apple Music 連結來自 Apple 的 iTunes Search API，曲風是 Apple 商店的分類，不是分析音訊得來的，也可能對到不同版本。
+- 曲風、專輯封面與 Apple Music 連結來自 Apple 的 iTunes Search API，曲風是 Apple 商店的分類，不是分析音訊得來的，也可能對到不同版本。專輯封面的著作權屬各唱片公司，本站不保存圖檔，只連到 Apple 提供的圖片並連回 Apple Music。
 - BPM、hashtag 與音域是模型分析 30 秒試聽的估計，可能出錯；男女生建議只是一般參考。
 - AI 美學評分是 SongEval 模型對 30 秒試聽的判斷，模型以 AI 生成的歌曲訓練，不代表歌曲好壞，也不影響排名。
 - 出版資訊依歌名與歌手自動比對國家圖書館 ISRC、MusicBrainz 與 Apple 的資料，可能對到翻唱或同名的錄音。

@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import re
 import sys
 import time
 import urllib.parse
@@ -256,18 +257,30 @@ def fuzzy_kkbox(key: str, index: dict[str, list[tuple[str, str]]]) -> str | None
     return hits.pop() if len(hits) == 1 else None
 
 
+# Apple's cover art URLs differ only in this prefix and the size suffix; the page puts them back.
+_ART = re.compile(r"^https://is\d-ssl\.mzstatic\.com/image/thumb/(.+)/\d+x\d+bb\.(?:jpg|png|webp)$")
+
+
+def art_path(url: str | None) -> str | None:
+    """"https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/…/x.jpg/100x100bb.jpg" -> "Music114/v4/…/x.jpg"."""
+    if not url:
+        return None
+    m = _ART.match(url)
+    return m.group(1) if m else url
+
+
 def annotate(sites: dict[str, dict], cache: dict, kkbox_ids: dict, bpm: dict | None = None,
              tags: dict | None = None, spotify: dict | None = None, credits: tuple | None = None,
              ranges: dict | None = None, aes: dict | None = None) -> dict:
-    counts = {"rows": 0, "genre": 0, "apple": 0, "kkbox": 0, "spotify": 0, "bpm": 0, "tags": 0, "info": 0,
-              "range": 0, "aes": 0}
+    counts = {"rows": 0, "genre": 0, "apple": 0, "art": 0, "kkbox": 0, "spotify": 0, "bpm": 0, "tags": 0,
+              "info": 0, "range": 0, "aes": 0}
     bpm, tags, spotify, ranges, aes = bpm or {}, tags or {}, spotify or {}, ranges or {}, aes or {}
     ncl, mb, albums = credits or ({}, {}, {})
     prefix_index = _prefix_index(kkbox_ids)
     for _, _, row in iter_rows(sites):
         counts["rows"] += 1
         key = match.song_key(row.get("title"), row.get("artist"))
-        for field in ("genre", "apple", "spotify", "bpm", "tags", "info", "range", "aes"):
+        for field in ("genre", "apple", "art", "spotify", "bpm", "tags", "info", "range", "aes"):
             row.pop(field, None)
         entry = cache.get(key) if not key.startswith("|") else None
         if entry and entry.get("status") == "ok":
@@ -277,6 +290,12 @@ def annotate(sites: dict[str, dict], cache: dict, kkbox_ids: dict, bpm: dict | N
             if entry.get("id") and entry.get("cc"):
                 row["apple"] = f"{entry['cc']}/{entry['id']}"
                 counts["apple"] += 1
+                # Cover art from Apple, shown only with its Apple Music link (same track).
+                album = albums.get(key) or {}
+                art = art_path(album.get("art")) if album.get("track") == row["apple"] else None
+                if art:
+                    row["art"] = art
+                    counts["art"] += 1
         sp = spotify.get(key) if not key.startswith("|") else None
         if sp and sp.get("status") == "ok" and sp.get("id"):
             row["spotify"] = sp["id"]

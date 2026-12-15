@@ -662,6 +662,20 @@ tbody tr.player-row td { border-top: 0; padding-top: 0; padding-bottom: 12px; pa
 /* AI aesthetic rating: a column on the right of the song, stars filled to the score */
 td.col-song.has-aes { display: flex; gap: 14px; align-items: flex-start; }
 .song-main { flex: 1 1 auto; min-width: 0; }
+
+/* Cover art from Apple, unchanged (no crop or filter), linking to the song on Apple Music */
+.song-body { display: flex; gap: 12px; align-items: flex-start; flex: 1 1 auto; min-width: 0; }
+.song-art {
+  flex: 0 0 auto;
+  width: 60px;
+  height: 60px;
+  margin-top: 2px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--border);
+}
+.song-art img { display: block; width: 100%; height: 100%; }
+.song-art-empty { opacity: 0.5; }
 .aes {
   flex: 0 0 auto;
   width: 9.6rem;
@@ -707,6 +721,9 @@ td.col-song.has-aes { display: flex; gap: 14px; align-items: flex-start; }
 
 @media (max-width: 600px) {
   td.col-song.has-aes { flex-direction: column; gap: 8px; }
+  td.col-song.has-aes .song-body { align-self: stretch; }
+  .song-body { gap: 9px; }
+  .song-art { width: 44px; height: 44px; }
   .aes { width: auto; align-self: stretch; padding: 6px 8px; }
   .aes-total { display: flex; align-items: center; gap: 8px; }
   .aes-total .stars { order: 3; }

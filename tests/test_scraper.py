@@ -502,6 +502,45 @@ class CreditsTest(unittest.TestCase):
         self.assertEqual([s["key"] for s in credits.songs(sites, "jp")], [])
 
 
+class CoverArtTest(unittest.TestCase):
+    URL = "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3d/2a/5f/3d2a/ANTCD-A0000003893.jpg/100x100bb.jpg"
+
+    def test_art_path_keeps_only_the_varying_part(self):
+        self.assertEqual(enrich.art_path(self.URL), "Music114/v4/3d/2a/5f/3d2a/ANTCD-A0000003893.jpg")
+        self.assertEqual(enrich.art_path(self.URL.replace("is1-", "is4-")), "Music114/v4/3d/2a/5f/3d2a/ANTCD-A0000003893.jpg")
+        self.assertEqual(enrich.art_path("https://example.com/a.jpg"), "https://example.com/a.jpg")
+        self.assertIsNone(enrich.art_path(None))
+
+    def test_apple_lookup_keeps_art_and_old_entries_are_redone(self):
+        sites = {"dam": {"charts": [{"id": "d", "rows": [{"rank": 1, "title": "10月無口な君を忘れる", "artist": "あたらよ"}]}]}}
+        key = match.song_key("10月無口な君を忘れる", "あたらよ")
+        itunes = {key: {"status": "ok", "cc": "jp", "id": 1558400919}}
+        old = {key: {"status": "ok", "track": "jp/1558400919", "checked": "2026-11-05"}}  # v1: no art
+        todo = credits.apple_todo(sites, itunes, old)
+        self.assertEqual([x["key"] for x in todo], [key])
+        body = json.dumps({"results": [
+            {"wrapperType": "track", "trackId": 1558400919, "collectionId": 5, "collectionName": "S",
+             "releaseDate": "2021-03-24T12:00:00Z", "artworkUrl100": self.URL},
+            {"wrapperType": "collection", "collectionId": 5, "copyright": "℗ X"}]})
+        cache = {}
+        with mock.patch.object(enrich, "get_text", return_value=body), mock.patch.object(credits.time, "sleep"):
+            credits.apple_lookup(todo, cache, 60)
+        self.assertEqual((cache[key]["art"], cache[key]["v"]), (self.URL, credits.APPLE_VERSION))
+        self.assertEqual(credits.apple_todo(sites, itunes, cache), [])
+
+    def test_annotate_adds_art_only_for_the_same_track(self):
+        key = match.song_key("10月無口な君を忘れる", "あたらよ")
+        row = {"rank": 1, "title": "10月無口な君を忘れる", "artist": "あたらよ"}
+        sites = {"dam": {"charts": [{"id": "d", "rows": [row]}]}}
+        itunes = {key: {"status": "ok", "cc": "jp", "id": 1558400919}}
+        albums = {key: {"status": "ok", "track": "jp/1558400919", "art": self.URL}}
+        counts = enrich.annotate(sites, itunes, {}, credits=({}, {}, albums))
+        self.assertEqual((row["art"], counts["art"]), ("Music114/v4/3d/2a/5f/3d2a/ANTCD-A0000003893.jpg", 1))
+        albums[key]["track"] = "jp/1"  # the album details are for another track: no art
+        enrich.annotate(sites, itunes, {}, credits=({}, {}, albums))
+        self.assertNotIn("art", row)
+
+
 class VocalRangeTest(unittest.TestCase):
     @staticmethod
     def phrase(pitches, start=0.0, dur=0.4):

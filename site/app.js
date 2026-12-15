@@ -19,6 +19,7 @@ const I18N = {
     ytSearch: "在YouTube搜尋",
     ytAria: "在 YouTube 搜尋「{q}」",
     appleListen: "Apple Music 試聽",
+    artHint: "在 Apple Music 開啟〈{title}〉",
     appleSearch: "Apple Music 搜尋",
     kkboxListen: "KKBOX 試聽",
     kkboxSearch: "KKBOX 搜尋",
@@ -28,7 +29,7 @@ const I18N = {
     closePlayer: "再點一次收起播放器",
     searchHint: "沒有找到對應曲目，改為搜尋「{q}」",
     genreHint: "曲風：{g}（Apple Music 分類）",
-    genreCredit: "曲風與 Apple Music 連結來自 iTunes Search API，Spotify 曲目來自 Spotify Web API；BPM 由 Beat This! 模型、特色標籤由 Essentia（MTG Discogs-EffNet）模型分析 30 秒試聽估算。",
+    genreCredit: "曲風、專輯封面與 Apple Music 連結來自 iTunes Search API（封面著作權屬各唱片公司，點封面開啟 Apple Music），Spotify 曲目來自 Spotify Web API；BPM 由 Beat This! 模型、特色標籤由 Essentia（MTG Discogs-EffNet）模型分析 30 秒試聽估算。",
     tagHint: "{group}：{tag}（Essentia 模型分析 30 秒試聽）",
     tagGroup_genre: "風格",
     tagGroup_mood: "情緒",
@@ -209,6 +210,7 @@ const I18N = {
     ytSearch: "Search on YouTube",
     ytAria: "Search YouTube for “{q}”",
     appleListen: "Listen on Apple Music",
+    artHint: "Open “{title}” in Apple Music",
     appleSearch: "Search Apple Music",
     kkboxListen: "Listen on KKBOX",
     kkboxSearch: "Search KKBOX",
@@ -218,7 +220,7 @@ const I18N = {
     closePlayer: "Click again to close the player",
     searchHint: "No matching track found; searches for “{q}”",
     genreHint: "Genre: {g} (Apple Music category)",
-    genreCredit: "Genres and Apple Music links come from the iTunes Search API and Spotify tracks from the Spotify Web API; BPM (Beat This! model) and song tags (Essentia's MTG Discogs-EffNet models) are estimated from 30-second previews.",
+    genreCredit: "Genres, cover art and Apple Music links come from the iTunes Search API (cover art belongs to its labels; click a cover to open it in Apple Music), and Spotify tracks from the Spotify Web API; BPM (Beat This! model) and song tags (Essentia's MTG Discogs-EffNet models) are estimated from 30-second previews.",
     tagHint: "{group}: {tag} (Essentia models on a 30-second preview)",
     tagGroup_genre: "Style",
     tagGroup_mood: "Mood",
@@ -399,6 +401,7 @@ const I18N = {
     ytSearch: "YouTubeで検索",
     ytAria: "YouTube で「{q}」を検索",
     appleListen: "Apple Music で試聴",
+    artHint: "Apple Music で「{title}」を開く",
     appleSearch: "Apple Music で検索",
     kkboxListen: "KKBOX で試聴",
     kkboxSearch: "KKBOX で検索",
@@ -408,7 +411,7 @@ const I18N = {
     closePlayer: "もう一度押すとプレーヤーを閉じます",
     searchHint: "該当曲が見つからないため「{q}」を検索します",
     genreHint: "ジャンル：{g}（Apple Music の分類）",
-    genreCredit: "ジャンルと Apple Music のリンクは iTunes Search API、Spotify の曲は Spotify Web API から取得。BPM（Beat This! モデル）と特徴タグ（Essentia の MTG Discogs-EffNet モデル）は 30 秒の試聴音源から推定しています。",
+    genreCredit: "ジャンル、ジャケット画像、Apple Music のリンクは iTunes Search API（ジャケットの著作権は各レーベルに帰属。クリックで Apple Music を開きます）、Spotify の曲は Spotify Web API から取得。BPM（Beat This! モデル）と特徴タグ（Essentia の MTG Discogs-EffNet モデル）は 30 秒の試聴音源から推定しています。",
     tagHint: "{group}：{tag}（Essentia モデルで 30 秒の試聴音源から推定）",
     tagGroup_genre: "スタイル",
     tagGroup_mood: "ムード",
@@ -792,6 +795,30 @@ function appleLink(row) {
     label: t("appleSearch"),
     direct: false,
   };
+}
+
+// Cover art from the iTunes API: row.art is the path between this host and the size
+// (scraper/enrich.py art_path). Shown as Apple supplies it, linked to the song on Apple Music.
+const ART_HOST = "https://is1-ssl.mzstatic.com/image/thumb/";
+
+function artUrl(art, size) {
+  return art.startsWith("http") ? art : `${ART_HOST}${art}/${size}x${size}bb.jpg`;
+}
+
+function coverArt(row) {
+  if (!row.art || !row.apple) return el("span", { class: "song-art song-art-empty", "aria-hidden": "true" });
+  const label = t("artHint", { title: row.title });
+  return el("a", { class: "song-art", href: appleLink(row).href, target: "_blank", rel: "noopener", title: label, "aria-label": label },
+    el("img", {
+      src: artUrl(row.art, 60),
+      srcset: `${artUrl(row.art, 60)} 1x, ${artUrl(row.art, 120)} 2x`,
+      alt: "",
+      width: "60",
+      height: "60",
+      loading: "lazy",
+      decoding: "async",
+      referrerpolicy: "no-referrer",
+    }));
 }
 
 function kkboxLink(row) {
@@ -1436,7 +1463,8 @@ function renderRows(chart, tbody, start) {
     const main = el("div", { class: "song-main" }, ...songCell(row));
     if (chart.kind === RANGE_ID) main.insertBefore(seenLine(row), main.children[2] ?? null);
     const score = scoreBlock(row);
-    const songCellNode = el("td", { class: score ? "col-song has-aes" : "col-song" }, main, score);
+    const body = el("div", { class: "song-body" }, coverArt(row), main);
+    const songCellNode = el("td", { class: score ? "col-song has-aes" : "col-song" }, body, score);
     const tr = el("tr", { class: row.rank <= 3 ? "podium" : null },
       el("td", { class: "col-rank", text: String(row.rank) }),
       el("td", { class: "col-change" }, chart.kind === RANGE_ID ? keyCell(row) : changeCell(row, chart)),
