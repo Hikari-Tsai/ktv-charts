@@ -8,7 +8,7 @@
  "region": "jp",
  "kind": "ktv",
  "site_url": "https://www.clubdam.com/",
- "checked_at": "2026-12-15T18:28:12+08:00",
+ "checked_at": "2026-12-15T19:21:14+08:00",
  "errors": [],
  "charts": [
   {
@@ -4004,6 +4004,21 @@
      "art": "Music116/v4/34/fe/02/34fe0265-c2b8-6975-0368-92b9ab477074/11UMGIM34574.rgb.jpg",
      "spotify": "3TpD7kfsRSbXYzYvug4yey",
      "bpm": 79,
+     "range": {
+      "low": 51,
+      "high": 68,
+      "m": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "f": {
+       "v": "low",
+       "key": 2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
      "aes": [
       4.32,
       4.17,
@@ -6509,7 +6524,7 @@
    ],
    "period_key": "2026-12-14",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T18:28:03+08:00",
+   "fetched_at": "2026-12-15T19:21:05+08:00",
    "stale": false
   },
   {
@@ -11299,6 +11314,21 @@
      "art": "Music116/v4/34/fe/02/34fe0265-c2b8-6975-0368-92b9ab477074/11UMGIM34574.rgb.jpg",
      "spotify": "3TpD7kfsRSbXYzYvug4yey",
      "bpm": 79,
+     "range": {
+      "low": 51,
+      "high": 68,
+      "m": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "f": {
+       "v": "low",
+       "key": 2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
      "aes": [
       4.32,
       4.17,
@@ -13000,7 +13030,7 @@
    ],
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T18:28:03+08:00",
+   "fetched_at": "2026-12-15T19:21:05+08:00",
    "stale": false
   },
   {
@@ -17194,6 +17224,21 @@
      "art": "Music116/v4/34/fe/02/34fe0265-c2b8-6975-0368-92b9ab477074/11UMGIM34574.rgb.jpg",
      "spotify": "3TpD7kfsRSbXYzYvug4yey",
      "bpm": 79,
+     "range": {
+      "low": 51,
+      "high": 68,
+      "m": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "f": {
+       "v": "low",
+       "key": 2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
      "aes": [
       4.32,
       4.17,
@@ -19480,7 +19525,7 @@
    ],
    "period_key": "2026-11-01_2026-11-30",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T18:28:03+08:00",
+   "fetched_at": "2026-12-15T19:21:05+08:00",
    "stale": false
   },
   {
@@ -25609,7 +25654,7 @@
    ],
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T18:28:04+08:00",
+   "fetched_at": "2026-12-15T19:21:06+08:00",
    "stale": false
   },
   {
@@ -29762,6 +29807,32 @@
      "apple": "jp/1542353773",
      "art": "Music114/v4/48/71/99/487199e3-64be-1a99-9dcb-6a44f7ef5055/COCX-30947-T00.jpg",
      "spotify": "3fbEsr4mfsFbKYOBU074Fy",
+     "bpm": 140,
+     "range": {
+      "low": 55,
+      "high": 67,
+      "m": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.94,
+      3.5,
+      3.61,
+      3.47,
+      3.58
+     ],
+     "tags": {
+      "genre": [
+       "Synth-pop"
+      ]
+     },
      "info": {
       "lyricist": [
        "小田佳奈子"
@@ -31486,6 +31557,19 @@
      "art": "Music128/v4/44/a7/09/44a709cc-9da4-363b-a22c-c6024a41219d/00602567987796.rgb.jpg",
      "spotify": "4CGNt8OnZ7dNwauAiPQ0jk",
      "bpm": 89,
+     "range": {
+      "low": 58,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
      "aes": [
       3.81,
       3.52,
@@ -32187,7 +32271,7 @@
    ],
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T18:28:05+08:00",
+   "fetched_at": "2026-12-15T19:21:08+08:00",
    "stale": false
   },
   {
@@ -35453,6 +35537,37 @@
      "apple": "jp/456036951",
      "art": "Music/68/44/f2/mzi.ypxrpnnx.jpg",
      "spotify": "3CNptmi6HPZj6lgglUafW7",
+     "bpm": 97,
+     "range": {
+      "low": 61,
+      "high": 81,
+      "m": {
+       "v": "vhigh",
+       "key": -3,
+       "oct": -12
+      },
+      "f": {
+       "v": "vhigh"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.28,
+      3.94,
+      4.02,
+      3.93,
+      3.91
+     ],
+     "tags": {
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
      "info": {
       "lyricist": [
        "wowaka"
@@ -36611,6 +36726,21 @@
      "art": "Music211/v4/ca/bd/1b/cabd1b6e-a99d-b8ea-28b3-76b1c640243f/4589686423939_cover.jpg",
      "spotify": "5SOtZK08IhXgSVE4JYvnRM",
      "bpm": 120,
+     "range": {
+      "low": 58,
+      "high": 75,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -3,
+       "oct": 0
+      },
+      "fit": "f"
+     },
      "aes": [
       3.74,
       3.39,
@@ -38353,7 +38483,7 @@
    ],
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T18:28:07+08:00",
+   "fetched_at": "2026-12-15T19:21:09+08:00",
    "stale": false
   },
   {
@@ -44774,7 +44904,7 @@
    ],
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T18:28:08+08:00",
+   "fetched_at": "2026-12-15T19:21:10+08:00",
    "stale": false
   },
   {
@@ -49640,6 +49770,17 @@
      "apple": "jp/1442261935",
      "art": "Music124/v4/06/6c/2a/066c2a1e-e400-1546-40f2-6743e686e7cd/00602557632248.rgb.jpg",
      "bpm": 104,
+     "range": {
+      "low": 45,
+      "high": 66,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low"
+      },
+      "fit": "m"
+     },
      "aes": [
       3.05,
       2.84,
@@ -50477,7 +50618,7 @@
    ],
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T18:28:09+08:00",
+   "fetched_at": "2026-12-15T19:21:12+08:00",
    "stale": false
   },
   {
@@ -54361,6 +54502,19 @@
      "art": "Music123/v4/6a/63/9b/6a639b03-d373-e1bd-aa35-10aa3404ef2e/06UMGIM11963.rgb.jpg",
      "spotify": "4M2ddj4XUsNX4dQqt4bAnV",
      "bpm": 69,
+     "range": {
+      "low": 55,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 2,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
      "aes": [
       4.23,
       4.04,
@@ -54492,6 +54646,21 @@
      "art": "Music211/v4/3a/37/1a/3a371a7e-33fe-85db-0616-0c57ef26fb42/13UAEIM06265.rgb.jpg",
      "spotify": "7FXj7Qg3YorUxdrzvrcY25",
      "bpm": 120,
+     "range": {
+      "low": 44,
+      "high": 60,
+      "m": {
+       "v": "low",
+       "key": 1,
+       "oct": 0
+      },
+      "f": {
+       "v": "low",
+       "key": 0,
+       "oct": 12
+      },
+      "fit": "m"
+     },
      "aes": [
       3.86,
       3.65,
@@ -54541,6 +54710,21 @@
      "apple": "us/193085066",
      "art": "Music115/v4/ee/49/ac/ee49accc-78bd-bcdb-1aff-c40c1ac3ccc4/074643959520.jpg",
      "bpm": 77,
+     "range": {
+      "low": 50,
+      "high": 68,
+      "m": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "f": {
+       "v": "low",
+       "key": 3,
+       "oct": 0
+      },
+      "fit": "m"
+     },
      "aes": [
       3.55,
       3.63,
@@ -55493,6 +55677,19 @@
      "art": "Music/d7/7b/65/mzi.otlvnmdx.jpg",
      "spotify": "24AIahNHzBxm9S12peXbnG",
      "bpm": 94,
+     "range": {
+      "low": 49,
+      "high": 63,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": -3,
+       "oct": 12
+      },
+      "fit": "m"
+     },
      "aes": [
       4.16,
       3.84,
@@ -55541,6 +55738,19 @@
      "art": "Music221/v4/8f/f0/36/8ff03679-d5d5-a438-0be0-ccb35232a22a/06PNDIM00543.rgb.jpg",
      "spotify": "0Q5bezA283GBpw4nqteDko",
      "bpm": 125,
+     "range": {
+      "low": 60,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
      "aes": [
       3.88,
       3.8,
@@ -55669,6 +55879,21 @@
      "art": "Music221/v4/c7/8c/76/c78c76fe-7df5-f37d-8246-4ce337ba0d94/12UMGIM26179.rgb.jpg",
      "spotify": "1XGmzt0PVuFgQYYnV2It7A",
      "bpm": 110,
+     "range": {
+      "low": 59,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
      "aes": [
       4.42,
       4.11,
@@ -55860,6 +56085,19 @@
      "art": "Music115/v4/69/87/ec/6987ec3c-858e-5f70-2c13-37ae23114346/15UMGIM02106.rgb.jpg",
      "spotify": "4AVheZ1qz3ZyrnojNIDjo2",
      "bpm": 106,
+     "range": {
+      "low": 48,
+      "high": 60,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 0,
+       "oct": 12
+      },
+      "fit": "m"
+     },
      "aes": [
       3.77,
       3.64,
@@ -56364,6 +56602,19 @@
      "art": "Music211/v4/51/73/28/5173280b-9b5e-c5e4-d3f8-a2612d044543/888880423368.jpg",
      "spotify": "3MjUtNVVq3C8Fn0MP3zhXa",
      "bpm": 93,
+     "range": {
+      "low": 53,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 4,
+       "oct": -12
+      },
+      "f": {
+       "v": "high"
+      },
+      "fit": "f"
+     },
      "aes": [
       4.55,
       4.4,
@@ -56870,6 +57121,19 @@
      "art": "Music113/v4/e1/ae/9f/e1ae9f45-3b9d-6053-0a29-94478a3b8210/06UMGIM10044.rgb.jpg",
      "spotify": "4JLftssaZA9VKwV5bLyaxQ",
      "bpm": 80,
+     "range": {
+      "low": 50,
+      "high": 64,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 3,
+       "oct": 0
+      },
+      "fit": "m"
+     },
      "aes": [
       3.99,
       3.75,
@@ -57040,7 +57304,7 @@
    ],
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T18:28:10+08:00",
+   "fetched_at": "2026-12-15T19:21:13+08:00",
    "stale": false
   },
   {
@@ -62959,7 +63223,7 @@
    ],
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
-   "fetched_at": "2026-12-15T18:28:12+08:00",
+   "fetched_at": "2026-12-15T19:21:14+08:00",
    "stale": false
   }
  ]

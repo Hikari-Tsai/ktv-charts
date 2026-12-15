@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "ktv",
  "site_url": "https://www.holiday.com.tw/",
- "checked_at": "2026-12-15T18:27:38+08:00",
+ "checked_at": "2026-12-15T19:20:46+08:00",
  "errors": [],
  "charts": [
   {
@@ -2027,7 +2027,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:27:09+08:00",
+   "fetched_at": "2026-12-15T19:20:19+08:00",
    "stale": false
   },
   {
@@ -3093,6 +3093,39 @@
      "apple": "tw/1761320048",
      "art": "Music221/v4/06/20/3d/06203d9e-1e56-aa67-de9f-b9117d7419d5/4710149711045_cover.jpg",
      "spotify": "3owjOfhRyHi08hDbNXKPui",
+     "bpm": 135,
+     "range": {
+      "low": 52,
+      "high": 65,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 1,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.86,
+      3.41,
+      3.68,
+      3.49,
+      3.51
+     ],
+     "tags": {
+      "genre": [
+       "Disco Polo"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
      "info": {
       "lyricist": [
        "蔡秉潤",
@@ -3913,7 +3946,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:27:13+08:00",
+   "fetched_at": "2026-12-15T19:20:22+08:00",
    "stale": false
   },
   {
@@ -5754,7 +5787,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:27:17+08:00",
+   "fetched_at": "2026-12-15T19:20:26+08:00",
    "stale": false
   },
   {
@@ -7779,7 +7812,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:27:21+08:00",
+   "fetched_at": "2026-12-15T19:20:30+08:00",
    "stale": false
   },
   {
@@ -9572,7 +9605,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:27:25+08:00",
+   "fetched_at": "2026-12-15T19:20:33+08:00",
    "stale": false
   },
   {
@@ -10243,6 +10276,39 @@
      "apple": "kr/1333037582",
      "art": "Music118/v4/04/3f/2b/043f2b40-dc0b-fc1f-1cc2-659f966924dc/edit_42526331_1331688920508_1_600x600.jpg",
      "spotify": "2be0imtEf5gBqkFcWyuoxv",
+     "bpm": 64,
+     "range": {
+      "low": 54,
+      "high": 68,
+      "m": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.18,
+      4.18,
+      4.26,
+      4.06,
+      4.27
+     ],
+     "tags": {
+      "genre": [
+       "Soul",
+       "RnB/Swing"
+      ],
+      "mood": [
+       "danceable"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
      "info": {
       "year": "2006",
       "released": "2006-09-28",
@@ -10947,6 +11013,39 @@
      "apple": "kr/854899007",
      "art": "Music2/v4/0d/d8/df/0dd8dfb0-8d01-4d05-0600-2ad177623b12/asset.jpg",
      "spotify": "2v7k1tT8j2j5Uk3v3Dx4QM",
+     "bpm": 128,
+     "range": {
+      "low": 56,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
+       "key": 1,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.42,
+      4.32,
+      4.34,
+      4.17,
+      4.31
+     ],
+     "tags": {
+      "genre": [
+       "RnB/Swing",
+       "Contemporary R&B"
+      ],
+      "mood": [
+       "danceable"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
      "info": {
       "year": "2011",
       "released": "2011-10-24",
@@ -11330,7 +11429,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:27:29+08:00",
+   "fetched_at": "2026-12-15T19:20:37+08:00",
    "stale": false
   },
   {
@@ -12209,7 +12308,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:27:31+08:00",
+   "fetched_at": "2026-12-15T19:20:39+08:00",
    "stale": false
   },
   {
@@ -14084,7 +14183,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:27:34+08:00",
+   "fetched_at": "2026-12-15T19:20:42+08:00",
    "stale": false
   },
   {
@@ -14989,6 +15088,25 @@
      "apple": "tw/6831647961",
      "art": "Music211/v4/10/04/90/1004906c-02f5-e999-f3c4-47dc250dcf7c/4715280062643.jpg",
      "spotify": "02pLYXsrqXcfGqxMPoO47P",
+     "bpm": 224,
+     "range": {
+      "low": 44,
+      "high": 71,
+      "m": {
+       "v": "wide"
+      },
+      "f": {
+       "v": "low"
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.92,
+      3.83,
+      3.6,
+      3.62,
+      3.66
+     ],
      "info": {
       "lyricist": [
        "蔡宜霖"
@@ -15821,7 +15939,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:27:38+08:00",
+   "fetched_at": "2026-12-15T19:20:46+08:00",
    "stale": false
   }
  ]

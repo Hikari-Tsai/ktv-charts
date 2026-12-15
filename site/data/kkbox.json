@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "streaming",
  "site_url": "https://kma.kkbox.com/charts/?terr=tw&lang=tc",
- "checked_at": "2026-12-15T18:28:39+08:00",
+ "checked_at": "2026-12-15T19:21:40+08:00",
  "errors": [],
  "charts": [
   {
@@ -3160,6 +3160,19 @@
      "apple": "tw/6844465769",
      "art": "Music211/v4/98/fc/d8/98fcd835-5eca-d94b-1fad-af8c241bfbdc/3000.jpg",
      "bpm": 138,
+     "range": {
+      "low": 53,
+      "high": 71,
+      "m": {
+       "v": "vhigh",
+       "key": 4,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
      "aes": [
       4.49,
       4.43,
@@ -3196,7 +3209,7 @@
    ],
    "period_key": "2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:28:13+08:00",
+   "fetched_at": "2026-12-15T19:21:16+08:00",
    "stale": false
   },
   {
@@ -5642,6 +5655,19 @@
      "apple": "tw/1884874215",
      "art": "Music211/v4/8f/5f/81/8f5f81f0-fa2f-c112-4394-6b903f8b44d9/4711711791977.jpg",
      "bpm": 84,
+     "range": {
+      "low": 57,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
      "aes": [
       4.34,
       4.33,
@@ -6357,7 +6383,7 @@
    ],
    "period_key": "2026-12-04_2026-12-10",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:28:16+08:00",
+   "fetched_at": "2026-12-15T19:21:18+08:00",
    "stale": false
   },
   {
@@ -9764,7 +9790,7 @@
    ],
    "period_key": "2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:28:18+08:00",
+   "fetched_at": "2026-12-15T19:21:20+08:00",
    "stale": false
   },
   {
@@ -12713,6 +12739,42 @@
      "apple": "tw/957649145",
      "art": "Music124/v4/4f/46/38/4f4638d4-7841-1f6d-7158-1740a0ff8876/1.jpg",
      "spotify": "23PdVV3govUH8CNUJRq8jL",
+     "bpm": 126,
+     "range": {
+      "low": 56,
+      "high": 69,
+      "m": {
+       "v": "high",
+       "key": 1,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.87,
+      3.82,
+      3.94,
+      3.71,
+      3.69
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
      "info": {
       "year": "2015",
       "released": "2015-01-23",
@@ -13117,7 +13179,7 @@
    ],
    "period_key": "2026-12-04_2026-12-10",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:28:20+08:00",
+   "fetched_at": "2026-12-15T19:21:22+08:00",
    "stale": false
   },
   {
@@ -15517,6 +15579,19 @@
      "apple": "us/6812477314",
      "art": "Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg",
      "bpm": 93,
+     "range": {
+      "low": 56,
+      "high": 76,
+      "m": {
+       "v": "vhigh",
+       "key": 1,
+       "oct": -12
+      },
+      "f": {
+       "v": "high"
+      },
+      "fit": "f"
+     },
      "aes": [
       4.6,
       4.4,
@@ -16078,6 +16153,19 @@
      "art": "Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg",
      "spotify": "2S6rUArYztXWqZrdEFnAGU",
      "bpm": 64,
+     "range": {
+      "low": 48,
+      "high": 51,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 0,
+       "oct": 12
+      },
+      "fit": "m"
+     },
      "aes": [
       3.4,
       3.18,
@@ -16184,6 +16272,17 @@
      "art": "Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg",
      "spotify": "7GtO6G2Iue3yfIYhx36JZn",
      "bpm": 107,
+     "range": {
+      "low": 56,
+      "high": 64,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "both"
+     },
      "aes": [
       3.56,
       3.36,
@@ -16301,7 +16400,7 @@
    ],
    "period_key": "2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:28:23+08:00",
+   "fetched_at": "2026-12-15T19:21:24+08:00",
    "stale": false
   },
   {
@@ -19566,7 +19665,7 @@
    ],
    "period_key": "2026-12-04_2026-12-10",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:28:24+08:00",
+   "fetched_at": "2026-12-15T19:21:26+08:00",
    "stale": false
   },
   {
@@ -22889,7 +22988,7 @@
    ],
    "period_key": "2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:28:26+08:00",
+   "fetched_at": "2026-12-15T19:21:28+08:00",
    "stale": false
   },
   {
@@ -26224,7 +26323,7 @@
    ],
    "period_key": "2026-12-04_2026-12-10",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:28:28+08:00",
+   "fetched_at": "2026-12-15T19:21:30+08:00",
    "stale": false
   },
   {
@@ -29325,7 +29424,7 @@
    ],
    "period_key": "2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:28:31+08:00",
+   "fetched_at": "2026-12-15T19:21:32+08:00",
    "stale": false
   },
   {
@@ -32404,7 +32503,7 @@
    ],
    "period_key": "2026-12-04_2026-12-10",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:28:33+08:00",
+   "fetched_at": "2026-12-15T19:21:34+08:00",
    "stale": false
   },
   {
@@ -35469,7 +35568,7 @@
    ],
    "period_key": "2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:28:34+08:00",
+   "fetched_at": "2026-12-15T19:21:36+08:00",
    "stale": false
   },
   {
@@ -38495,7 +38594,7 @@
    ],
    "period_key": "2026-12-04_2026-12-10",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:28:37+08:00",
+   "fetched_at": "2026-12-15T19:21:38+08:00",
    "stale": false
   },
   {
@@ -39374,6 +39473,37 @@
      "apple": "tw/6839103265",
      "art": "Music211/v4/7f/a4/8b/7fa48b7f-a005-cb60-ef39-0b40c24db3b1/4712862000918.jpg",
      "spotify": "5QHSpVeeJDYyXaUgsk5Ofv",
+     "bpm": 88,
+     "range": {
+      "low": 50,
+      "high": 62,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": -2,
+       "oct": 12
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.88,
+      3.65,
+      3.85,
+      3.67,
+      3.57
+     ],
+     "tags": {
+      "genre": [
+       "Boom Bap",
+       "Jazzy Hip-Hop"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-12-01",
@@ -40710,6 +40840,17 @@
      "apple": "tw/6834882016",
      "art": "Music211/v4/5c/7d/42/5c7d42f4-c5a2-fc53-283c-e2791db4cb4a/4896043615440.jpg",
      "bpm": 66,
+     "range": {
+      "low": 53,
+      "high": 65,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "both"
+     },
      "aes": [
       4.51,
       4.31,
@@ -40877,6 +41018,36 @@
      "apple": "tw/6832878559",
      "art": "Music221/v4/0c/d5/35/0cd535da-7da1-5cdf-e53f-224ef8dc69b1/4710149728265_cover.jpg",
      "spotify": "0zZSlAshdpVI71ZeeQsQUF",
+     "bpm": 63,
+     "range": {
+      "low": 45,
+      "high": 57,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 0,
+       "oct": 12
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.61,
+      3.38,
+      3.55,
+      3.44,
+      3.41
+     ],
+     "tags": {
+      "genre": [
+       "Trap",
+       "Cloud Rap"
+      ],
+      "mood": [
+       "danceable"
+      ]
+     },
      "info": {
       "year": "2026",
       "released": "2026-11-19",
@@ -41131,6 +41302,19 @@
      "apple": "tw/6837218073",
      "art": "Music211/v4/a7/ca/7e/a7ca7ed6-6aaf-c864-d44e-93d797c6becf/26UM1IM47798.rgb.jpg",
      "bpm": 121,
+     "range": {
+      "low": 50,
+      "high": 62,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": -2,
+       "oct": 12
+      },
+      "fit": "m"
+     },
      "aes": [
       3.98,
       3.91,
@@ -41240,6 +41424,17 @@
      "apple": "tw/6838642004",
      "art": "Music211/v4/50/a6/a0/50a6a02d-38bd-7a40-01c4-cb28758ee0a4/4711280337491.jpg",
      "bpm": 99,
+     "range": {
+      "low": 57,
+      "high": 62,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "both"
+     },
      "aes": [
       4.18,
       3.99,
@@ -41330,7 +41525,7 @@
    ],
    "period_key": "2026-12-04_2026-12-10",
    "rank_change": "site",
-   "fetched_at": "2026-12-15T18:28:39+08:00",
+   "fetched_at": "2026-12-15T19:21:40+08:00",
    "stale": false
   }
  ]
