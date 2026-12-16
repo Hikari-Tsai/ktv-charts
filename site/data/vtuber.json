@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "cover",
  "site_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
- "checked_at": "2026-12-16T07:15:34+08:00",
+ "checked_at": "2026-12-16T11:53:42+08:00",
  "errors": [],
  "charts": [
   {
@@ -20,7 +20,7 @@
    },
    "period": "2026/12/16",
    "source_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
-   "videos": 1076,
+   "videos": 1089,
    "rows": [
     {
      "rank": 1,
@@ -4814,6 +4814,105 @@
     },
     {
      "rank": 44,
+     "title": "「僕は...」",
+     "artist": "あたらよ",
+     "covers": 6,
+     "cover_video": "Y4ELQY0-36A",
+     "performers": [
+      [
+       "語風薯薯撿到貓 Kazeimo",
+       "Y4ELQY0-36A"
+      ],
+      [
+       "SETSU 褻君せつ",
+       "bRWynyC44kI"
+      ],
+      [
+       "橙Yuzumi",
+       "ME7ZnBiqNsQ"
+      ],
+      [
+       "心 cocor0",
+       "m21ZGrJBYGs"
+      ],
+      [
+       "Coxib 可希",
+       "CV6ixqjPXx0"
+      ]
+     ],
+     "last_rank": 131,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1720898327",
+     "art": "Music126/v4/69/c8/cd/69c8cdb2-06e8-ddec-5189-25ca7b8fbcda/ANTCD-A0000012214.jpg",
+     "spotify": "5uJOkhUYFa6kkDrlEmZk3D",
+     "bpm": 170,
+     "range": {
+      "low": 62,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.46,
+      4.28,
+      4.34,
+      4.24,
+      4.22
+     ],
+     "tags": {
+      "mood": [
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "electricguitar"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "ひとみ"
+      ],
+      "composer": [
+       "ひとみ"
+      ],
+      "arranger": [
+       "源田爽馬",
+       "まーしー"
+      ],
+      "mix": [
+       "村上宣之"
+      ],
+      "recording": [
+       "村上宣之"
+      ],
+      "year": "2024",
+      "released": "2024-01-08",
+      "label": "A.S.A.B / Atarayo Records",
+      "album": "「僕は...」 - Single",
+      "isrc": "JPB602400040",
+      "copyright": "℗ 2024 A.S.A.B / Atarayo Records",
+      "mb": "513e3848-9d1f-4615-8c09-8f209b145bed",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 44,
      "title": "Bunny Girl",
      "artist": "AKASAKI",
      "covers": 6,
@@ -5634,7 +5733,7 @@
     {
      "rank": 44,
      "title": "ちゅ、多様性。",
-     "artist": "",
+     "artist": "ano",
      "covers": 6,
      "cover_video": "TAZ_JyKtkDE",
      "performers": [
@@ -5663,8 +5762,65 @@
        "9Aazlq7kViU"
       ]
      ],
-     "last_rank": 44,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/1887736833",
+     "art": "Music221/v4/19/e0/92/19e09201-fb61-eacb-bb50-faa0e5dcb46b/TFDS-00841WW.jpg",
+     "spotify": "2CaLEXeL3e1Op8JoaWYZcJ",
+     "bpm": 153,
+     "range": {
+      "low": 59,
+      "high": 66,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "both"
+     },
+     "aes": [
+      3.9,
+      3.52,
+      3.71,
+      3.61,
+      3.73
+     ],
+     "tags": {
+      "genre": [
+       "Math Rock"
+      ],
+      "mood": [
+       "danceable",
+       "happy",
+       "energetic"
+      ],
+      "instrument": [
+       "bass",
+       "drums",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "ano",
+       "真部脩一"
+      ],
+      "composer": [
+       "真部脩一"
+      ],
+      "year": "2022",
+      "released": "2022-11-23",
+      "label": "TOY'S FACTORY",
+      "album": "ちゅ、多様性。 - Single",
+      "copyright": "℗ 2022 TOY'S FACTORY",
+      "mb": "c3d0d2e0-69fa-4b26-8ffb-c1c168e89cbe",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
      "rank": 44,
@@ -5951,7 +6107,173 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
+     "title": "アイデンティティ",
+     "artist": "Kanaria",
+     "covers": 5,
+     "cover_video": "J2OvybkU5mc",
+     "performers": [
+      [
+       "白虎上尾瀬",
+       "J2OvybkU5mc"
+      ],
+      [
+       "南珂Nank",
+       "jlyLJn451vA"
+      ],
+      [
+       "Miu 咪嗚ミウ",
+       "N0fgaQcz6V4"
+      ],
+      [
+       "Usagi 汐海黑兔",
+       "GwmtpPjB6Ws"
+      ],
+      [
+       "NAGi",
+       "slGugwk1qwg"
+      ]
+     ],
+     "last_rank": 90,
+     "is_new": false,
+     "genre": "Pop",
+     "apple": "jp/1604539599",
+     "art": "Music126/v4/bc/cb/b7/bccbb7c6-00ff-ab9a-caaf-36664bf90ccd/4511820-95469.jpg",
+     "spotify": "4X3L6G6KDs0jBKvfTkmKmi",
+     "bpm": 147,
+     "range": {
+      "low": 57,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.09,
+      3.75,
+      3.73,
+      3.84,
+      3.8
+     ],
+     "tags": {
+      "genre": [
+       "Synth-pop",
+       "Chiptune"
+      ],
+      "mood": [
+       "danceable",
+       "party",
+       "happy"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "Kanaria"
+      ],
+      "composer": [
+       "Kanaria"
+      ],
+      "year": "2022",
+      "released": "2022-01-14",
+      "label": "Kanaria / CFM inc",
+      "album": "アイデンティティ - Single",
+      "isrc": "JPE562200019",
+      "copyright": "℗ 2022 Kanaria / CFM inc.",
+      "mb": "1e37f04e-0c57-4010-aa19-0c8ccbae27c9",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 58,
+     "title": "老公天下第一",
+     "artist": "葉洛洛",
+     "covers": 5,
+     "cover_video": "X3LUla9RIMg",
+     "performers": [
+      [
+       "珮蕾Pele",
+       "X3LUla9RIMg"
+      ],
+      [
+       "天櫻咲樂さくら",
+       "f67mq_6ExRw"
+      ],
+      [
+       "名雪薇薇·ヴィヴィch",
+       "wCPopKhR8aA"
+      ],
+      [
+       "洛可洛斯特Loco Lost",
+       "jk0JFZ6DApY"
+      ],
+      [
+       "Aoi Hinamori",
+       "PE7Wxr0ekLg"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "華語流行樂",
+     "apple": "tw/1594570222",
+     "art": "Music126/v4/69/ec/b6/69ecb6f2-144b-522f-92b9-2f51221a6060/4894859258134.jpg",
+     "spotify": "6480tuR7v8CJKjhzrC5XWw",
+     "bpm": 112,
+     "range": {
+      "low": 52,
+      "high": 63,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 1,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.34,
+      2.9,
+      3.02,
+      3.08,
+      2.78
+     ],
+     "tags": {
+      "genre": [
+       "Experimental"
+      ],
+      "mood": [
+       "danceable",
+       "happy"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "year": "2018",
+      "released": "2018-03-16",
+      "label": "四川动听音乐",
+      "album": "老公天下第一 - Single",
+      "copyright": "℗ 2021 四川动听音乐",
+      "src": [
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 58,
      "title": "エンヴィーベイビー",
      "artist": "Kanaria",
      "covers": 5,
@@ -6036,9 +6358,9 @@
      }
     },
     {
-     "rank": 57,
-     "title": "七彩的微風",
-     "artist": "",
+     "rank": 58,
+     "title": "Legend of Mermaid",
+     "artist": "中田あすみ、寺門仁美、浅野まゆみ",
      "covers": 5,
      "cover_video": "xTGNYZ9icJQ",
      "performers": [
@@ -6063,11 +6385,69 @@
        "qfqZfFJ7y2o"
       ]
      ],
-     "last_rank": 57,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "アニメ",
+     "apple": "jp/1360211465",
+     "art": "Music124/v4/f4/5b/35/f45b355a-c066-dcfd-b08c-c8645cf1939d/PCCG_00608.jpg",
+     "spotify": "2hddqXNl0LDj2qNdVkpSTM",
+     "bpm": 135,
+     "range": {
+      "low": 62,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.17,
+      3.78,
+      3.83,
+      3.83,
+      3.76
+     ],
+     "tags": {
+      "mood": [
+       "party"
+      ],
+      "instrument": [
+       "electricguitar"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "三井ゆきこ"
+      ],
+      "composer": [
+       "林浩司"
+      ],
+      "arranger": [
+       "林浩司"
+      ],
+      "year": "2003",
+      "released": "2003-04-16",
+      "label": "Pony Canyon Inc",
+      "album": "太陽の楽園~Promised Land~ (ぴちぴちピッチオープニングテーマ) - Single",
+      "isrc": "JPPC00300138",
+      "copyright": "℗ Pony Canyon Inc.",
+      "mb": "2f5bbde9-f052-4989-836f-82bd28c6afa5",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "-ERROR",
      "artist": "niki",
      "covers": 5,
@@ -6151,7 +6531,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "チェリーポップ",
      "artist": "DECO*27",
      "covers": 5,
@@ -6239,7 +6619,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "革命道中",
      "artist": "Aina The End",
      "covers": 5,
@@ -6317,7 +6697,94 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
+     "title": "モエチャッカファイア",
+     "artist": "弌誠",
+     "covers": 5,
+     "cover_video": "EP9IJxkFlY0",
+     "performers": [
+      [
+       "赫金 Hülgen",
+       "EP9IJxkFlY0"
+      ],
+      [
+       "迷夜夜",
+       "IRIO2bWta7E"
+      ],
+      [
+       "希洛萊昂 Shiro Leon",
+       "D1haG3OJuxk"
+      ],
+      [
+       "FuscA 法斯卡",
+       "9_VSXXHjchE"
+      ],
+      [
+       "潮汐春実 Harumi",
+       "Yg2Eoq1N2Cs"
+      ]
+     ],
+     "last_rank": 90,
+     "is_new": false,
+     "genre": "Rock",
+     "apple": "jp/1755481328",
+     "art": "Music211/v4/e1/93/6e/e1936efd-cfd4-e1d0-f2e1-27fc0b78d0f2/4988021041973.png",
+     "spotify": "43CMcyGeImlZjy1oN0NVNG",
+     "bpm": 163,
+     "range": {
+      "low": 42,
+      "high": 59,
+      "m": {
+       "v": "low",
+       "key": 3,
+       "oct": 0
+      },
+      "f": {
+       "v": "low",
+       "key": 0,
+       "oct": 12
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.92,
+      3.51,
+      3.57,
+      3.63,
+      3.65
+     ],
+     "tags": {
+      "mood": [
+       "party",
+       "danceable"
+      ],
+      "instrument": [
+       "synthesizer",
+       "guitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "弌誠"
+      ],
+      "composer": [
+       "弌誠"
+      ],
+      "year": "2024",
+      "released": "2024-07-19",
+      "label": "issey",
+      "album": "モエチャッカファイア - Single",
+      "isrc": "JPVP02409701",
+      "copyright": "℗ 2024 issey",
+      "mb": "98891be1-4d96-43ab-90f7-a76e4e258c47",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 58,
      "title": "ロミオとシンデレラ",
      "artist": "doriko",
      "covers": 5,
@@ -6398,7 +6865,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "ただ君に晴れ",
      "artist": "ヨルシカ",
      "covers": 5,
@@ -6489,7 +6956,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "プロポーズ",
      "artist": "内緒のピアス",
      "covers": 5,
@@ -6574,7 +7041,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "人間不值得",
      "artist": "黃詩扶",
      "covers": 5,
@@ -6668,7 +7135,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "Say So",
      "artist": "Doja Cat",
      "covers": 5,
@@ -6760,7 +7227,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "灰色と青",
      "artist": "米津玄師 & 菅田 将暉",
      "covers": 5,
@@ -6861,7 +7328,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "求救訊號",
      "artist": "VH (Vast & Hazy)",
      "covers": 5,
@@ -6932,7 +7399,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "真夜中のドア〜stay",
      "artist": "松原みき",
      "covers": 5,
@@ -7019,7 +7486,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "レクイエム",
      "artist": "Kanaria",
      "covers": 5,
@@ -7102,7 +7569,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "愛言葉",
      "artist": "Deco*27",
      "covers": 5,
@@ -7191,7 +7658,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "ワールドイズマイン",
      "artist": "ryo (supercell), かぐや(cv.夏吉ゆうこ), 超かぐや姫! & 月見ヤチヨ(cv.早見沙織)",
      "covers": 5,
@@ -7277,7 +7744,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "誇り高きアイドル",
      "artist": "HoneyWorks",
      "covers": 5,
@@ -7355,7 +7822,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "ソラゴト",
      "artist": "明透",
      "covers": 5,
@@ -7430,7 +7897,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "旦那様とのラブラブ・ラブソング",
      "artist": "フェンリース(CV:釘宮理恵)",
      "covers": 5,
@@ -7514,7 +7981,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "大喜",
      "artist": "泠鳶yousa & 音闕詩聽",
      "covers": 5,
@@ -7598,7 +8065,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "シネマ",
      "artist": "Ayase",
      "covers": 5,
@@ -7691,7 +8158,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "六等星の夜",
      "artist": "Aimer",
      "covers": 5,
@@ -7779,7 +8246,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "ラヴィ",
      "artist": "すりぃ",
      "covers": 5,
@@ -7869,7 +8336,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "深海少女",
      "artist": "ゆうゆ",
      "covers": 5,
@@ -7951,7 +8418,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "I beg you",
      "artist": "Aimer",
      "covers": 5,
@@ -8037,7 +8504,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "Lemon",
      "artist": "米津玄師",
      "covers": 5,
@@ -8138,7 +8605,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "萬千花蕊慈母悲哀",
      "artist": "珂拉琪",
      "covers": 5,
@@ -8229,7 +8696,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "Cupid",
      "artist": "FIFTY FIFTY",
      "covers": 5,
@@ -8311,7 +8778,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "GODS",
      "artist": "League of Legends Music & NewJeans",
      "covers": 5,
@@ -8394,7 +8861,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "すずめ",
      "artist": "RADWIMPS",
      "covers": 5,
@@ -8477,7 +8944,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "魔法少女とチョコレゐト",
      "artist": "ピノキオピー",
      "covers": 5,
@@ -8561,7 +9028,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "ド屑",
      "artist": "なきそ",
      "covers": 5,
@@ -8647,7 +9114,7 @@
      }
     },
     {
-     "rank": 57,
+     "rank": 58,
      "title": "再会",
      "artist": "LiSA & Uru",
      "covers": 5,
@@ -8736,7 +9203,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "夢と葉桜",
      "artist": "",
      "covers": 4,
@@ -8763,7 +9230,7 @@
      "is_new": false
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "蜜月アン・ドゥ・トロワ",
      "artist": "DATEKEN feat. 下田麻美",
      "covers": 4,
@@ -8832,7 +9299,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "星降る海",
      "artist": "Aqu3ra, 超かぐや姫! & 月見ヤチヨ(cv.早見沙織)",
      "covers": 4,
@@ -8920,7 +9387,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "TEST ME",
      "artist": "ちゃんみな",
      "covers": 4,
@@ -9011,7 +9478,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "新時代",
      "artist": "Ado",
      "covers": 4,
@@ -9097,7 +9564,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "リードコントロール",
      "artist": "なるみや",
      "covers": 4,
@@ -9182,7 +9649,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "想和你看五月的晚霞",
      "artist": "陳華",
      "covers": 4,
@@ -9273,7 +9740,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "おもかげ",
      "artist": "milet, Aimer & 幾田りら",
      "covers": 4,
@@ -9361,7 +9828,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "心予報",
      "artist": "Eve",
      "covers": 4,
@@ -9455,7 +9922,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "キャットラビング",
      "artist": "香椎モイミ",
      "covers": 4,
@@ -9535,90 +10002,7 @@
      }
     },
     {
-     "rank": 90,
-     "title": "モエチャッカファイア",
-     "artist": "弌誠",
-     "covers": 4,
-     "cover_video": "EP9IJxkFlY0",
-     "performers": [
-      [
-       "赫金 Hülgen",
-       "EP9IJxkFlY0"
-      ],
-      [
-       "希洛萊昂 Shiro Leon",
-       "D1haG3OJuxk"
-      ],
-      [
-       "FuscA 法斯卡",
-       "9_VSXXHjchE"
-      ],
-      [
-       "潮汐春実 Harumi",
-       "Yg2Eoq1N2Cs"
-      ]
-     ],
-     "last_rank": 90,
-     "is_new": false,
-     "genre": "Rock",
-     "apple": "jp/1755481328",
-     "art": "Music211/v4/e1/93/6e/e1936efd-cfd4-e1d0-f2e1-27fc0b78d0f2/4988021041973.png",
-     "spotify": "43CMcyGeImlZjy1oN0NVNG",
-     "bpm": 163,
-     "range": {
-      "low": 42,
-      "high": 59,
-      "m": {
-       "v": "low",
-       "key": 3,
-       "oct": 0
-      },
-      "f": {
-       "v": "low",
-       "key": 0,
-       "oct": 12
-      },
-      "fit": "m"
-     },
-     "aes": [
-      3.92,
-      3.51,
-      3.57,
-      3.63,
-      3.65
-     ],
-     "tags": {
-      "mood": [
-       "party",
-       "danceable"
-      ],
-      "instrument": [
-       "synthesizer",
-       "guitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "弌誠"
-      ],
-      "composer": [
-       "弌誠"
-      ],
-      "year": "2024",
-      "released": "2024-07-19",
-      "label": "issey",
-      "album": "モエチャッカファイア - Single",
-      "isrc": "JPVP02409701",
-      "copyright": "℗ 2024 issey",
-      "mb": "98891be1-4d96-43ab-90f7-a76e4e258c47",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 90,
+     "rank": 94,
      "title": "Departures",
      "artist": "EGOIST",
      "covers": 4,
@@ -9705,7 +10089,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "Mela!",
      "artist": "緑黃色社會",
      "covers": 4,
@@ -9805,7 +10189,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "点描の唄",
      "artist": "Mrs. GREEN APPLE",
      "covers": 4,
@@ -9891,7 +10275,98 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
+     "title": "Teeth",
+     "artist": "5 Seconds of Summer",
+     "covers": 4,
+     "cover_video": "Bka2Vp6N4lY",
+     "performers": [
+      [
+       "千眠Somi",
+       "Bka2Vp6N4lY"
+      ],
+      [
+       "天上被子 Tenjou Hiko",
+       "V5PADdYuq10"
+      ],
+      [
+       "煌Kirali",
+       "Cic0Eq9BjQg"
+      ]
+     ],
+     "last_rank": 131,
+     "is_new": false,
+     "genre": "Pop",
+     "apple": "tw/1474712488",
+     "art": "Music115/v4/c2/48/e7/c248e777-751b-e385-fe9d-a02bac5fe6eb/19UMGIM68919.rgb.jpg",
+     "spotify": "3NxWJWftvkstyxvb1pZlFo",
+     "bpm": 139,
+     "range": {
+      "low": 61,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.37,
+      4.27,
+      4.33,
+      4.12,
+      4.21
+     ],
+     "tags": {
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "Louis Bell",
+       "Gillian Gilbert",
+       "Luke Hemmings",
+       "Peter Hook",
+       "Ashton Irwin",
+       "Stephen Morris"
+      ],
+      "composer": [
+       "Louis Bell",
+       "Gillian Gilbert",
+       "Luke Hemmings",
+       "Peter Hook",
+       "Ashton Irwin",
+       "Stephen Morris"
+      ],
+      "producer": [
+       "Louis Bell",
+       "Andrew Watt"
+      ],
+      "year": "2019",
+      "released": "2019-08-21",
+      "label": "Interscope Records",
+      "album": "13 Reasons Why (Season 3)",
+      "isrc": "USUG11902528",
+      "copyright": "This Compilation ℗ 2019 Interscope Records",
+      "mb": "3a90cd8c-1e01-4e89-bae1-7b51d47b5916",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 94,
      "title": "赤伶",
      "artist": "HITA",
      "covers": 4,
@@ -9967,7 +10442,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "ダーリン",
      "artist": "須田景凪",
      "covers": 4,
@@ -10056,7 +10531,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "晴る",
      "artist": "ヨルシカ",
      "covers": 4,
@@ -10143,9 +10618,9 @@
      }
     },
     {
-     "rank": 90,
-     "title": "月陽-ツキアカリ-",
-     "artist": "",
+     "rank": 94,
+     "title": "月陽",
+     "artist": "みきとP",
      "covers": 4,
      "cover_video": "Z9or9dmkGwk",
      "performers": [
@@ -10166,11 +10641,63 @@
        "xwR9ToM_Mrw"
       ]
      ],
-     "last_rank": 90,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "アニメ",
+     "apple": "jp/980590298",
+     "art": "Music5/v4/0e/2b/b8/0e2bb8b7-53de-71a3-8a6d-6d6928094b45/QWCE_00333_itunes.png",
+     "spotify": "7i2n43fNPdMkQUA8F9Dmls",
+     "bpm": 216,
+     "range": {
+      "low": 60,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.11,
+      3.82,
+      3.95,
+      3.76,
+      3.77
+     ],
+     "tags": {
+      "mood": [
+       "danceable",
+       "aggressive",
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "guitar",
+       "synthesizer"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "year": "2014",
+      "released": "2014-03-05",
+      "label": "EXIT TUNES",
+      "album": "EXIT TUNES PRESENTS GUMical from Megpoid",
+      "copyright": "℗ 2014 EXIT TUNES",
+      "mb": "4c07b9a7-683a-4f87-b0c7-b58337abbf72",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "Ref:rain",
      "artist": "Aimer",
      "covers": 4,
@@ -10248,7 +10775,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "ラビットホール",
      "artist": "DECO*27",
      "covers": 4,
@@ -10331,7 +10858,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "LAST STARDUST",
      "artist": "Aimer",
      "covers": 4,
@@ -10413,7 +10940,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "ずうっといっしょ!",
      "artist": "キタニタツヤ",
      "covers": 4,
@@ -10503,7 +11030,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "好想愛這個世界啊",
      "artist": "華晨宇",
      "covers": 4,
@@ -10576,7 +11103,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "KiLLKiSS",
      "artist": "Ave Mujica",
      "covers": 4,
@@ -10662,7 +11189,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "Ready Steady",
      "artist": "Giga",
      "covers": 4,
@@ -10744,91 +11271,7 @@
      }
     },
     {
-     "rank": 90,
-     "title": "アイデンティティ",
-     "artist": "Kanaria",
-     "covers": 4,
-     "cover_video": "jlyLJn451vA",
-     "performers": [
-      [
-       "南珂Nank",
-       "jlyLJn451vA"
-      ],
-      [
-       "Miu 咪嗚ミウ",
-       "N0fgaQcz6V4"
-      ],
-      [
-       "Usagi 汐海黑兔",
-       "GwmtpPjB6Ws"
-      ],
-      [
-       "NAGi",
-       "slGugwk1qwg"
-      ]
-     ],
-     "last_rank": 90,
-     "is_new": false,
-     "genre": "Pop",
-     "apple": "jp/1604539599",
-     "art": "Music126/v4/bc/cb/b7/bccbb7c6-00ff-ab9a-caaf-36664bf90ccd/4511820-95469.jpg",
-     "spotify": "4X3L6G6KDs0jBKvfTkmKmi",
-     "bpm": 147,
-     "range": {
-      "low": 57,
-      "high": 74,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -2,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.09,
-      3.75,
-      3.73,
-      3.84,
-      3.8
-     ],
-     "tags": {
-      "genre": [
-       "Synth-pop",
-       "Chiptune"
-      ],
-      "mood": [
-       "danceable",
-       "party",
-       "happy"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "Kanaria"
-      ],
-      "composer": [
-       "Kanaria"
-      ],
-      "year": "2022",
-      "released": "2022-01-14",
-      "label": "Kanaria / CFM inc",
-      "album": "アイデンティティ - Single",
-      "isrc": "JPE562200019",
-      "copyright": "℗ 2022 Kanaria / CFM inc.",
-      "mb": "1e37f04e-0c57-4010-aa19-0c8ccbae27c9",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 90,
+     "rank": 94,
      "title": "平行線",
      "artist": "Eve × suis from ヨルシカ",
      "covers": 4,
@@ -10921,7 +11364,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "花になって",
      "artist": "緑黄色社会",
      "covers": 4,
@@ -11015,7 +11458,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "メリーゴーランド",
      "artist": "優里",
      "covers": 4,
@@ -11101,7 +11544,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "Rewrite the Stars",
      "artist": "Zac Efron & Zendaya",
      "covers": 4,
@@ -11194,7 +11637,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "ベテルギウス",
      "artist": "優里",
      "covers": 4,
@@ -11278,7 +11721,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "星座になれたら",
      "artist": "結束バンド",
      "covers": 4,
@@ -11363,7 +11806,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "黑暗的巴洛克",
      "artist": "",
      "covers": 4,
@@ -11390,7 +11833,7 @@
      "is_new": false
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "小さな恋のうた",
      "artist": "MONGOL800",
      "covers": 4,
@@ -11476,7 +11919,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "光るなら",
      "artist": "Goose house",
      "covers": 4,
@@ -11561,7 +12004,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "Snow halation",
      "artist": "μ's",
      "covers": 4,
@@ -11634,7 +12077,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "ぎゅっと。",
      "artist": "もさを。",
      "covers": 4,
@@ -11710,34 +12153,7 @@
      }
     },
     {
-     "rank": 90,
-     "title": "老公天下第一",
-     "artist": "",
-     "covers": 4,
-     "cover_video": "f67mq_6ExRw",
-     "performers": [
-      [
-       "天櫻咲樂さくら",
-       "f67mq_6ExRw"
-      ],
-      [
-       "名雪薇薇·ヴィヴィch",
-       "wCPopKhR8aA"
-      ],
-      [
-       "洛可洛斯特Loco Lost",
-       "jk0JFZ6DApY"
-      ],
-      [
-       "Aoi Hinamori",
-       "PE7Wxr0ekLg"
-      ]
-     ],
-     "last_rank": 90,
-     "is_new": false
-    },
-    {
-     "rank": 90,
+     "rank": 94,
      "title": "fiction模樣",
      "artist": "計畫通行",
      "covers": 4,
@@ -11765,7 +12181,7 @@
      "spotify": "414ppeE0FCSLhRLofqsO3d"
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "デーモンロード",
      "artist": "Kanaria",
      "covers": 4,
@@ -11845,7 +12261,7 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 94,
      "title": "ロキ",
      "artist": "みきとP",
      "covers": 4,
@@ -11922,7 +12338,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "Avid",
      "artist": "SawanoHiroyuki[nZk]",
      "covers": 3,
@@ -12004,7 +12420,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "怪獣の花唄",
      "artist": "Vaundy",
      "covers": 3,
@@ -12093,7 +12509,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "虎視眈々",
      "artist": "梅とら",
      "covers": 3,
@@ -12169,7 +12585,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "MORE",
      "artist": "K/DA, Madison Beer & i-dle",
      "covers": 3,
@@ -12244,7 +12660,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "百花繚乱",
      "artist": "幾田りら",
      "covers": 3,
@@ -12325,7 +12741,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "セレナーデ",
      "artist": "なとり",
      "covers": 3,
@@ -12406,7 +12822,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "ただ声一つ",
      "artist": "ロクデナシ",
      "covers": 3,
@@ -12490,7 +12906,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "星の消えた夜に",
      "artist": "Aimer",
      "covers": 3,
@@ -12568,7 +12984,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "The Story of Us",
      "artist": "milet",
      "covers": 3,
@@ -12648,7 +13064,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "少女A",
      "artist": "椎名もた",
      "covers": 3,
@@ -12725,7 +13141,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "跳樓機",
      "artist": "LBI利比",
      "covers": 3,
@@ -12794,7 +13210,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "小夜子",
      "artist": "みきとP",
      "covers": 3,
@@ -12878,7 +13294,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "ブレーメン",
      "artist": "ヨルシカ",
      "covers": 3,
@@ -12949,7 +13365,163 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
+     "title": "夏祭り",
+     "artist": "Whiteberry",
+     "covers": 3,
+     "cover_video": "Dw4eix1mdmU",
+     "performers": [
+      [
+       "賽菲爾Sapphire",
+       "Dw4eix1mdmU"
+      ],
+      [
+       "ᴍɪʀᴀ",
+       "YX95IVo151A"
+      ],
+      [
+       "Neko Matsuri 貓祭",
+       "jFbe9sx6R80"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/1536722730",
+     "art": "Music124/v4/4a/65/c6/4a65c6ef-28b7-fb93-93dc-8b6c764786ed/jacket_MHCL01398B00Z_550.jpg",
+     "spotify": "6rDJe5gVgAunlkaSY1vnAF",
+     "bpm": 141,
+     "range": {
+      "low": 59,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.23,
+      4.05,
+      4.17,
+      3.99,
+      3.97
+     ],
+     "tags": {
+      "mood": [
+       "danceable",
+       "energetic"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "破矢ジンタ"
+      ],
+      "composer": [
+       "破矢ジンタ"
+      ],
+      "arranger": [
+       "坂井紀雄"
+      ],
+      "year": "1990",
+      "released": "1990-08-29",
+      "label": "Sony Music Entertainment (Japan) Inc",
+      "album": "GOLDEN☆BEST  Whiteberry",
+      "isrc": "JPSR00004043",
+      "copyright": "℗ 2008 Sony Music Entertainment (Japan) Inc.",
+      "mb": "b685ffc2-e6dd-4ace-976c-da61fc2d6a03",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 133,
+     "title": "letter song",
+     "artist": "doriko feat.初音ミク",
+     "covers": 3,
+     "cover_video": "hKKpM_9eX5s",
+     "performers": [
+      [
+       "小小ミニ",
+       "hKKpM_9eX5s"
+      ],
+      [
+       "Tatari 塔塔栗",
+       "9V678yI4wfA"
+      ],
+      [
+       "瓦西瓦瓦 Vaswawa",
+       "j5x3ogafVFs"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/1148047019",
+     "art": "Music124/v4/c3/a8/a4/c3a8a4c2-c517-7b29-fb2e-78c4a81c6f89/JBCZ-9033.jpg",
+     "bpm": 123,
+     "range": {
+      "low": 60,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.11,
+      4.0,
+      4.16,
+      4.04,
+      3.77
+     ],
+     "tags": {
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "doriko"
+      ],
+      "composer": [
+       "doriko"
+      ],
+      "year": "2009",
+      "released": "2009-03-25",
+      "label": "Being,INC",
+      "album": "doriko BEST 2008-2016 (feat. Hatsune Miku)",
+      "copyright": "℗ Being,INC.",
+      "mb": "f35dd568-71b8-4ebb-86ba-43cb4e3f54cd",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 133,
      "title": "心拍数#0822",
      "artist": "蝶々P",
      "covers": 3,
@@ -13027,7 +13599,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "クリームソーダとシャンデリア",
      "artist": "Mei & Henrii",
      "covers": 3,
@@ -13103,7 +13675,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "怪獣",
      "artist": "サカナクション",
      "covers": 3,
@@ -13181,7 +13753,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "夏霞",
      "artist": "あたらよ",
      "covers": 3,
@@ -13265,7 +13837,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "青のすみか",
      "artist": "キタニタツヤ",
      "covers": 3,
@@ -13353,7 +13925,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "泥中に咲く",
      "artist": "ウォルピスカーター",
      "covers": 3,
@@ -13435,7 +14007,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "あの夏が飽和する",
      "artist": "カンザキイオリ",
      "covers": 3,
@@ -13517,7 +14089,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "Soranji",
      "artist": "Mrs. GREEN APPLE",
      "covers": 3,
@@ -13609,7 +14181,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "星になる",
      "artist": "Islet",
      "covers": 3,
@@ -13676,7 +14248,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "不可幸力",
      "artist": "Vaundy",
      "covers": 3,
@@ -13752,7 +14324,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "畫地為牢",
      "artist": "",
      "covers": 3,
@@ -13775,7 +14347,7 @@
      "is_new": false
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "オレンジ",
      "artist": "SPYAIR",
      "covers": 3,
@@ -13846,7 +14418,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "AIZO",
      "artist": "King Gnu",
      "covers": 3,
@@ -13931,98 +14503,7 @@
      }
     },
     {
-     "rank": 131,
-     "title": "Teeth",
-     "artist": "5 Seconds of Summer",
-     "covers": 3,
-     "cover_video": "Qn-YRlD6Ueg",
-     "performers": [
-      [
-       "千眠Somi",
-       "Qn-YRlD6Ueg"
-      ],
-      [
-       "天上被子 Tenjou Hiko",
-       "V5PADdYuq10"
-      ],
-      [
-       "煌Kirali",
-       "Cic0Eq9BjQg"
-      ]
-     ],
-     "last_rank": 131,
-     "is_new": false,
-     "genre": "Pop",
-     "apple": "tw/1474712488",
-     "art": "Music115/v4/c2/48/e7/c248e777-751b-e385-fe9d-a02bac5fe6eb/19UMGIM68919.rgb.jpg",
-     "spotify": "3NxWJWftvkstyxvb1pZlFo",
-     "bpm": 139,
-     "range": {
-      "low": 61,
-      "high": 70,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.37,
-      4.27,
-      4.33,
-      4.12,
-      4.21
-     ],
-     "tags": {
-      "mood": [
-       "danceable",
-       "party",
-       "energetic"
-      ],
-      "instrument": [
-       "synthesizer"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "Louis Bell",
-       "Gillian Gilbert",
-       "Luke Hemmings",
-       "Peter Hook",
-       "Ashton Irwin",
-       "Stephen Morris"
-      ],
-      "composer": [
-       "Louis Bell",
-       "Gillian Gilbert",
-       "Luke Hemmings",
-       "Peter Hook",
-       "Ashton Irwin",
-       "Stephen Morris"
-      ],
-      "producer": [
-       "Louis Bell",
-       "Andrew Watt"
-      ],
-      "year": "2019",
-      "released": "2019-08-21",
-      "label": "Interscope Records",
-      "album": "13 Reasons Why (Season 3)",
-      "isrc": "USUG11902528",
-      "copyright": "This Compilation ℗ 2019 Interscope Records",
-      "mb": "3a90cd8c-1e01-4e89-bae1-7b51d47b5916",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 131,
+     "rank": 133,
      "title": "大正浪漫",
      "artist": "YOASOBI",
      "covers": 3,
@@ -14113,7 +14594,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "アヤノの幸福理論",
      "artist": "じん",
      "covers": 3,
@@ -14189,7 +14670,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "Your Idol",
      "artist": "Saja boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee & KPop Demon Hunters Cast",
      "covers": 3,
@@ -14290,7 +14771,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "お呪い",
      "artist": "なきそ",
      "covers": 3,
@@ -14372,7 +14853,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "ハッピーシンセサイザ",
      "artist": "EasyPop",
      "covers": 3,
@@ -14453,7 +14934,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "THERE IS A REASON",
      "artist": "鈴木このみ",
      "covers": 3,
@@ -14535,7 +15016,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "ローリンガール",
      "artist": "wowaka",
      "covers": 3,
@@ -14612,7 +15093,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "Bad Apple!! feat.nomico",
      "artist": "Alstroemeria Records",
      "covers": 3,
@@ -14684,7 +15165,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "化け猫",
      "artist": "キタニタツヤ",
      "covers": 3,
@@ -14775,7 +15256,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "貴方の恋人になりたい",
      "artist": "チョーキューメイ",
      "covers": 3,
@@ -14847,7 +15328,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "惑星ループ",
      "artist": "ナユタン星人×Sou",
      "covers": 3,
@@ -14914,7 +15395,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "Soda Pop",
      "artist": "Saja boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee & KPop Demon Hunters Cast",
      "covers": 3,
@@ -15001,7 +15482,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "Eye",
      "artist": "Kanaria",
      "covers": 3,
@@ -15081,7 +15562,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "Free",
      "artist": "Rumi, JINU, EJAE, Andrew Choi & KPop Demon Hunters Cast",
      "covers": 3,
@@ -15166,7 +15647,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "母系社會",
      "artist": "a-mei",
      "covers": 3,
@@ -15226,7 +15707,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "暮色迴響",
      "artist": "吉星出租",
      "covers": 3,
@@ -15295,7 +15776,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "How It’s Done",
      "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
      "covers": 3,
@@ -15398,7 +15879,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "サマータイムレコード",
      "artist": "じん",
      "covers": 3,
@@ -15481,7 +15962,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "ほろよい",
      "artist": "Sanghee",
      "covers": 3,
@@ -15550,7 +16031,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "勿忘",
      "artist": "Awesome City Club",
      "covers": 3,
@@ -15626,7 +16107,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "春日影",
      "artist": "MyGO!!!!!",
      "covers": 3,
@@ -15705,7 +16186,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "はいよろこんで",
      "artist": "こっちのけんと",
      "covers": 3,
@@ -15785,7 +16266,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "テトリス",
      "artist": "柊マグネタイト",
      "covers": 3,
@@ -15870,7 +16351,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "行星",
      "artist": "理想混蛋",
      "covers": 3,
@@ -15953,7 +16434,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "Pretender",
      "artist": "Official鬍子男dism",
      "covers": 3,
@@ -16017,7 +16498,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "妄想税",
      "artist": "Deco*27",
      "covers": 3,
@@ -16105,7 +16586,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "GETCHA!",
      "artist": "Giga & KIRA",
      "covers": 3,
@@ -16190,7 +16671,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "愛して愛して愛して",
      "artist": "きくお",
      "covers": 3,
@@ -16255,7 +16736,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "祝福",
      "artist": "YOASOBI",
      "covers": 3,
@@ -16335,7 +16816,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "在加納共和國離婚",
      "artist": "菲道爾 & DIOR 大穎",
      "covers": 3,
@@ -16400,7 +16881,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "Bling-Bang-Bang-Born",
      "artist": "Creepy Nuts",
      "covers": 3,
@@ -16481,7 +16962,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "踊",
      "artist": "Ado",
      "covers": 3,
@@ -16547,7 +17028,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "紅蓮華",
      "artist": "LiSA",
      "covers": 3,
@@ -16639,7 +17120,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "unravel",
      "artist": "TK from 凛として時雨",
      "covers": 3,
@@ -16708,98 +17189,7 @@
      }
     },
     {
-     "rank": 131,
-     "title": "「僕は...」",
-     "artist": "あたらよ",
-     "covers": 3,
-     "cover_video": "bRWynyC44kI",
-     "performers": [
-      [
-       "SETSU 褻君せつ",
-       "bRWynyC44kI"
-      ],
-      [
-       "橙Yuzumi",
-       "ME7ZnBiqNsQ"
-      ],
-      [
-       "Coxib 可希",
-       "CV6ixqjPXx0"
-      ]
-     ],
-     "last_rank": 131,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1720898327",
-     "art": "Music126/v4/69/c8/cd/69c8cdb2-06e8-ddec-5189-25ca7b8fbcda/ANTCD-A0000012214.jpg",
-     "spotify": "5uJOkhUYFa6kkDrlEmZk3D",
-     "bpm": 170,
-     "range": {
-      "low": 62,
-      "high": 74,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -2,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.46,
-      4.28,
-      4.34,
-      4.24,
-      4.22
-     ],
-     "tags": {
-      "mood": [
-       "energetic"
-      ],
-      "instrument": [
-       "drums",
-       "electricguitar"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "ひとみ"
-      ],
-      "composer": [
-       "ひとみ"
-      ],
-      "arranger": [
-       "源田爽馬",
-       "まーしー"
-      ],
-      "mix": [
-       "村上宣之"
-      ],
-      "recording": [
-       "村上宣之"
-      ],
-      "year": "2024",
-      "released": "2024-01-08",
-      "label": "A.S.A.B / Atarayo Records",
-      "album": "「僕は...」 - Single",
-      "isrc": "JPB602400040",
-      "copyright": "℗ 2024 A.S.A.B / Atarayo Records",
-      "mb": "513e3848-9d1f-4615-8c09-8f209b145bed",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 131,
+     "rank": 133,
      "title": "ロウワー",
      "artist": "ぬゆり",
      "covers": 3,
@@ -16882,7 +17272,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "ギターと孤独と蒼い惑星",
      "artist": "結束バンド",
      "covers": 3,
@@ -16964,7 +17354,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "ボルテッカー",
      "artist": "DECO*27 & 初音ミク",
      "covers": 3,
@@ -17051,7 +17441,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "彼女は旅に出る",
      "artist": "Sana",
      "covers": 3,
@@ -17123,7 +17513,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "幽霊東京",
      "artist": "Ayase",
      "covers": 3,
@@ -17219,7 +17609,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "バレンタイン・キッス",
      "artist": "渡り廊下走り隊7",
      "covers": 3,
@@ -17296,7 +17686,7 @@
      }
     },
     {
-     "rank": 131,
+     "rank": 133,
      "title": "ラブカ?",
      "artist": "柊キライ",
      "covers": 3,
@@ -17374,7 +17764,7 @@
    ],
    "period_key": "2026-12-16",
    "rank_change": "history",
-   "fetched_at": "2026-12-16T07:15:34+08:00",
+   "fetched_at": "2026-12-16T11:53:42+08:00",
    "stale": false
   },
   {
@@ -17386,7 +17776,7 @@
    },
    "period": "2026/09/18 ~ 2026/12/16",
    "source_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
-   "videos": 228,
+   "videos": 229,
    "rows": [
     {
      "rank": 1,
@@ -18062,6 +18452,260 @@
     },
     {
      "rank": 5,
+     "title": "ミッドナイト魯肉飯",
+     "artist": "veno",
+     "covers": 2,
+     "cover_video": "ffr4Y8NobRw",
+     "performers": [
+      [
+       "量產型猫飼步歌貳貳機 Fuka22",
+       "ffr4Y8NobRw"
+      ],
+      [
+       "烈芝麻@台日結婚の日本人妻Vtuber_台灣文化學習頻道",
+       "oukmQXuYmEk"
+      ]
+     ],
+     "last_rank": 15,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1716831159",
+     "art": "Music126/v4/99/f1/2c/99f12c60-a9ff-f277-e1ec-b640b40f6925/197190408362.jpg",
+     "spotify": "75YJ3yYPyjZpNBVAUVzUea",
+     "bpm": 113,
+     "range": {
+      "low": 56,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 1,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.1,
+      3.98,
+      4.0,
+      3.91,
+      4.0
+     ],
+     "tags": {
+      "genre": [
+       "Dance-pop"
+      ],
+      "mood": [
+       "danceable",
+       "party",
+       "happy"
+      ],
+      "instrument": [
+       "percussion",
+       "synthesizer"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "veno"
+      ],
+      "composer": [
+       "veno"
+      ],
+      "producer": [
+       "S0."
+      ],
+      "mix": [
+       "Daiki Saitoh"
+      ],
+      "recording": [
+       "Tatsuya Hirano"
+      ],
+      "year": "2023",
+      "released": "2023-04-12",
+      "label": "veno",
+      "album": "ミッドナイト魯肉飯 - Single",
+      "isrc": "TCJPV2327680",
+      "copyright": "℗ 2023 veno",
+      "mb": "203a28b8-ace1-4e5b-82be-934a62ef9228",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 5,
+     "title": "「僕は...」",
+     "artist": "あたらよ",
+     "covers": 2,
+     "cover_video": "Y4ELQY0-36A",
+     "performers": [
+      [
+       "語風薯薯撿到貓 Kazeimo",
+       "Y4ELQY0-36A"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/1720898327",
+     "art": "Music126/v4/69/c8/cd/69c8cdb2-06e8-ddec-5189-25ca7b8fbcda/ANTCD-A0000012214.jpg",
+     "spotify": "5uJOkhUYFa6kkDrlEmZk3D",
+     "bpm": 170,
+     "range": {
+      "low": 62,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.46,
+      4.28,
+      4.34,
+      4.24,
+      4.22
+     ],
+     "tags": {
+      "mood": [
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "electricguitar"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "ひとみ"
+      ],
+      "composer": [
+       "ひとみ"
+      ],
+      "arranger": [
+       "源田爽馬",
+       "まーしー"
+      ],
+      "mix": [
+       "村上宣之"
+      ],
+      "recording": [
+       "村上宣之"
+      ],
+      "year": "2024",
+      "released": "2024-01-08",
+      "label": "A.S.A.B / Atarayo Records",
+      "album": "「僕は...」 - Single",
+      "isrc": "JPB602400040",
+      "copyright": "℗ 2024 A.S.A.B / Atarayo Records",
+      "mb": "513e3848-9d1f-4615-8c09-8f209b145bed",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 5,
+     "title": "漫夜",
+     "artist": "澪Rei",
+     "covers": 2,
+     "cover_video": "Ny9Z1GE3TS8",
+     "performers": [
+      [
+       "澪Rei",
+       "Ny9Z1GE3TS8"
+      ],
+      [
+       "玥珞Yueluo",
+       "5wsfKFYzGSk"
+      ]
+     ],
+     "last_rank": 15,
+     "is_new": false,
+     "genre": "Mandopop",
+     "apple": "tw/1719594575",
+     "art": "Music126/v4/ee/c8/42/eec842a9-51e6-2470-16b9-0aa53feb810f/4711508061498.jpg",
+     "spotify": "6dOnFqtCLqXo6ThacYxJjz",
+     "bpm": 100,
+     "range": {
+      "low": 58,
+      "high": 75,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -3,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.47,
+      4.44,
+      4.39,
+      4.33,
+      4.28
+     ],
+     "tags": {
+      "genre": [
+       "Dance-pop"
+      ],
+      "mood": [
+       "relaxed"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "澪Rei"
+      ],
+      "composer": [
+       "澪Rei"
+      ],
+      "arranger": [
+       "蘇品嘉Carnival"
+      ],
+      "year": "2023",
+      "released": "2023-12-15",
+      "label": "奇洱文創有限公司",
+      "album": "漫夜 Sleepless",
+      "isrc": "TWHG32300055",
+      "type": "國語流行專輯",
+      "copyright": "℗ 2023 子午計畫有限公司/Meridian Project Ltd.",
+      "ncl": 487884,
+      "src": [
+       "ncl",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 5,
      "title": "唱",
      "artist": "Ado",
      "covers": 2,
@@ -18209,7 +18853,7 @@
     {
      "rank": 5,
      "title": "月が綺麗ねと言われたい!",
-     "artist": "",
+     "artist": "柿崎ユウタ",
      "covers": 2,
      "cover_video": "TR3ftBbv0tA",
      "performers": [
@@ -18222,8 +18866,147 @@
        "t9QaaH9wpjU"
       ]
      ],
-     "last_rank": 5,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/1868879494",
+     "art": "Music211/v4/f8/2d/9b/f82d9b41-f66f-5b12-dc48-f05f47f36f25/4550752624208_cover.jpg",
+     "spotify": "3cliLu2E7uSa8L4mZLPBvQ",
+     "bpm": 160,
+     "range": {
+      "low": 49,
+      "high": 63,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": -3,
+       "oct": 12
+      },
+      "fit": "m"
+     },
+     "aes": [
+      4.11,
+      3.88,
+      3.86,
+      3.91,
+      3.91
+     ],
+     "tags": {
+      "genre": [
+       "Electro"
+      ],
+      "mood": [
+       "danceable",
+       "happy",
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "柿崎ユウタ"
+      ],
+      "composer": [
+       "柿崎ユウタ"
+      ],
+      "arranger": [
+       "柿崎ユウタ"
+      ],
+      "mix": [
+       "柿崎ユウタ"
+      ],
+      "year": "2026",
+      "released": "2026-01-29",
+      "label": "kakizaki yuta",
+      "album": "月が綺麗ねと言われたい! - Single",
+      "isrc": "QT66J2643936",
+      "copyright": "℗ 2026 kakizaki yuta",
+      "mb": "0c56636e-4932-4bab-9efc-b8e8614160cb",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 5,
+     "title": "モエチャッカファイア",
+     "artist": "弌誠",
+     "covers": 2,
+     "cover_video": "EP9IJxkFlY0",
+     "performers": [
+      [
+       "赫金 Hülgen",
+       "EP9IJxkFlY0"
+      ],
+      [
+       "迷夜夜",
+       "IRIO2bWta7E"
+      ]
+     ],
+     "last_rank": 15,
+     "is_new": false,
+     "genre": "Rock",
+     "apple": "jp/1755481328",
+     "art": "Music211/v4/e1/93/6e/e1936efd-cfd4-e1d0-f2e1-27fc0b78d0f2/4988021041973.png",
+     "spotify": "43CMcyGeImlZjy1oN0NVNG",
+     "bpm": 163,
+     "range": {
+      "low": 42,
+      "high": 59,
+      "m": {
+       "v": "low",
+       "key": 3,
+       "oct": 0
+      },
+      "f": {
+       "v": "low",
+       "key": 0,
+       "oct": 12
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.92,
+      3.51,
+      3.57,
+      3.63,
+      3.65
+     ],
+     "tags": {
+      "mood": [
+       "party",
+       "danceable"
+      ],
+      "instrument": [
+       "synthesizer",
+       "guitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "弌誠"
+      ],
+      "composer": [
+       "弌誠"
+      ],
+      "year": "2024",
+      "released": "2024-07-19",
+      "label": "issey",
+      "album": "モエチャッカファイア - Single",
+      "isrc": "JPVP02409701",
+      "copyright": "℗ 2024 issey",
+      "mb": "98891be1-4d96-43ab-90f7-a76e4e258c47",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
      "rank": 5,
@@ -18298,7 +19081,7 @@
     {
      "rank": 5,
      "title": "刺到整身軀",
-     "artist": "",
+     "artist": "970, 春風 & 潤少",
      "covers": 2,
      "cover_video": "lHpzGmElCdI",
      "performers": [
@@ -18311,11 +19094,80 @@
        "Gus2znmfZrc"
       ]
      ],
-     "last_rank": 5,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "台灣流行樂",
+     "apple": "tw/1761320048",
+     "art": "Music221/v4/06/20/3d/06203d9e-1e56-aa67-de9f-b9117d7419d5/4710149711045_cover.jpg",
+     "spotify": "3owjOfhRyHi08hDbNXKPui",
+     "bpm": 135,
+     "range": {
+      "low": 52,
+      "high": 65,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 1,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.86,
+      3.41,
+      3.68,
+      3.49,
+      3.51
+     ],
+     "tags": {
+      "genre": [
+       "Disco Polo"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "蔡秉潤",
+       "洪瑜鴻",
+       "王偉駿",
+       "何兆民"
+      ],
+      "composer": [
+       "蔡秉潤",
+       "洪瑜鴻",
+       "王偉駿",
+       "何兆民"
+      ],
+      "arranger": [
+       "DJ CK 搖擺叔叔"
+      ],
+      "producer": [
+       "DJ CK 搖擺叔叔"
+      ],
+      "year": "2024",
+      "released": "2024-08-22",
+      "label": "混血兒娛樂股份有限公司",
+      "album": "刺到整身軀",
+      "isrc": "TWDJ52400007",
+      "type": "台語流行專輯",
+      "copyright": "℗ 2024 混血兒娛樂工作室",
+      "ncl": 547567,
+      "src": [
+       "ncl",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "夢と葉桜",
      "artist": "",
      "covers": 1,
@@ -18330,7 +19182,7 @@
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "恋だろ",
      "artist": "wacci",
      "covers": 1,
@@ -18398,7 +19250,22 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
+     "title": "起初說",
+     "artist": "",
+     "covers": 1,
+     "cover_video": "fyM0W1Nrvww",
+     "performers": [
+      [
+       "蒲娑娑 Pusuosuo",
+       "fyM0W1Nrvww"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true
+    },
+    {
+     "rank": 19,
      "title": "蜜月アン・ドゥ・トロワ",
      "artist": "DATEKEN feat. 下田麻美",
      "covers": 1,
@@ -18455,7 +19322,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Golden",
      "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
      "covers": 1,
@@ -18552,7 +19419,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "the EmpErroR",
      "artist": "Sasakure.Uk",
      "covers": 1,
@@ -18616,7 +19483,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "星降る海",
      "artist": "Aqu3ra, 超かぐや姫! & 月見ヤチヨ(cv.早見沙織)",
      "covers": 1,
@@ -18692,7 +19559,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Avid",
      "artist": "SawanoHiroyuki[nZk]",
      "covers": 1,
@@ -18766,7 +19633,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "ブレインロット",
      "artist": "東京真中",
      "covers": 1,
@@ -18848,9 +19715,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "月亮代表我的心",
-     "artist": "",
+     "artist": "鄧麗君",
      "covers": 1,
      "cover_video": "G-1ddKREGkQ",
      "performers": [
@@ -18859,11 +19726,76 @@
        "G-1ddKREGkQ"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "華語流行樂",
+     "apple": "tw/1443430112",
+     "art": "Music211/v4/9e/2f/14/9e2f14b7-cd5c-2c77-9d58-0c62dd6e75e0/10UMGIM12404.rgb.jpg",
+     "spotify": "1V6yCSlNoDirpXDK7Hesef",
+     "bpm": 78,
+     "range": {
+      "low": 56,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 1,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.97,
+      3.61,
+      3.64,
+      3.6,
+      3.43
+     ],
+     "tags": {
+      "genre": [
+       "Ballad",
+       "Vocal Pop"
+      ],
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "孫儀"
+      ],
+      "composer": [
+       "翁清溪"
+      ],
+      "arranger": [
+       "海山"
+      ],
+      "producer": [
+       "鄭鎮坤",
+       "蔡順德"
+      ],
+      "year": "1977",
+      "released": "1977-12-19",
+      "label": "台灣馬六甲生物科技有限公司/溫拿圖書有限公司/海山唱片有限公司",
+      "album": "舊曲情懷  6",
+      "isrc": "TWKO19300105",
+      "type": "國語流行專輯",
+      "copyright": "This Compilation ℗ 2010 Universal Music Ltd.",
+      "ncl": 469893,
+      "src": [
+       "ncl",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "怪獣の花唄",
      "artist": "Vaundy",
      "covers": 1,
@@ -18944,7 +19876,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "虎視眈々",
      "artist": "梅とら",
      "covers": 1,
@@ -19012,7 +19944,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "雪の華",
      "artist": "中島 美嘉",
      "covers": 1,
@@ -19085,7 +20017,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "迷星叫",
      "artist": "MyGO!!!!!",
      "covers": 1,
@@ -19154,7 +20086,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "すうぃ〜と♡ぱーてぃー",
      "artist": "小倉 唯",
      "covers": 1,
@@ -19233,7 +20165,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "EveR ∞ LastinG ∞ NighT feat.初音ミク、鏡音リン・レン、巡音ルカ、KAITO、MEIKO、GUMI、神威がくぽ",
      "artist": "ひとしずくP × やま△",
      "covers": 1,
@@ -19293,7 +20225,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "MORE",
      "artist": "K/DA, Madison Beer & i-dle",
      "covers": 1,
@@ -19364,7 +20296,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "99次我愛他",
      "artist": "",
      "covers": 1,
@@ -19379,7 +20311,7 @@
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "fake face dance music",
      "artist": "音田 雅則",
      "covers": 1,
@@ -19446,7 +20378,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "I'm Stuck",
      "artist": "陳忻玥、老K",
      "covers": 1,
@@ -19461,9 +20393,9 @@
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "如果",
-     "artist": "",
+     "artist": "Bo Peep & 菠蘿賽東",
      "covers": 1,
      "cover_video": "r8o1ngnsuOc",
      "performers": [
@@ -19472,13 +20404,54 @@
        "r8o1ngnsuOc"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "華語嘻哈",
+     "apple": "tw/6794273960",
+     "art": "Music211/v4/2b/59/8f/2b598fb2-21f4-c356-ce9a-9e1ae915d6e8/cover.jpg",
+     "spotify": "6dneTkuZRiakKPpoatTumS",
+     "bpm": 92,
+     "range": {
+      "low": 55,
+      "high": 56,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "both"
+     },
+     "aes": [
+      3.89,
+      3.62,
+      3.65,
+      3.32,
+      3.33
+     ],
+     "tags": {
+      "mood": [
+       "relaxed"
+      ],
+      "instrument": [
+       "piano"
+      ]
+     },
+     "info": {
+      "year": "2021",
+      "released": "2021-03-13",
+      "label": "妙脆角文化",
+      "album": "如果 - Single",
+      "copyright": "℗ 2021 妙脆角文化",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
-     "title": "神吶神吶 聽不到嗎",
-     "artist": "",
+     "rank": 19,
+     "title": "弄舌",
+     "artist": "王子健",
      "covers": 1,
      "cover_video": "B-iJgRJ69iA",
      "performers": [
@@ -19487,13 +20460,53 @@
        "B-iJgRJ69iA"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "マンドポップ",
+     "apple": "jp/1804529867",
+     "art": "Music221/v4/20/d1/ea/20d1ead6-34e4-343c-0cd2-da453009cb2c/cover.jpg",
+     "spotify": "74RGmrNQjTL1zBWIs8U1Wu",
+     "bpm": 86,
+     "range": {
+      "low": 48,
+      "high": 66,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 5,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      4.4,
+      4.17,
+      4.3,
+      4.12,
+      4.12
+     ],
+     "tags": {
+      "mood": [
+       "relaxed"
+      ]
+     },
+     "info": {
+      "year": "2025",
+      "released": "2025-03-21",
+      "label": "讯飞音乐",
+      "album": "弄舌 - Single",
+      "copyright": "℗ 2025 讯飞音乐",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
-     "title": "探し人の紡ぎ歌 A Spinning song",
-     "artist": "",
+     "rank": 19,
+     "title": "探し人の紡ぎ歌",
+     "artist": "未来古代楽団",
      "covers": 1,
      "cover_video": "Ljiz-lrVyxs",
      "performers": [
@@ -19502,13 +20515,58 @@
        "Ljiz-lrVyxs"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "ワールド",
+     "apple": "jp/1849057864",
+     "art": "Music211/v4/bc/e5/51/bce55124-5611-b2b8-10a6-1982e57ba47b/4550713342998_cover.png",
+     "spotify": "3KHWZPbPZ3hrP5rvqYvArx",
+     "bpm": 140,
+     "range": {
+      "low": 59,
+      "high": 71,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.22,
+      4.12,
+      4.15,
+      4.06,
+      3.89
+     ],
+     "tags": {
+      "mood": [
+       "relaxed"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "year": "2018",
+      "released": "2018-12-29",
+      "label": "Project TRI",
+      "album": "探し人の紡ぎ歌 (feat. 安次嶺希和子) - Single",
+      "copyright": "℗ 2025 Project TRI",
+      "mb": "4d41669a-f6b4-4d7b-8953-c841f59d1b3b",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "有形的翅膀",
-     "artist": "",
+     "artist": "張韶涵",
      "covers": 1,
      "cover_video": "VrUfPzQRCUY",
      "performers": [
@@ -19517,26 +20575,75 @@
        "VrUfPzQRCUY"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
-    },
-    {
-     "rank": 15,
-     "title": "Axeria艾瑟莉雅 & Calix凱利克斯",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "P5x66TrsMR0",
-     "performers": [
-      [
-       "艾瑟莉雅Axeria",
-       "P5x66TrsMR0"
-      ]
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Mandopop",
+     "apple": "tw/1732197373",
+     "art": "Music122/v4/db/75/a8/db75a84f-1f4f-f706-d777-a275fde21fec/196871874441.jpg",
+     "spotify": "5XrLZ5bUU8X6K58whf3cJG",
+     "bpm": 128,
+     "range": {
+      "low": 56,
+      "high": 76,
+      "m": {
+       "v": "vhigh",
+       "key": 1,
+       "oct": -12
+      },
+      "f": {
+       "v": "high"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.16,
+      4.05,
+      3.95,
+      4.0,
+      3.87
      ],
-     "last_rank": 15,
-     "is_new": false
+     "tags": {
+      "genre": [
+       "Ballad",
+       "Dance-pop"
+      ],
+      "mood": [
+       "relaxed"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "吳青峰"
+      ],
+      "composer": [
+       "吳青峰"
+      ],
+      "arranger": [
+       "黃雨勳"
+      ],
+      "year": "2012",
+      "released": "2012-10-12",
+      "label": "美妙音樂",
+      "album": "有形的翅膀",
+      "isrc": "TWR031202004",
+      "maker": "天涵有限公司",
+      "type": "國語流行專輯",
+      "copyright": "℗ 2012 ANG music exclusively distributed by Sony Music Entertainment Taiwan Ltd.",
+      "ncl": 104101,
+      "src": [
+       "ncl",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "PSYCHO",
      "artist": "BABYMONSTER",
      "covers": 1,
@@ -19603,7 +20710,85 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
+     "title": "Stereo Love",
+     "artist": "Edward Maya & Vika Jigulina",
+     "covers": 1,
+     "cover_video": "P5x66TrsMR0",
+     "performers": [
+      [
+       "艾瑟莉雅Axeria",
+       "P5x66TrsMR0"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Dance",
+     "apple": "us/351996354",
+     "art": "Music/4e/4b/01/mzi.npqfzwyn.jpg",
+     "spotify": "0gBfLS4aqbrr1ZvVv8dqWB",
+     "bpm": 127,
+     "range": {
+      "low": 49,
+      "high": 66,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 4,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      4.21,
+      3.87,
+      4.07,
+      3.74,
+      3.87
+     ],
+     "tags": {
+      "genre": [
+       "House",
+       "Hands Up"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "synthesizer"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "Vika Jigulina",
+       "Eldar Mansurov",
+       "Edward Maya"
+      ],
+      "composer": [
+       "Vika Jigulina",
+       "Eldar Mansurov",
+       "Edward Maya"
+      ],
+      "year": "2009",
+      "released": "2009-09-17",
+      "label": "Catchy Tunes/Family Tree Music AB",
+      "album": "Stereo Love - EP",
+      "copyright": "℗ 2010 Catchy Tunes/Family Tree Music AB",
+      "mb": "37369341-f8f2-4de3-a6c7-ea4abc3d9c3b",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 19,
      "title": "うっせぇわ",
      "artist": "Ado",
      "covers": 1,
@@ -19673,9 +20858,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "千本桜",
-     "artist": "",
+     "artist": "黒うさP",
      "covers": 1,
      "cover_video": "dYyFch52lRc",
      "performers": [
@@ -19684,11 +20869,69 @@
        "dYyFch52lRc"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "ポップ",
+     "apple": "jp/505371452",
+     "art": "Music/24/55/d5/mzi.umvxbeuq.jpg",
+     "spotify": "68Dg7rjeVhV8wZDprlOxOr",
+     "bpm": 154,
+     "range": {
+      "low": 62,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.12,
+      3.95,
+      4.01,
+      4.0,
+      3.77
+     ],
+     "tags": {
+      "genre": [
+       "Pop Rock"
+      ],
+      "mood": [
+       "happy",
+       "energetic"
+      ],
+      "instrument": [
+       "guitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "黒うさP"
+      ],
+      "composer": [
+       "黒うさP"
+      ],
+      "year": "2012",
+      "released": "2012-02-29",
+      "label": "ドワンゴ・ミュージックエンタテインメント　第２事業部 / CFM inc",
+      "album": "千本桜 (feat. 初音ミク) - Single",
+      "isrc": "JPC231300424",
+      "copyright": "℗ 2011 ドワンゴ・ミュージックエンタテインメント　第２事業部 / CFM inc.",
+      "mb": "b59b1d3f-2fc9-46d3-a643-96c68b4ca36a",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "晩餐歌",
      "artist": "tuki.",
      "covers": 1,
@@ -19757,7 +21000,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "ALWAYS BE",
      "artist": "",
      "covers": 1,
@@ -19772,7 +21015,7 @@
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "I Won't Give Up",
      "artist": "Jason Mraz",
      "covers": 1,
@@ -19834,7 +21077,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "シャンティ",
      "artist": "wotaku",
      "covers": 1,
@@ -19902,7 +21145,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "二時間だけのバカンス",
      "artist": "宇多田ヒカル",
      "covers": 1,
@@ -19968,7 +21211,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "海嶼你",
      "artist": "馬也_Crabbit & Cole先生",
      "covers": 1,
@@ -20027,7 +21270,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Abracadabra",
      "artist": "Lady Gaga",
      "covers": 1,
@@ -20110,7 +21353,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Drama",
      "artist": "aespa",
      "covers": 1,
@@ -20187,7 +21430,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Keep Being Kind",
      "artist": "EmptyORio",
      "covers": 1,
@@ -20254,7 +21497,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "ROSE",
      "artist": "HANA",
      "covers": 1,
@@ -20338,9 +21581,9 @@
      }
     },
     {
-     "rank": 15,
-     "title": "アイデンティテ",
-     "artist": "",
+     "rank": 19,
+     "title": "アイデンティティ",
+     "artist": "Kanaria",
      "covers": 1,
      "cover_video": "J2OvybkU5mc",
      "performers": [
@@ -20349,11 +21592,68 @@
        "J2OvybkU5mc"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Pop",
+     "apple": "jp/1604539599",
+     "art": "Music126/v4/bc/cb/b7/bccbb7c6-00ff-ab9a-caaf-36664bf90ccd/4511820-95469.jpg",
+     "spotify": "4X3L6G6KDs0jBKvfTkmKmi",
+     "bpm": 147,
+     "range": {
+      "low": 57,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.09,
+      3.75,
+      3.73,
+      3.84,
+      3.8
+     ],
+     "tags": {
+      "genre": [
+       "Synth-pop",
+       "Chiptune"
+      ],
+      "mood": [
+       "danceable",
+       "party",
+       "happy"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "Kanaria"
+      ],
+      "composer": [
+       "Kanaria"
+      ],
+      "year": "2022",
+      "released": "2022-01-14",
+      "label": "Kanaria / CFM inc",
+      "album": "アイデンティティ - Single",
+      "isrc": "JPE562200019",
+      "copyright": "℗ 2022 Kanaria / CFM inc.",
+      "mb": "1e37f04e-0c57-4010-aa19-0c8ccbae27c9",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Gimme×Gimme",
      "artist": "八王子P × Giga",
      "covers": 1,
@@ -20434,7 +21734,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "TEST ME",
      "artist": "Chanmina",
      "covers": 1,
@@ -20496,7 +21796,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "恋するフォーチュンクッキー",
      "artist": "AKB48",
      "covers": 1,
@@ -20566,7 +21866,82 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
+     "title": "下潛",
+     "artist": "川青 & Morerare",
+     "covers": 1,
+     "cover_video": "pT8mm1bpaus",
+     "performers": [
+      [
+       "Duby 嘟比",
+       "pT8mm1bpaus"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "華語流行樂",
+     "apple": "tw/1776305879",
+     "art": "Music221/v4/1f/b9/97/1fb997c0-866b-d7f6-dd71-7902d8da13b8/4894965349597.jpg",
+     "bpm": 140,
+     "range": {
+      "low": 58,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.44,
+      4.39,
+      4.34,
+      4.29,
+      4.1
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "姚六一"
+      ],
+      "composer": [
+       "季志豪",
+       "姚六一"
+      ],
+      "year": "2021",
+      "released": "2021-11-19",
+      "label": "眾水之音文化傳播有限公司",
+      "album": "下潛",
+      "isrc": "TWDL72200013",
+      "type": "國語流行專輯",
+      "copyright": "℗ 2024 讯飞音乐",
+      "ncl": 398517,
+      "src": [
+       "ncl",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 19,
      "title": "心做し",
      "artist": "蝶々P",
      "covers": 1,
@@ -20640,24 +22015,9 @@
      }
     },
     {
-     "rank": 15,
-     "title": "盲目追逐渴望崇拜的我們,有上岸的一天嗎",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "pT8mm1bpaus",
-     "performers": [
-      [
-       "Duby 嘟比",
-       "pT8mm1bpaus"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false
-    },
-    {
-     "rank": 15,
-     "title": "還債cover",
-     "artist": "",
+     "rank": 19,
+     "title": "老公天下第一",
+     "artist": "葉洛洛",
      "covers": 1,
      "cover_video": "X3LUla9RIMg",
      "performers": [
@@ -20666,11 +22026,58 @@
        "X3LUla9RIMg"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "華語流行樂",
+     "apple": "tw/1594570222",
+     "art": "Music126/v4/69/ec/b6/69ecb6f2-144b-522f-92b9-2f51221a6060/4894859258134.jpg",
+     "spotify": "6480tuR7v8CJKjhzrC5XWw",
+     "bpm": 112,
+     "range": {
+      "low": 52,
+      "high": 63,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 1,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.34,
+      2.9,
+      3.02,
+      3.08,
+      2.78
+     ],
+     "tags": {
+      "genre": [
+       "Experimental"
+      ],
+      "mood": [
+       "danceable",
+       "happy"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "year": "2018",
+      "released": "2018-03-16",
+      "label": "四川动听音乐",
+      "album": "老公天下第一 - Single",
+      "copyright": "℗ 2021 四川动听音乐",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "壱雫空",
      "artist": "MyGO!!!!!",
      "covers": 1,
@@ -20746,7 +22153,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "花に亡霊",
      "artist": "ヨルシカ",
      "covers": 1,
@@ -20825,7 +22232,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "雨愛",
      "artist": "楊丞琳",
      "covers": 1,
@@ -20898,7 +22305,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "NIGHT DANCER",
      "artist": "imase",
      "covers": 1,
@@ -20972,7 +22379,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "ゲシュタルト",
      "artist": "花譜",
      "covers": 1,
@@ -21053,7 +22460,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "六等星",
      "artist": "ざらめ",
      "covers": 1,
@@ -21128,9 +22535,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "恋",
-     "artist": "",
+     "artist": "星野源",
      "covers": 1,
      "cover_video": "ac6TBdAqm9c",
      "performers": [
@@ -21139,11 +22546,71 @@
        "ac6TBdAqm9c"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/1156375396",
+     "art": "Music125/v4/bd/a2/fd/bda2fd49-c3cc-af75-d435-9d1e57de5759/VEATP-33775.jpg",
+     "spotify": "5Hu29JT4xtbRUBTZeOAjxW",
+     "bpm": 158,
+     "range": {
+      "low": 57,
+      "high": 69,
+      "m": {
+       "v": "high",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.44,
+      4.29,
+      4.32,
+      4.28,
+      4.26
+     ],
+     "tags": {
+      "genre": [
+       "Indie Rock",
+       "Educational"
+      ],
+      "mood": [
+       "happy",
+       "danceable",
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "bass",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "星野源"
+      ],
+      "composer": [
+       "星野源"
+      ],
+      "year": "2016",
+      "released": "2016-10-05",
+      "label": "JVCKENWOOD Victor Entertainment",
+      "album": "恋 - EP",
+      "isrc": "JPVI01627330",
+      "copyright": "℗ 2016 JVCKENWOOD Victor Entertainment",
+      "mb": "a2741bc9-01bf-49e4-b612-dfb23da5cac4",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "新時代",
      "artist": "Ado",
      "covers": 1,
@@ -21217,7 +22684,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "睡魔",
      "artist": "缶缶 & Ayase",
      "covers": 1,
@@ -21293,7 +22760,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "ルーマー",
      "artist": "ポリスピカデリー",
      "covers": 1,
@@ -21355,94 +22822,7 @@
      }
     },
     {
-     "rank": 15,
-     "title": "ミッドナイト魯肉飯",
-     "artist": "veno",
-     "covers": 1,
-     "cover_video": "ffr4Y8NobRw",
-     "performers": [
-      [
-       "量產型猫飼步歌貳貳機 Fuka22",
-       "ffr4Y8NobRw"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1716831159",
-     "art": "Music126/v4/99/f1/2c/99f12c60-a9ff-f277-e1ec-b640b40f6925/197190408362.jpg",
-     "spotify": "75YJ3yYPyjZpNBVAUVzUea",
-     "bpm": 113,
-     "range": {
-      "low": 56,
-      "high": 74,
-      "m": {
-       "v": "vhigh",
-       "key": 1,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -2,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.1,
-      3.98,
-      4.0,
-      3.91,
-      4.0
-     ],
-     "tags": {
-      "genre": [
-       "Dance-pop"
-      ],
-      "mood": [
-       "danceable",
-       "party",
-       "happy"
-      ],
-      "instrument": [
-       "percussion",
-       "synthesizer"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "veno"
-      ],
-      "composer": [
-       "veno"
-      ],
-      "producer": [
-       "S0."
-      ],
-      "mix": [
-       "Daiki Saitoh"
-      ],
-      "recording": [
-       "Tatsuya Hirano"
-      ],
-      "year": "2023",
-      "released": "2023-04-12",
-      "label": "veno",
-      "album": "ミッドナイト魯肉飯 - Single",
-      "isrc": "TCJPV2327680",
-      "copyright": "℗ 2023 veno",
-      "mb": "203a28b8-ace1-4e5b-82be-934a62ef9228",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 15,
+     "rank": 19,
      "title": "天文学者",
      "artist": "",
      "covers": 1,
@@ -21457,7 +22837,7 @@
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "可愛くてごめん",
      "artist": "HoneyWorks",
      "covers": 1,
@@ -21525,7 +22905,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "プロポーズ",
      "artist": "なとり",
      "covers": 1,
@@ -21593,7 +22973,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "numb numb",
      "artist": "TAK",
      "covers": 1,
@@ -21657,9 +23037,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Sis puella magica!",
-     "artist": "",
+     "artist": "梶浦由記",
      "covers": 1,
      "cover_video": "8Iu4eTcAP8k",
      "performers": [
@@ -21668,13 +23048,83 @@
        "8Iu4eTcAP8k"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Anime",
+     "apple": "tw/1563448726",
+     "art": "Music115/v4/e0/b4/65/e0b46571-e7ed-930c-2371-17ef2482fb99/4534530131737.jpg",
+     "spotify": "0HDh5QaLfCwi2xyvkei917",
+     "bpm": 148,
+     "range": {
+      "low": 62,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.29,
+      4.03,
+      4.19,
+      4.05,
+      3.97
+     ],
+     "tags": {
+      "genre": [
+       "Neofolk",
+       "Neofolk"
+      ],
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "梶浦由記"
+      ],
+      "composer": [
+       "梶浦由記"
+      ],
+      "producer": [
+       "森康哲"
+      ],
+      "mix": [
+       "小岩孝志"
+      ],
+      "recording": [
+       "相澤光紀",
+       "加納洋一郎",
+       "小岩孝志"
+      ],
+      "year": "2011",
+      "released": "2011-05-25",
+      "label": "(2-17),2013(1,20) Aniplex Inc. / 2011(18,19) Sony Music Entertainment (Japan) Inc./(P) 2011(2-25),2013(1) Aniplex Inc",
+      "album": "「魔法少女まどか☆マギカ」 Music Collection",
+      "isrc": "JPE301100654",
+      "copyright": "℗ 2011(2-17),2013(1,20) Aniplex Inc. / 2011(18,19) Sony Music Entertainment (Japan) Inc./(P) 2011(2-25),2013(1) Aniplex Inc.",
+      "mb": "ddfc18f4-c6b9-42c3-a575-0cf0ebc84c07",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
-     "title": "とっておきの一撃を",
-     "artist": "",
+     "rank": 19,
+     "title": "とっておきの一撃を!",
+     "artist": "榊ネス",
      "covers": 1,
      "cover_video": "66xHLM10mko",
      "performers": [
@@ -21683,11 +23133,56 @@
        "66xHLM10mko"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/6833425466",
+     "art": "Music211/v4/e0/c7/7e/e0c77eb3-6132-b828-0cea-832dcc6b2db6/4550796564997_cover.jpg",
+     "spotify": "3InUc88fRrC6uQFSGCS13N",
+     "bpm": 127,
+     "range": {
+      "low": 57,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.7,
+      3.4,
+      3.25,
+      3.33,
+      3.36
+     ],
+     "tags": {
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "year": "2026",
+      "released": "2026-11-19",
+      "label": "NIJISANJI",
+      "album": "とっておきの一撃を! (feat. 初音ミク) - Single",
+      "copyright": "℗ 2026 NIJISANJI",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "ただ声一つ",
      "artist": "ロクデナシ",
      "covers": 1,
@@ -21763,7 +23258,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "エンヴィーベイビー",
      "artist": "Kanaria",
      "covers": 1,
@@ -21832,7 +23327,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "リードコントロール",
      "artist": "なるみや",
      "covers": 1,
@@ -21905,7 +23400,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "他守恆",
      "artist": "",
      "covers": 1,
@@ -21920,7 +23415,7 @@
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "病欠",
      "artist": "",
      "covers": 1,
@@ -21935,7 +23430,95 @@
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 19,
+     "title": "Bois Lie",
+     "artist": "Avril Lavigne",
+     "covers": 1,
+     "cover_video": "qXTdiR63vts",
+     "performers": [
+      [
+       "515",
+       "qXTdiR63vts"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Pop",
+     "apple": "us/1744965335",
+     "art": "Music211/v4/ef/de/50/efde50f8-4856-1cb4-b869-29a27ed36f79/196871955867.jpg",
+     "spotify": "7uqQ1g1fDqf2B4iEcyAm2U",
+     "bpm": 144,
+     "range": {
+      "low": 52,
+      "high": 61,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 1,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      4.39,
+      4.1,
+      4.26,
+      4.23,
+      4.07
+     ],
+     "tags": {
+      "genre": [
+       "Alternative Rock",
+       "Post-Hardcore"
+      ],
+      "mood": [
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "synthesizer",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "Avril Lavigne",
+       "mgk",
+       "Derek Smith"
+      ],
+      "composer": [
+       "Avril Lavigne",
+       "mgk",
+       "Derek Smith"
+      ],
+      "producer": [
+       "Travis Barker",
+       "Michael Bono",
+       "Hero DeLano",
+       "John Feldmann",
+       "Dylan McLean",
+       "Cameron Mizell"
+      ],
+      "mix": [
+       "Adam Hawkins"
+      ],
+      "year": "2022",
+      "released": "2022-02-25",
+      "label": "This compilation (P) 2024 Sony Music Entertainment",
+      "album": "Greatest Hits",
+      "isrc": "USAT22108154",
+      "copyright": "℗ This compilation (P) 2024 Sony Music Entertainment",
+      "mb": "1c7e9085-0b45-4794-b785-3b9b7feff420",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 19,
      "title": "想和你看五月的晚霞",
      "artist": "陳華",
      "covers": 1,
@@ -22014,24 +23597,9 @@
      }
     },
     {
-     "rank": 15,
-     "title": "男生都會騙人?Bois Lie",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "qXTdiR63vts",
-     "performers": [
-      [
-       "515",
-       "qXTdiR63vts"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false
-    },
-    {
-     "rank": 15,
+     "rank": 19,
      "title": "直到我遇見了你",
-     "artist": "",
+     "artist": "李友廷",
      "covers": 1,
      "cover_video": "2WIYMGnMplU",
      "performers": [
@@ -22040,11 +23608,62 @@
        "2WIYMGnMplU"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Mandopop",
+     "apple": "tw/1454484572",
+     "art": "Music124/v4/5b/fb/21/5bfb2174-875e-2662-3316-239ca020d149/cover.jpg",
+     "spotify": "2AQZxyF66Fh62Plk5dt2au",
+     "bpm": 80,
+     "range": {
+      "low": 48,
+      "high": 71,
+      "m": {
+       "v": "vhigh"
+      },
+      "f": {
+       "v": "low"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.68,
+      3.71,
+      3.65,
+      3.5,
+      3.46
+     ],
+     "tags": {
+      "genre": [
+       "Contemporary R&B",
+       "Neo Soul"
+      ],
+      "mood": [
+       "relaxed"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "李友廷&鵝毛筆"
+      ],
+      "composer": [
+       "李友廷"
+      ],
+      "year": "2019",
+      "released": "2019-03-04",
+      "label": "華茂文創",
+      "album": "直到我遇見了你",
+      "isrc": "TWEL51919001",
+      "copyright": "℗ 2019 HIM International Music Inc.",
+      "ncl": 265297,
+      "src": [
+       "ncl",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "ウワサのあの子",
      "artist": "紫 今",
      "covers": 1,
@@ -22109,9 +23728,9 @@
      }
     },
     {
-     "rank": 15,
-     "title": "七彩的微風",
-     "artist": "",
+     "rank": 19,
+     "title": "Legend of Mermaid",
+     "artist": "中田あすみ、寺門仁美、浅野まゆみ",
      "covers": 1,
      "cover_video": "xTGNYZ9icJQ",
      "performers": [
@@ -22120,26 +23739,69 @@
        "xTGNYZ9icJQ"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
-    },
-    {
-     "rank": 15,
-     "title": "Boku wa",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "Y4ELQY0-36A",
-     "performers": [
-      [
-       "語風薯薯撿到貓 Kazeimo",
-       "Y4ELQY0-36A"
-      ]
+     "last_rank": null,
+     "is_new": true,
+     "genre": "アニメ",
+     "apple": "jp/1360211465",
+     "art": "Music124/v4/f4/5b/35/f45b355a-c066-dcfd-b08c-c8645cf1939d/PCCG_00608.jpg",
+     "spotify": "2hddqXNl0LDj2qNdVkpSTM",
+     "bpm": 135,
+     "range": {
+      "low": 62,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.17,
+      3.78,
+      3.83,
+      3.83,
+      3.76
      ],
-     "last_rank": 15,
-     "is_new": false
+     "tags": {
+      "mood": [
+       "party"
+      ],
+      "instrument": [
+       "electricguitar"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "三井ゆきこ"
+      ],
+      "composer": [
+       "林浩司"
+      ],
+      "arranger": [
+       "林浩司"
+      ],
+      "year": "2003",
+      "released": "2003-04-16",
+      "label": "Pony Canyon Inc",
+      "album": "太陽の楽園~Promised Land~ (ぴちぴちピッチオープニングテーマ) - Single",
+      "isrc": "JPPC00300138",
+      "copyright": "℗ Pony Canyon Inc.",
+      "mb": "2f5bbde9-f052-4989-836f-82bd28c6afa5",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "-ERROR",
      "artist": "niki",
      "covers": 1,
@@ -22207,7 +23869,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "I Want It That Way",
      "artist": "Backstreet Boys",
      "covers": 1,
@@ -22280,7 +23942,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "おもかげ",
      "artist": "milet, Aimer & 幾田りら",
      "covers": 1,
@@ -22356,7 +24018,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "どうして",
      "artist": "高瀬統也",
      "covers": 1,
@@ -22414,7 +24076,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "你是不是有點動心",
      "artist": "吳卓源",
      "covers": 1,
@@ -22481,7 +24143,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "掰掰",
      "artist": "持修",
      "covers": 1,
@@ -22563,7 +24225,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "モニタリング",
      "artist": "DECO*27",
      "covers": 1,
@@ -22641,7 +24303,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "BANG!!!",
      "artist": "EGOIST",
      "covers": 1,
@@ -22723,7 +24385,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Magnetic",
      "artist": "ILLIT",
      "covers": 1,
@@ -22793,7 +24455,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "チェリーポップ",
      "artist": "DECO*27",
      "covers": 1,
@@ -22865,7 +24527,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "革命道中",
      "artist": "Aina The End",
      "covers": 1,
@@ -22927,7 +24589,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Luna say maybe",
      "artist": "初星学園 & 月村手毬",
      "covers": 1,
@@ -23011,7 +24673,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "アンノウン・マザーグース",
      "artist": "wowaka",
      "covers": 1,
@@ -23027,6 +24689,33 @@
      "genre": "Rock",
      "apple": "jp/1535624172",
      "art": "Music211/v4/4e/53/4f/4e534f39-292b-a4fc-403a-5b225f096ff0/4547366336511.jpg",
+     "bpm": 114,
+     "range": {
+      "low": 49,
+      "high": 73,
+      "m": {
+       "v": "vhigh"
+      },
+      "f": {
+       "v": "wide"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.85,
+      3.52,
+      3.36,
+      3.56,
+      3.68
+     ],
+     "tags": {
+      "mood": [
+       "danceable"
+      ],
+      "instrument": [
+       "guitar"
+      ]
+     },
      "info": {
       "lyricist": [
        "wowaka"
@@ -23048,7 +24737,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Legends Never Die",
      "artist": "League of Legends Music & Against The Current",
      "covers": 1,
@@ -23111,7 +24800,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "The Everlasting Guilty Crown",
      "artist": "EGOIST",
      "covers": 1,
@@ -23194,9 +24883,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "比翼の羽根",
-     "artist": "",
+     "artist": "eufonius",
      "covers": 1,
      "cover_video": "tux7nfIHOnM",
      "performers": [
@@ -23205,26 +24894,73 @@
        "tux7nfIHOnM"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
-    },
-    {
-     "rank": 15,
-     "title": "漫夜 Sleepless",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "Ny9Z1GE3TS8",
-     "performers": [
-      [
-       "澪Rei",
-       "Ny9Z1GE3TS8"
-      ]
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Anime",
+     "apple": "jp/398118228",
+     "art": "Music124/v4/4a/bb/17/4abb1785-81fb-5a55-10cd-0d80a32bbb88/mzi.yclyevyf.jpg",
+     "spotify": "6FFshKmfm9h5MBpnsRO73c",
+     "bpm": 148,
+     "range": {
+      "low": 64,
+      "high": 78,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "vhigh",
+       "key": 1,
+       "oct": -12
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.24,
+      4.08,
+      4.3,
+      4.07,
+      4.09
      ],
-     "last_rank": 15,
-     "is_new": false
+     "tags": {
+      "mood": [
+       "happy",
+       "danceable",
+       "energetic"
+      ],
+      "instrument": [
+       "electricguitar"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "riya"
+      ],
+      "composer": [
+       "菊地創"
+      ],
+      "arranger": [
+       "菊地創"
+      ],
+      "year": "2010",
+      "released": "2010-10-27",
+      "label": "Kingrecord.Co.,Ltd",
+      "album": "比翼の羽根 - EP",
+      "isrc": "JPKI01617227",
+      "copyright": "℗ 2010Kingrecord.Co.,Ltd.",
+      "mb": "ab56269d-c225-49b8-bfea-60b416ca82c5",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "要不然我們就這樣一萬年",
      "artist": "黃霄雲",
      "covers": 1,
@@ -23306,7 +25042,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "深昏睡",
      "artist": "春野",
      "covers": 1,
@@ -23372,24 +25108,9 @@
      }
     },
     {
-     "rank": 15,
-     "title": "睽違三年再次歌唱,真的...可以聽吧",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "Lrm9IarybdA",
-     "performers": [
-      [
-       "語風薯薯撿到貓 Kazeimo",
-       "Lrm9IarybdA"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false
-    },
-    {
-     "rank": 15,
+     "rank": 19,
      "title": "FIRESTARTER",
-     "artist": "",
+     "artist": "K/DA, League of Legends Music, i-dle & Mimi Webb",
      "covers": 1,
      "cover_video": "0p70ELKq2Cc",
      "performers": [
@@ -23398,11 +25119,62 @@
        "0p70ELKq2Cc"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "K-Pop",
+     "apple": "tw/6813197034",
+     "art": "Music211/v4/93/14/66/9314660a-8ec2-2e26-652b-62c82b14fb80/823375358930_Cover.jpg",
+     "spotify": "6UeSC8jEhf9XmUL8EX2rni",
+     "bpm": 68,
+     "range": {
+      "low": 58,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.13,
+      3.92,
+      3.99,
+      3.9,
+      4.06
+     ],
+     "tags": {
+      "genre": [
+       "Dance-pop"
+      ],
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "year": "2026",
+      "released": "2026-10-18",
+      "label": "Riot Games, Inc",
+      "album": "FIRESTARTER (feat. Sophie Powers, MIYEON & SOYEON) - Single",
+      "isrc": "QZH6S1901232",
+      "copyright": "℗ 2026 Riot Games, Inc.",
+      "mb": "16bda263-969e-4a80-a648-f56ea9c34657",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "不埒な喝采",
      "artist": "ポリスピカデリー",
      "covers": 1,
@@ -23475,7 +25247,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Bunny Girl",
      "artist": "AKASAKI",
      "covers": 1,
@@ -23550,7 +25322,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "FOCUS",
      "artist": "KIRA",
      "covers": 1,
@@ -23612,9 +25384,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Magical Lights",
-     "artist": "",
+     "artist": "NTE10AM",
      "covers": 1,
      "cover_video": "fDPD8V_AHUg",
      "performers": [
@@ -23623,11 +25395,66 @@
        "fDPD8V_AHUg"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Pop",
+     "apple": "us/6763326353",
+     "art": "Music221/v4/9d/d2/50/9dd250be-e31c-26ab-498c-38b028793e09/artwork.jpg",
+     "spotify": "48uSpBZI6NPvC2wVJ39Fj0",
+     "bpm": 126,
+     "range": {
+      "low": 56,
+      "high": 75,
+      "m": {
+       "v": "vhigh",
+       "key": 1,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -3,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.08,
+      4.0,
+      3.96,
+      4.0,
+      3.93
+     ],
+     "tags": {
+      "genre": [
+       "House",
+       "Dance-pop"
+      ],
+      "mood": [
+       "danceable",
+       "party",
+       "happy"
+      ],
+      "instrument": [
+       "synthesizer",
+       "percussion"
+      ]
+     },
+     "info": {
+      "year": "2026",
+      "released": "2026-04-24",
+      "label": "Hotta Studio",
+      "album": "Magical Lights - Single",
+      "isrc": "QZWFN2687541",
+      "copyright": "℗ 2026 Hotta Studio",
+      "mb": "78d72d96-a7b4-49b6-9fca-e1c2f0f9f6bc",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Welcome To MY World",
      "artist": "aespa",
      "covers": 1,
@@ -23692,9 +25519,9 @@
      }
     },
     {
-     "rank": 15,
-     "title": "甲乙丙丁",
-     "artist": "",
+     "rank": 19,
+     "title": "甲乙丙丁Strangers",
+     "artist": "李佳薇",
      "covers": 1,
      "cover_video": "4at-24133A8",
      "performers": [
@@ -23703,11 +25530,64 @@
        "4at-24133A8"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "kkbox": "9aZj43Hd1jmuKdJdYU",
+     "genre": "Mandopop",
+     "apple": "tw/6785801848",
+     "art": "Music221/v4/b6/e6/a5/b6e6a5ec-a86c-aece-ca1f-ee5ca56b3caf/196874568842.jpg",
+     "spotify": "629FqLOdjtsXh5b45FTk43",
+     "bpm": 130,
+     "range": {
+      "low": 60,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.17,
+      4.29,
+      4.24,
+      4.15,
+      4.18
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "year": "2026",
+      "released": "2026-07-02",
+      "label": "Columbia Records China&Hangzhou Starbeat Media Culture Co., Ltd",
+      "album": "甲乙丙丁Strangers - Single",
+      "copyright": "℗ 2026 Columbia Records China&Hangzhou Starbeat Media Culture Co., Ltd",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Be My Guest",
      "artist": "Azari",
      "covers": 1,
@@ -23775,22 +25655,7 @@
      }
     },
     {
-     "rank": 15,
-     "title": "Kyouran Hey Kids!!",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "6JtWRTuyMPo",
-     "performers": [
-      [
-       "Yomiii 悠蜜",
-       "6JtWRTuyMPo"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false
-    },
-    {
-     "rank": 15,
+     "rank": 19,
      "title": "ケイドロ",
      "artist": "",
      "covers": 1,
@@ -23805,7 +25670,7 @@
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "旅人へ",
      "artist": "まつり",
      "covers": 1,
@@ -23874,7 +25739,82 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
+     "title": "狂乱 Hey Kids!!",
+     "artist": "THE ORAL CIGARETTES",
+     "covers": 1,
+     "cover_video": "6JtWRTuyMPo",
+     "performers": [
+      [
+       "Yomiii 悠蜜",
+       "6JtWRTuyMPo"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Rock",
+     "apple": "jp/1838917398",
+     "art": "Music221/v4/39/9b/7c/399b7cf8-7d45-1cf0-8530-8801d6899d76/25UMGIM94011.rgb.jpg",
+     "spotify": "2EHcM94vAEYFlNXXosOHRp",
+     "bpm": 153,
+     "range": {
+      "low": 53,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 4,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.17,
+      4.0,
+      3.96,
+      3.85,
+      3.98
+     ],
+     "tags": {
+      "genre": [
+       "Punk"
+      ],
+      "mood": [
+       "aggressive",
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "electricguitar"
+      ],
+      "vocal": [
+       "male"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "山中拓也"
+      ],
+      "composer": [
+       "山中拓也"
+      ],
+      "year": "2015",
+      "released": "2015-10-02",
+      "label": "A-Sketch Inc",
+      "album": "狂乱 Hey Kids!! - EP",
+      "isrc": "JPJ221500777",
+      "copyright": "℗ 2015 A-Sketch Inc.",
+      "mb": "84d89e0c-b28a-46bf-ac78-4d7e0e84daa7",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 19,
      "title": "INMU KING 中文版",
      "artist": "",
      "covers": 1,
@@ -23889,9 +25829,9 @@
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "This Is Halloween",
-     "artist": "",
+     "artist": "The Citizens of Halloween",
      "covers": 1,
      "cover_video": "zmgE7eXb1Lk",
      "performers": [
@@ -23900,13 +25840,77 @@
        "zmgE7eXb1Lk"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Soundtrack",
+     "apple": "tw/1440662595",
+     "art": "Music126/v4/26/5c/37/265c3733-e0a5-5758-6de0-f6a9f2a1ad6d/06PNDIM00838.rgb.jpg",
+     "spotify": "3TjhLjBbR74kY1MicLTD9n",
+     "bpm": 168,
+     "range": {
+      "low": 40,
+      "high": 75,
+      "m": {
+       "v": "wide"
+      },
+      "f": {
+       "v": "wide"
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.52,
+      3.38,
+      3.4,
+      3.24,
+      3.31
+     ],
+     "tags": {
+      "genre": [
+       "Musical",
+       "Soundtrack"
+      ],
+      "mood": [
+       "relaxed"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "Danny Elfman"
+      ],
+      "composer": [
+       "Danny Elfman"
+      ],
+      "producer": [
+       "Bob Badami",
+       "Danny Elfman",
+       "Richard Kraft"
+      ],
+      "mix": [
+       "Shawn Murphy"
+      ],
+      "recording": [
+       "Robert Fernandez",
+       "Bill Jackson",
+       "Shawn Murphy"
+      ],
+      "year": "1993",
+      "released": "1993-10-12",
+      "label": "Walt Disney Records",
+      "album": "The Nightmare Before Christmas (Special Edition) [Original Motion Picture Soundtrack]",
+      "isrc": "USWD10422982",
+      "copyright": "This Compilation ℗ 2006 Walt Disney Records",
+      "mb": "c3635e4e-6ea8-484a-a809-31b49adee0ac",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Villain",
-     "artist": "",
+     "artist": "Stella Jang",
      "covers": 1,
      "cover_video": "GhiAn1fpP1I",
      "performers": [
@@ -23915,11 +25919,55 @@
        "GhiAn1fpP1I"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "K-Pop",
+     "apple": "us/1506735199",
+     "art": "Music115/v4/2b/e9/e6/2be9e614-f990-e939-e32d-5f546dbb426a/cover_-.jpg",
+     "spotify": "5xouIycayHmjZxeuhXPhgX",
+     "bpm": 109,
+     "range": {
+      "low": 57,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.4,
+      4.38,
+      4.47,
+      4.33,
+      4.14
+     ],
+     "tags": {
+      "mood": [
+       "danceable",
+       "happy"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "year": "2020",
+      "released": "2020-04-07",
+      "label": "GRDL, JS MUSIC",
+      "album": "Stella I",
+      "copyright": "℗ 2020 GRDL, JS MUSIC,under license to Kakao Entertainment",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "キリヱ",
      "artist": "てにをは",
      "covers": 1,
@@ -23984,7 +26032,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "ザムザ",
      "artist": "てにをは",
      "covers": 1,
@@ -24054,9 +26102,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "デビットビット",
-     "artist": "",
+     "artist": "アボガド6",
      "covers": 1,
      "cover_video": "crGFaCXbKgg",
      "performers": [
@@ -24065,11 +26113,66 @@
        "crGFaCXbKgg"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/6810578320",
+     "art": "Music221/v4/27/c2/1e/27c21e39-4772-cc21-e142-c198ffc12312/4570216291470_Cover.jpg",
+     "spotify": "0rRVGPfIWnkBfzGINFLf6b",
+     "bpm": 144,
+     "range": {
+      "low": 42,
+      "high": 69,
+      "m": {
+       "v": "wide"
+      },
+      "f": {
+       "v": "low"
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.06,
+      2.77,
+      2.87,
+      2.76,
+      2.81
+     ],
+     "tags": {
+      "genre": [
+       "Electro",
+       "Techno"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "アボガド6"
+      ],
+      "composer": [
+       "アボガド6"
+      ],
+      "year": "2026",
+      "released": "2026-08-29",
+      "label": "アボガド6",
+      "album": "デビットビット - Single",
+      "isrc": "JPJ222603781",
+      "copyright": "℗ 2026 アボガド6",
+      "mb": "df36f683-4f40-45a6-a222-6df2966732cc",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "心予報",
      "artist": "Eve",
      "covers": 1,
@@ -24151,7 +26254,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "VOIDS",
      "artist": "Pretty Patterns",
      "covers": 1,
@@ -24217,7 +26320,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "DUET",
      "artist": "ZICO & Lilas Ikuta",
      "covers": 1,
@@ -24284,7 +26387,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "I’m Your Treasure Box *あなたは マリンせんちょうを たからばこからみつけた。",
      "artist": "宝鐘マリン",
      "covers": 1,
@@ -24352,7 +26455,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "ジャックポットサッドガール",
      "artist": "syudou",
      "covers": 1,
@@ -24426,22 +26529,7 @@
      }
     },
     {
-     "rank": 15,
-     "title": "日本人妻唱",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "oukmQXuYmEk",
-     "performers": [
-      [
-       "烈芝麻@台日結婚の日本人妻Vtuber_台灣文化學習頻道",
-       "oukmQXuYmEk"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false
-    },
-    {
-     "rank": 15,
+     "rank": 19,
      "title": "キャットラビング",
      "artist": "香椎モイミ",
      "covers": 1,
@@ -24509,7 +26597,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "星の消えた夜に",
      "artist": "Aimer",
      "covers": 1,
@@ -24579,7 +26667,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "さみしいひと",
      "artist": "理芽",
      "covers": 1,
@@ -24656,9 +26744,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "激昂サバイブ Complete Edition",
-     "artist": "",
+     "artist": "フランシュシュ",
      "covers": 1,
      "cover_video": "XEVg2y6Kygg",
      "performers": [
@@ -24667,11 +26755,82 @@
        "XEVg2y6Kygg"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Anime",
+     "apple": "jp/1644821936",
+     "art": "Music122/v4/f7/c6/fb/f7c6fbe9-06a0-1190-6e09-58c0e68ef6d1/ANTCD-A0000008169.jpg",
+     "spotify": "1BguvgbrLjgtRbA18XjswN",
+     "bpm": 212,
+     "range": {
+      "low": 63,
+      "high": 75,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": 2,
+       "oct": -12
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.13,
+      3.82,
+      3.99,
+      3.73,
+      3.87
+     ],
+     "tags": {
+      "genre": [
+       "Heavy Metal",
+       "Alternative Rock"
+      ],
+      "mood": [
+       "aggressive"
+      ],
+      "instrument": [
+       "drums",
+       "synthesizer",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "KOMU",
+       "ma-saya"
+      ],
+      "composer": [
+       "加藤裕介",
+       "KOMU"
+      ],
+      "arranger": [
+       "加藤裕介"
+      ],
+      "mix": [
+       "田中雄司"
+      ],
+      "recording": [
+       "田中雄司"
+      ],
+      "year": "2021",
+      "released": "2021-08-27",
+      "label": "AVEX PICTURES INC",
+      "album": "ゾンビランドサガ リベンジ フランシュシュ The Best Revenge",
+      "isrc": "JPT552100740",
+      "copyright": "℗ 2022 AVEX PICTURES INC.",
+      "mb": "b3958cc1-295c-4132-a5e5-b27275474b65",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "真夜中マーメイド",
      "artist": "=LOVE",
      "covers": 1,
@@ -24742,9 +26901,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "風月吻眉梢",
-     "artist": "",
+     "artist": "禮越",
      "covers": 1,
      "cover_video": "0X7NlC6TOQQ",
      "performers": [
@@ -24753,11 +26912,50 @@
        "0X7NlC6TOQQ"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "華語流行樂",
+     "apple": "tw/1835989609",
+     "art": "Music211/v4/79/be/58/79be58e7-f0a5-d8f2-f023-c731a20d65cf/4896004085503.jpg",
+     "bpm": 93,
+     "range": {
+      "low": 53,
+      "high": 67,
+      "m": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.65,
+      4.59,
+      4.58,
+      4.52,
+      4.47
+     ],
+     "tags": {
+      "mood": [
+       "danceable"
+      ]
+     },
+     "info": {
+      "year": "2025",
+      "released": "2025-06-30",
+      "label": "Nevermind",
+      "album": "風月吻眉梢 - Single",
+      "copyright": "℗ 2025 Nevermind",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "MirroR",
      "artist": "",
      "covers": 1,
@@ -24772,7 +26970,7 @@
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "愛言葉IV",
      "artist": "DECO*27",
      "covers": 1,
@@ -24845,7 +27043,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Standing Next to You",
      "artist": "Jung Kook",
      "covers": 1,
@@ -24914,7 +27112,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "T.B.H",
      "artist": "QWER",
      "covers": 1,
@@ -24980,83 +27178,7 @@
      }
     },
     {
-     "rank": 15,
-     "title": "漫夜",
-     "artist": "澪Rei",
-     "covers": 1,
-     "cover_video": "5wsfKFYzGSk",
-     "performers": [
-      [
-       "玥珞Yueluo",
-       "5wsfKFYzGSk"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false,
-     "genre": "Mandopop",
-     "apple": "tw/1719594575",
-     "art": "Music126/v4/ee/c8/42/eec842a9-51e6-2470-16b9-0aa53feb810f/4711508061498.jpg",
-     "spotify": "6dOnFqtCLqXo6ThacYxJjz",
-     "bpm": 100,
-     "range": {
-      "low": 58,
-      "high": 75,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -3,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.47,
-      4.44,
-      4.39,
-      4.33,
-      4.28
-     ],
-     "tags": {
-      "genre": [
-       "Dance-pop"
-      ],
-      "mood": [
-       "relaxed"
-      ],
-      "instrument": [
-       "electricguitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "澪Rei"
-      ],
-      "composer": [
-       "澪Rei"
-      ],
-      "arranger": [
-       "蘇品嘉Carnival"
-      ],
-      "year": "2023",
-      "released": "2023-12-15",
-      "label": "奇洱文創有限公司",
-      "album": "漫夜 Sleepless",
-      "isrc": "TWHG32300055",
-      "type": "國語流行專輯",
-      "copyright": "℗ 2023 子午計畫有限公司/Meridian Project Ltd.",
-      "ncl": 487884,
-      "src": [
-       "ncl",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 15,
+     "rank": 19,
      "title": "The Story of Us",
      "artist": "milet",
      "covers": 1,
@@ -25128,7 +27250,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "ACTOR",
      "artist": "友成空",
      "covers": 1,
@@ -25187,7 +27309,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "海鳴り",
      "artist": "katawara",
      "covers": 1,
@@ -25249,9 +27371,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Pentas",
-     "artist": "",
+     "artist": "アルランディス, 律可, 夕刻ロベル, 影山シエン & 荒咬オウガ",
      "covers": 1,
      "cover_video": "SzNh2mUooQ0",
      "performers": [
@@ -25260,11 +27382,62 @@
        "SzNh2mUooQ0"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/1597567773",
+     "art": "Music116/v4/1f/1c/ed/1f1ced56-1fad-d733-9f1b-33674e3c82fb/4582622500527_art.jpg",
+     "spotify": "1cfMvayH3A4PewOiIS80CR",
+     "bpm": 120,
+     "range": {
+      "low": 57,
+      "high": 69,
+      "m": {
+       "v": "high",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.25,
+      4.03,
+      4.14,
+      4.01,
+      4.09
+     ],
+     "tags": {
+      "genre": [
+       "Synth-pop"
+      ],
+      "mood": [
+       "danceable",
+       "happy"
+      ],
+      "instrument": [
+       "synthesizer",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "year": "2021",
+      "released": "2021-12-01",
+      "label": "cover corp",
+      "album": "Pentas - Single",
+      "isrc": "JPV752206272",
+      "copyright": "℗ 2021 cover corp.",
+      "mb": "57dc0b8e-d741-440a-97b0-b6fbc0816b14",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Song for...",
      "artist": "ROOKiEZ is PUNK'D",
      "covers": 1,
@@ -25337,7 +27510,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "三時のキス",
      "artist": "ロクデナシ",
      "covers": 1,
@@ -25419,7 +27592,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "螺旋",
      "artist": "9Lana",
      "covers": 1,
@@ -25503,7 +27676,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "彩色復活券",
      "artist": "黃齡",
      "covers": 1,
@@ -25565,80 +27738,9 @@
      }
     },
     {
-     "rank": 15,
-     "title": "モエチャッカファイア",
-     "artist": "弌誠",
-     "covers": 1,
-     "cover_video": "EP9IJxkFlY0",
-     "performers": [
-      [
-       "赫金 Hülgen",
-       "EP9IJxkFlY0"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false,
-     "genre": "Rock",
-     "apple": "jp/1755481328",
-     "art": "Music211/v4/e1/93/6e/e1936efd-cfd4-e1d0-f2e1-27fc0b78d0f2/4988021041973.png",
-     "spotify": "43CMcyGeImlZjy1oN0NVNG",
-     "bpm": 163,
-     "range": {
-      "low": 42,
-      "high": 59,
-      "m": {
-       "v": "low",
-       "key": 3,
-       "oct": 0
-      },
-      "f": {
-       "v": "low",
-       "key": 0,
-       "oct": 12
-      },
-      "fit": "m"
-     },
-     "aes": [
-      3.92,
-      3.51,
-      3.57,
-      3.63,
-      3.65
-     ],
-     "tags": {
-      "mood": [
-       "party",
-       "danceable"
-      ],
-      "instrument": [
-       "synthesizer",
-       "guitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "弌誠"
-      ],
-      "composer": [
-       "弌誠"
-      ],
-      "year": "2024",
-      "released": "2024-07-19",
-      "label": "issey",
-      "album": "モエチャッカファイア - Single",
-      "isrc": "JPVP02409701",
-      "copyright": "℗ 2024 issey",
-      "mb": "98891be1-4d96-43ab-90f7-a76e4e258c47",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 15,
+     "rank": 19,
      "title": "中華料理屋の酢豚が食べたい",
-     "artist": "",
+     "artist": "琳子",
      "covers": 1,
      "cover_video": "1dqhBKeKr70",
      "performers": [
@@ -25647,11 +27749,62 @@
        "1dqhBKeKr70"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/1778931921",
+     "art": "Music211/v4/4b/b0/eb/4bb0ebba-af49-bc8f-3662-06bffc726e50/4571640406959_cover.png",
+     "spotify": "4V6SOpJTzJALfNivDuouLJ",
+     "bpm": 130,
+     "range": {
+      "low": 58,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.55,
+      4.33,
+      4.28,
+      4.36,
+      4.21
+     ],
+     "tags": {
+      "genre": [
+       "Pop Rock",
+       "Synth-pop"
+      ],
+      "mood": [
+       "danceable",
+       "energetic"
+      ],
+      "instrument": [
+       "synthesizer"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "year": "2024",
+      "released": "2024-11-23",
+      "label": "rinko",
+      "album": "中華料理屋の酢豚が食べたい - Single",
+      "copyright": "℗ 2024 rinko",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "少女A",
      "artist": "椎名もた",
      "covers": 1,
@@ -25720,7 +27873,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "夢醒時分",
      "artist": "陳淑樺",
      "covers": 1,
@@ -25794,7 +27947,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "打上花火",
      "artist": "米津玄師",
      "covers": 1,
@@ -25875,7 +28028,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "跳樓機",
      "artist": "LBI利比",
      "covers": 1,
@@ -25936,9 +28089,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "嘆雲兮",
-     "artist": "",
+     "artist": "鞠婧禕",
      "covers": 1,
      "cover_video": "MEAFZZxHSgs",
      "performers": [
@@ -25947,11 +28100,61 @@
        "MEAFZZxHSgs"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "電視原聲帶",
+     "apple": "tw/1703177157",
+     "art": "Music116/v4/0c/90/38/0c903878-0e60-a71f-6469-1b9adc483972/cover.jpg",
+     "bpm": 70,
+     "range": {
+      "low": 57,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.57,
+      4.45,
+      4.44,
+      4.4,
+      4.38
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "year": "2018",
+      "released": "2018-07-03",
+      "label": "杰思國際娛樂",
+      "album": "嘆雲兮(電視劇《芸汐傳》片尾曲)",
+      "isrc": "TWCT51716323",
+      "copyright": "℗ 2018 上海丝芭文化传媒集团有限公司",
+      "ncl": 215012,
+      "src": [
+       "ncl",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "ファンサ",
      "artist": "HoneyWorks",
      "covers": 1,
@@ -26020,7 +28223,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "蝶々結び",
      "artist": "Aimer",
      "covers": 1,
@@ -26104,7 +28307,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "鷲峰良",
      "artist": "",
      "covers": 1,
@@ -26119,7 +28322,7 @@
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Departures",
      "artist": "EGOIST",
      "covers": 1,
@@ -26194,7 +28397,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "不系舟",
      "artist": "Braska",
      "covers": 1,
@@ -26250,7 +28453,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "小夜子",
      "artist": "みきとP",
      "covers": 1,
@@ -26326,7 +28529,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Anytime Anywhere",
      "artist": "milet",
      "covers": 1,
@@ -26400,9 +28603,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "STAGE OF SEKAI",
-     "artist": "",
+     "artist": "針原 翼(はりーP)",
      "covers": 1,
      "cover_video": "n4e0Ze-tT7M",
      "performers": [
@@ -26411,13 +28614,61 @@
        "n4e0Ze-tT7M"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "ポップ",
+     "apple": "jp/1610956599",
+     "art": "Music116/v4/36/db/7c/36db7c4e-250c-24b1-f729-e24d10f84df9/4511820-95503.jpg",
+     "spotify": "0QHQJ7CXzo2Cb2vKQgcr5F",
+     "bpm": 95,
+     "range": {
+      "low": 57,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.23,
+      4.01,
+      3.89,
+      3.93,
+      3.9
+     ],
+     "tags": {
+      "mood": [
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "year": "2022",
+      "released": "2022-03-09",
+      "label": "針原 翼（はりーP） / CFM inc",
+      "album": "STAGE OF SEKAI - Single",
+      "copyright": "℗ 2022 針原 翼（はりーP） / CFM inc.",
+      "mb": "b80b304d-0ec2-4252-80c5-48b47a9d9546",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
-     "title": "Windy Summer",
-     "artist": "",
+     "rank": 19,
+     "title": "WINDY SUMMER",
+     "artist": "杏里",
      "covers": 1,
      "cover_video": "GOpQdGefnic",
      "performers": [
@@ -26426,13 +28677,69 @@
        "GOpQdGefnic"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/283306773",
+     "art": "Music124/v4/72/26/5d/72265d48-d844-8217-1944-288436a50820/mzi.jgyybcqg.jpg",
+     "spotify": "7fgmo2cHGzWLexkRhBeECj",
+     "bpm": 107,
+     "range": {
+      "low": 59,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.33,
+      4.06,
+      4.09,
+      3.93,
+      3.93
+     ],
+     "tags": {
+      "genre": [
+       "City Pop",
+       "Soul"
+      ],
+      "mood": [
+       "danceable"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "角松敏生"
+      ],
+      "composer": [
+       "角松敏生"
+      ],
+      "arranger": [
+       "角松敏生"
+      ],
+      "year": "1983",
+      "released": "1983-12-05",
+      "label": "FOR LIFE MUSIC ENTERTAINMENT, INC",
+      "album": "Timely!!",
+      "isrc": "JPFL08310240",
+      "copyright": "℗ 1983 FOR LIFE MUSIC ENTERTAINMENT, INC.",
+      "mb": "edc6ff82-3eac-4468-a2a1-c2d0e7c9747f",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "一個人想著一個人",
-     "artist": "",
+     "artist": "曾沛慈",
      "covers": 1,
      "cover_video": "8r0dEohNDYQ",
      "performers": [
@@ -26441,11 +28748,63 @@
        "8r0dEohNDYQ"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "kkbox": "8sXF4g7NV0ZqkyYDDr",
+     "genre": "Mandopop",
+     "apple": "tw/597217626",
+     "art": "Music115/v4/10/2f/a2/102fa228-bd75-572b-7555-e42e953a90c0/825646472130.jpg",
+     "spotify": "3n3zzFH7zzO0gJNaw4RKSm",
+     "bpm": 68,
+     "range": {
+      "low": 53,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
+       "key": -4,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.39,
+      4.18,
+      4.24,
+      4.15,
+      4.14
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "year": "2013",
+      "released": "2013-01-18",
+      "label": "Comic International Productions Co., Ltd",
+      "album": "終極一班2 (電視原聲帶)",
+      "copyright": "℗ 2013 Comic International Productions Co., Ltd.",
+      "mb": "7969dd96-1029-445d-a28a-b85f529b385a",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Mela!",
      "artist": "緑黃色社會",
      "covers": 1,
@@ -26533,7 +28892,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "心月辭·何所往",
      "artist": "鳴潮先約電台 & 蘇詩丁",
      "covers": 1,
@@ -26592,7 +28951,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "点描の唄",
      "artist": "Mrs. GREEN APPLE",
      "covers": 1,
@@ -26666,7 +29025,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "褪黑素",
      "artist": "江皓南",
      "covers": 1,
@@ -26729,7 +29088,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "自己肯定感爆上げ↑↑しゅきしゅきソング",
      "artist": "初星学園 & 藤田ことね",
      "covers": 1,
@@ -26798,9 +29157,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Alice in N.Y.",
-     "artist": "",
+     "artist": "ひとしずく×やま△",
      "covers": 1,
      "cover_video": "b9AEhGlkslg",
      "performers": [
@@ -26809,11 +29168,59 @@
        "b9AEhGlkslg"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "ポップ",
+     "apple": "jp/1547923874",
+     "art": "Music124/v4/2f/81/be/2f81bee7-7ef6-f8ec-5bcd-d5752397ada6/4511820-95209.jpg",
+     "spotify": "1iPRe1ptuXReCWKRjzjelt",
+     "bpm": 138,
+     "range": {
+      "low": 56,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 1,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.43,
+      3.28,
+      3.21,
+      3.24,
+      3.34
+     ],
+     "tags": {
+      "genre": [
+       "Euro House"
+      ],
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "year": "2021",
+      "released": "2021-01-20",
+      "label": "ひとしずく×やま△ / CFM inc",
+      "album": "If the world3",
+      "copyright": "℗ 2019 ひとしずく×やま△ / CFM inc.",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Episode X",
      "artist": "Ado",
      "covers": 1,
@@ -26870,7 +29277,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "SAYONARA MAYBE",
      "artist": "NOMELON NOLEMON",
      "covers": 1,
@@ -26947,7 +29354,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "我又不是女超人",
      "artist": "孫盛希",
      "covers": 1,
@@ -27026,7 +29433,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "ブレーメン",
      "artist": "ヨルシカ",
      "covers": 1,
@@ -27089,7 +29496,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "愛你",
      "artist": "王心凌",
      "covers": 1,
@@ -27165,9 +29572,9 @@
      }
     },
     {
-     "rank": 15,
-     "title": "旋轉木馬-米爺 x 黃淑蔓 Feanna Wong 旋轉木馬",
-     "artist": "",
+     "rank": 19,
+     "title": "旋轉木馬",
+     "artist": "米爺 & 黃淑蔓",
      "covers": 1,
      "cover_video": "_oZU-NXYuRc",
      "performers": [
@@ -27176,11 +29583,51 @@
        "_oZU-NXYuRc"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "粵語流行樂",
+     "apple": "tw/6789835836",
+     "art": "Music211/v4/df/fa/de/dffadeeb-b441-d6e9-7a1a-545e75b3bb42/754213536251.jpg",
+     "spotify": "5YOyplpxGqOuxDr0BlQI0u",
+     "bpm": 160,
+     "range": {
+      "low": 49,
+      "high": 74,
+      "m": {
+       "v": "vhigh"
+      },
+      "f": {
+       "v": "wide"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.01,
+      3.82,
+      4.04,
+      3.89,
+      3.9
+     ],
+     "tags": {
+      "mood": [
+       "party",
+       "happy",
+       "energetic"
+      ]
+     },
+     "info": {
+      "year": "2026",
+      "released": "2026-07-13",
+      "label": "JFFT",
+      "album": "旋轉木馬 - Single",
+      "copyright": "℗ JFFT",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "雪の音",
      "artist": "Novelbright",
      "covers": 1,
@@ -27242,7 +29689,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "VII. THE RUST A.A",
      "artist": "茅原実里",
      "covers": 1,
@@ -27307,7 +29754,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "ロミオとシンデレラ",
      "artist": "doriko",
      "covers": 1,
@@ -27372,7 +29819,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "WDA",
      "artist": "aespa",
      "covers": 1,
@@ -27441,7 +29888,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "ビビデバ",
      "artist": "星街すいせい",
      "covers": 1,
@@ -27525,9 +29972,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "不小心愛上你",
-     "artist": "",
+     "artist": "甜約翰",
      "covers": 1,
      "cover_video": "Do_WaG1ymdY",
      "performers": [
@@ -27536,11 +29983,66 @@
        "Do_WaG1ymdY"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "流行樂/搖滾",
+     "apple": "tw/1650918474",
+     "art": "Music112/v4/26/61/20/266120d3-aac8-559c-498d-e5dc8302cdf8/193017076639.jpg",
+     "spotify": "49vNlEFxO7Uv95ZNC9stIP",
+     "bpm": 130,
+     "range": {
+      "low": 47,
+      "high": 62,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": -2,
+       "oct": 12
+      },
+      "fit": "m"
+     },
+     "aes": [
+      4.27,
+      3.97,
+      4.15,
+      4.05,
+      3.82
+     ],
+     "tags": {
+      "mood": [
+       "relaxed"
+      ],
+      "instrument": [
+       "guitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "石裕獎",
+       "魏如萱"
+      ],
+      "composer": [
+       "石裕獎"
+      ],
+      "year": "2022",
+      "released": "2022-10-13",
+      "label": "街聲股份有限公司",
+      "album": "不小心愛上你 Accidentally in Love ft. 魏如萱 waa wei",
+      "isrc": "TWAE32204314",
+      "maker": "好用功有限公司",
+      "type": "國語流行專輯",
+      "copyright": "℗ 2022 WORKAHOLIC CO., LTD.",
+      "ncl": 424978,
+      "src": [
+       "ncl",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "僕が死のうと思ったのは",
      "artist": "中島 美嘉",
      "covers": 1,
@@ -27615,9 +30117,9 @@
      }
     },
     {
-     "rank": 15,
-     "title": "夏季紀念Cover 夏祭り",
-     "artist": "",
+     "rank": 19,
+     "title": "夏祭り",
+     "artist": "Whiteberry",
      "covers": 1,
      "cover_video": "Dw4eix1mdmU",
      "performers": [
@@ -27626,13 +30128,69 @@
        "Dw4eix1mdmU"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/1536722730",
+     "art": "Music124/v4/4a/65/c6/4a65c6ef-28b7-fb93-93dc-8b6c764786ed/jacket_MHCL01398B00Z_550.jpg",
+     "spotify": "6rDJe5gVgAunlkaSY1vnAF",
+     "bpm": 141,
+     "range": {
+      "low": 59,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.23,
+      4.05,
+      4.17,
+      3.99,
+      3.97
+     ],
+     "tags": {
+      "mood": [
+       "danceable",
+       "energetic"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "破矢ジンタ"
+      ],
+      "composer": [
+       "破矢ジンタ"
+      ],
+      "arranger": [
+       "坂井紀雄"
+      ],
+      "year": "1990",
+      "released": "1990-08-29",
+      "label": "Sony Music Entertainment (Japan) Inc",
+      "album": "GOLDEN☆BEST  Whiteberry",
+      "isrc": "JPSR00004043",
+      "copyright": "℗ 2008 Sony Music Entertainment (Japan) Inc.",
+      "mb": "b685ffc2-e6dd-4ace-976c-da61fc2d6a03",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
-     "title": "夜盤陷阱",
-     "artist": "",
+     "rank": 19,
+     "title": "Teeth",
+     "artist": "5 Seconds of Summer",
      "covers": 1,
      "cover_video": "Bka2Vp6N4lY",
      "performers": [
@@ -27641,11 +30199,79 @@
        "Bka2Vp6N4lY"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Pop",
+     "apple": "tw/1474712488",
+     "art": "Music115/v4/c2/48/e7/c248e777-751b-e385-fe9d-a02bac5fe6eb/19UMGIM68919.rgb.jpg",
+     "spotify": "3NxWJWftvkstyxvb1pZlFo",
+     "bpm": 139,
+     "range": {
+      "low": 61,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.37,
+      4.27,
+      4.33,
+      4.12,
+      4.21
+     ],
+     "tags": {
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "Louis Bell",
+       "Gillian Gilbert",
+       "Luke Hemmings",
+       "Peter Hook",
+       "Ashton Irwin",
+       "Stephen Morris"
+      ],
+      "composer": [
+       "Louis Bell",
+       "Gillian Gilbert",
+       "Luke Hemmings",
+       "Peter Hook",
+       "Ashton Irwin",
+       "Stephen Morris"
+      ],
+      "producer": [
+       "Louis Bell",
+       "Andrew Watt"
+      ],
+      "year": "2019",
+      "released": "2019-08-21",
+      "label": "Interscope Records",
+      "album": "13 Reasons Why (Season 3)",
+      "isrc": "USUG11902528",
+      "copyright": "This Compilation ℗ 2019 Interscope Records",
+      "mb": "3a90cd8c-1e01-4e89-bae1-7b51d47b5916",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "来世で会おう",
      "artist": "さユり",
      "covers": 1,
@@ -27720,7 +30346,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "小喋日和",
      "artist": "FantasticYouth",
      "covers": 1,
@@ -27794,9 +30420,9 @@
      }
     },
     {
-     "rank": 15,
-     "title": "On the Rocks",
-     "artist": "",
+     "rank": 19,
+     "title": "on the rocks",
+     "artist": "OSTER project",
      "covers": 1,
      "cover_video": "jHEhKrx6wjU",
      "performers": [
@@ -27805,11 +30431,65 @@
        "jHEhKrx6wjU"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/858270700",
+     "art": "Music114/v4/08/a1/27/08a12701-da52-fad3-7c2f-a1f2da5b2391/SCGA-00002.jpg",
+     "spotify": "5oUBjW4Bc69fcYBak14CyO",
+     "bpm": 150,
+     "range": {
+      "low": 54,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 3,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.85,
+      3.39,
+      3.38,
+      3.5,
+      3.34
+     ],
+     "tags": {
+      "mood": [
+       "happy",
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "OSTER project"
+      ],
+      "composer": [
+       "OSTER project"
+      ],
+      "year": "2014",
+      "released": "2014-04-23",
+      "label": "Subcul-rise Record",
+      "album": "Attractive Museum",
+      "isrc": "JPT361400011",
+      "copyright": "℗ 2014 Subcul-rise Record",
+      "mb": "fc8e34e1-90c9-4eca-9d8b-af201603407f",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Virtual Insanity",
      "artist": "Jamiroquai",
      "covers": 1,
@@ -27879,7 +30559,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "千鳥",
      "artist": "ヨルシカ",
      "covers": 1,
@@ -27957,7 +30637,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "唯一",
      "artist": "告五人",
      "covers": 1,
@@ -28040,7 +30720,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "想成為守護你的那個人",
      "artist": "",
      "covers": 1,
@@ -28055,7 +30735,7 @@
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "Lulala! Lululala!",
      "artist": "鳴潮先約電台 & Maggie 麥吉",
      "covers": 1,
@@ -28118,7 +30798,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "セプテンバーさん",
      "artist": "Aimer",
      "covers": 1,
@@ -28204,7 +30884,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "恋愛裁判",
      "artist": "40mP",
      "covers": 1,
@@ -28269,22 +30949,7 @@
      }
     },
     {
-     "rank": 15,
-     "title": "もえちゃっかふぁいあ",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "IRIO2bWta7E",
-     "performers": [
-      [
-       "迷夜夜",
-       "IRIO2bWta7E"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false
-    },
-    {
-     "rank": 15,
+     "rank": 19,
      "title": "天行九歌",
      "artist": "霍尊",
      "covers": 1,
@@ -28346,9 +31011,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "最上級にかわいいの!",
-     "artist": "",
+     "artist": "超ときめき♡宣伝部",
      "covers": 1,
      "cover_video": "BGKFnpkrylY",
      "performers": [
@@ -28357,11 +31022,60 @@
        "BGKFnpkrylY"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/1722220691",
+     "art": "Music126/v4/10/c0/71/10c071fc-ba46-f126-3573-6ba1dc478f6b/ANTCD-A0000012283.jpg",
+     "spotify": "3Ac9x7tA96I5xUmZTDuqMX",
+     "bpm": 168,
+     "range": {
+      "low": 55,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
+       "key": 2,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.21,
+      4.09,
+      4.14,
+      4.09,
+      4.13
+     ],
+     "tags": {
+      "mood": [
+       "danceable",
+       "happy"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "コレサワ"
+      ],
+      "composer": [
+       "コレサワ"
+      ],
+      "year": "2024",
+      "released": "2024-05-29",
+      "label": "AVEX MUSIC CREATIVE INC",
+      "album": "ときめく恋と青春",
+      "copyright": "℗ 2024 AVEX MUSIC CREATIVE INC.",
+      "mb": "ff35a522-5d63-48c6-8ce5-67039ca8249a",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "猫日",
      "artist": "suis from ヨルシカ",
      "covers": 1,
@@ -28436,9 +31150,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "ギビュリタ",
-     "artist": "",
+     "artist": "Vell",
      "covers": 1,
      "cover_video": "xpqjqww0_R8",
      "performers": [
@@ -28447,13 +31161,71 @@
        "xpqjqww0_R8"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/1709071059",
+     "art": "Music116/v4/44/f4/9d/44f49de3-d642-d041-1ca9-38d1caec2fed/PA00123616_0_170899_jacket.jpg",
+     "spotify": "1Bj13mppGGEf8p3psium6K",
+     "bpm": 131,
+     "range": {
+      "low": 60,
+      "high": 76,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -4,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.48,
+      3.16,
+      3.14,
+      3.17,
+      3.2
+     ],
+     "tags": {
+      "genre": [
+       "Dance-pop"
+      ],
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "Vell"
+      ],
+      "composer": [
+       "Vell"
+      ],
+      "year": "2023",
+      "released": "2023-08-04",
+      "label": "Vell",
+      "album": "ギビュリタ - Single",
+      "copyright": "℗ 2023 Vell",
+      "mb": "1faaad8e-7498-4202-b6fe-e6ba01640a77",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "ミカヅキ",
-     "artist": "",
+     "artist": "さユり",
      "covers": 1,
      "cover_video": "PQ-3-uhPaLs",
      "performers": [
@@ -28462,11 +31234,78 @@
        "PQ-3-uhPaLs"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "ロック",
+     "apple": "jp/1536015134",
+     "art": "Music114/v4/b8/bf/10/b8bf10cc-5a56-22f3-0b36-bc174b0f1610/jacket_BVXX00702B00Z_550.jpg",
+     "spotify": "4REdESsPwdig5dM8wwn3bH",
+     "bpm": 126,
+     "range": {
+      "low": 61,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.17,
+      4.08,
+      4.12,
+      4.03,
+      4.02
+     ],
+     "tags": {
+      "mood": [
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "electricguitar"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "さユり"
+      ],
+      "composer": [
+       "さユり"
+      ],
+      "arranger": [
+       "江口亮"
+      ],
+      "mix": [
+       "浦本雅史"
+      ],
+      "recording": [
+       "浦本雅史"
+      ],
+      "year": "2015",
+      "released": "2015-08-26",
+      "label": "Sony Music Entertainment (Japan) Inc",
+      "album": "ミカヅキ-special edition - Single",
+      "isrc": "JPU901502275",
+      "copyright": "℗ 2015 Sony Music Entertainment (Japan) Inc.",
+      "mb": "c9b55958-eb50-4336-b376-4e05c7924ee2",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "一輪の花",
      "artist": "HIGH AND MIGHTY COLOR",
      "covers": 1,
@@ -28539,9 +31378,9 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "星の唄",
-     "artist": "",
+     "artist": "buzzG & メグッポイド",
      "covers": 1,
      "cover_video": "2OPDLsaYWKc",
      "performers": [
@@ -28550,11 +31389,56 @@
        "2OPDLsaYWKc"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "ポップ",
+     "apple": "jp/1741494907",
+     "art": "Music211/v4/bc/6c/63/bc6c63f3-c285-6a18-49f3-d184a3a36e55/4511820-60193.jpg",
+     "spotify": "1cDVZP5vPQzUBlPfmbxSoY",
+     "bpm": 105,
+     "range": {
+      "low": 55,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 2,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.94,
+      3.66,
+      3.75,
+      3.67,
+      3.49
+     ],
+     "tags": {
+      "mood": [
+       "happy"
+      ]
+     },
+     "info": {
+      "year": "2011",
+      "released": "2011-06-29",
+      "label": "buzzG",
+      "album": "THE WALL",
+      "isrc": "JPVI01111170",
+      "copyright": "℗ 2024 buzzG",
+      "mb": "5920e9dd-23f5-4413-9b11-3e5a834f9c74",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "I still",
      "artist": "milet",
      "covers": 1,
@@ -28625,24 +31509,9 @@
      }
     },
     {
-     "rank": 15,
-     "title": "不愛就不愛",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "prXzgOY6uz0",
-     "performers": [
-      [
-       "林拉米",
-       "prXzgOY6uz0"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false
-    },
-    {
-     "rank": 15,
-     "title": "兩萬感謝~ 了Letter Song.ᐟ來看小小給你的信吧",
-     "artist": "",
+     "rank": 19,
+     "title": "letter song",
+     "artist": "doriko feat.初音ミク",
      "covers": 1,
      "cover_video": "hKKpM_9eX5s",
      "performers": [
@@ -28651,11 +31520,143 @@
        "hKKpM_9eX5s"
       ]
      ],
-     "last_rank": 15,
-     "is_new": false
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/1148047019",
+     "art": "Music124/v4/c3/a8/a4/c3a8a4c2-c517-7b29-fb2e-78c4a81c6f89/JBCZ-9033.jpg",
+     "bpm": 123,
+     "range": {
+      "low": 60,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.11,
+      4.0,
+      4.16,
+      4.04,
+      3.77
+     ],
+     "tags": {
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "doriko"
+      ],
+      "composer": [
+       "doriko"
+      ],
+      "year": "2009",
+      "released": "2009-03-25",
+      "label": "Being,INC",
+      "album": "doriko BEST 2008-2016 (feat. Hatsune Miku)",
+      "copyright": "℗ Being,INC.",
+      "mb": "f35dd568-71b8-4ebb-86ba-43cb4e3f54cd",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
-     "rank": 15,
+     "rank": 19,
+     "title": "不愛就不愛",
+     "artist": "艾薇",
+     "covers": 1,
+     "cover_video": "prXzgOY6uz0",
+     "performers": [
+      [
+       "林拉米",
+       "prXzgOY6uz0"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "kkbox": "HZEdODdiEYKflMA1Jk",
+     "genre": "Mandopop",
+     "apple": "tw/1806088704",
+     "art": "Music211/v4/ab/d0/fe/abd0fe91-51d8-3ea1-0489-2c0949496dfe/25UMGIM41107.rgb.jpg",
+     "spotify": "3ZILOOFldKtW2C7sD3MYXi",
+     "bpm": 85,
+     "range": {
+      "low": 60,
+      "high": 75,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -3,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.4,
+      4.21,
+      4.35,
+      4.14,
+      4.21
+     ],
+     "tags": {
+      "genre": [
+       "Gothic Metal",
+       "Symphonic Rock"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "陳芷儀",
+       "温曼尼"
+      ],
+      "composer": [
+       "艾薇",
+       "于修"
+      ],
+      "arranger": [
+       "于修"
+      ],
+      "producer": [
+       "阿弟仔"
+      ],
+      "year": "2024",
+      "released": "2024-11-02",
+      "label": "環球國際唱片股份有限公司",
+      "album": "不愛就不愛",
+      "isrc": "TWUM72400124",
+      "maker": "喜鵲娛樂股份有限公司",
+      "type": "國語流行專輯",
+      "copyright": "℗ 2025 MAGPIE Entertainment Ltd.",
+      "ncl": 529387,
+      "src": [
+       "ncl",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 19,
      "title": "心拍数#0822",
      "artist": "蝶々P",
      "covers": 1,
@@ -28725,7 +31726,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "クリームソーダとシャンデリア",
      "artist": "Mei & Henrii",
      "covers": 1,
@@ -28793,7 +31794,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 19,
      "title": "夜の女王の狼たち",
      "artist": "未来古代楽団",
      "covers": 1,
@@ -28861,7 +31862,7 @@
    ],
    "period_key": "2026-09-18_2026-12-16",
    "rank_change": "history",
-   "fetched_at": "2026-12-16T07:15:34+08:00",
+   "fetched_at": "2026-12-16T11:53:42+08:00",
    "stale": false
   }
  ]

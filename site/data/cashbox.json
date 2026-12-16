@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "ktv",
  "site_url": "https://www.cashboxparty.com/",
- "checked_at": "2026-12-16T07:07:01+08:00",
+ "checked_at": "2026-12-16T11:46:54+08:00",
  "errors": [],
  "charts": [
   {
@@ -2031,7 +2031,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-16T07:06:56+08:00",
+   "fetched_at": "2026-12-16T11:46:50+08:00",
    "stale": false
   },
   {
@@ -3556,6 +3556,32 @@
      "genre": "Mandopop",
      "apple": "tw/1813891390",
      "art": "Music221/v4/6b/41/e8/6b41e8c7-4604-6160-9ba6-a3a03433ecc6/4894965731606.jpg",
+     "bpm": 127,
+     "range": {
+      "low": 55,
+      "high": 69,
+      "m": {
+       "v": "high",
+       "key": 2,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.19,
+      3.21,
+      3.14,
+      3.1,
+      3.15
+     ],
+     "tags": {
+      "instrument": [
+       "synthesizer"
+      ]
+     },
      "info": {
       "lyricist": [
        "陳明章"
@@ -3969,7 +3995,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-16T07:06:56+08:00",
+   "fetched_at": "2026-12-16T11:46:50+08:00",
    "stale": false
   },
   {
@@ -5813,7 +5839,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-16T07:06:59+08:00",
+   "fetched_at": "2026-12-16T11:46:52+08:00",
    "stale": false
   },
   {
@@ -7597,7 +7623,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-16T07:06:59+08:00",
+   "fetched_at": "2026-12-16T11:46:52+08:00",
    "stale": false
   },
   {
@@ -9623,7 +9649,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-16T07:06:59+08:00",
+   "fetched_at": "2026-12-16T11:46:52+08:00",
    "stale": false
   },
   {
@@ -11488,7 +11514,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-16T07:07:01+08:00",
+   "fetched_at": "2026-12-16T11:46:54+08:00",
    "stale": false
   },
   {
@@ -13179,7 +13205,7 @@
    ],
    "period_key": "2026-12-08_2026-12-14",
    "rank_change": "site",
-   "fetched_at": "2026-12-16T07:07:01+08:00",
+   "fetched_at": "2026-12-16T11:46:54+08:00",
    "stale": false
   }
  ]
