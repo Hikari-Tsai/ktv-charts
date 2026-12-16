@@ -408,6 +408,7 @@ class SpotifyTest(unittest.TestCase):
             with mock.patch.dict("os.environ", {"SPOTIFY_CLIENT_ID": "id", "SPOTIFY_CLIENT_SECRET": "s"}), \
                     mock.patch.object(spotify, "paused_until", return_value=now), \
                     mock.patch.object(spotify, "get_token") as token, \
+                    mock.patch.object(spotify, "fill_art", return_value=(0, 0)), \
                     mock.patch.object(enrich, "apply_files", return_value={}):
                 spotify.main([])
             token.assert_not_called()
@@ -415,10 +416,34 @@ class SpotifyTest(unittest.TestCase):
     def test_main_without_secrets_skips_network(self):
         with mock.patch.dict("os.environ", {"SPOTIFY_CLIENT_ID": "", "SPOTIFY_CLIENT_SECRET": ""}), \
                 mock.patch.object(spotify, "get_token") as token, \
+                mock.patch.object(spotify, "fill_art", return_value=(0, 0)) as art, \
                 mock.patch.object(enrich, "apply_files", return_value={}) as apply:
             self.assertEqual(spotify.main([]), 0)
         token.assert_not_called()
+        art.assert_called_once()  # covers need no credentials
         apply.assert_called_once()
+
+    def test_cover_only_for_songs_without_itunes(self):
+        on_both, spotify_only = match.song_key("擱淺", "周杰倫"), match.song_key("99次我愛他", "元若藍")
+        sites = {"vtuber": {"charts": [{"id": "c", "rows": [
+            {"rank": 1, "title": "擱淺", "artist": "周杰倫"}, {"rank": 2, "title": "99次我愛他", "artist": "元若藍"}]}]}}
+        cache = {on_both: {"status": "ok", "id": "A"}, spotify_only: {"status": "ok", "id": "B"}}
+        itunes = {on_both: {"status": "ok", "id": 1, "cc": "tw"}}
+        self.assertEqual(spotify.art_targets(sites, cache, itunes), [spotify_only])
+        art = "ab67616d00001e02" + "0" * 24
+        oembed = {"thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/" + art}
+        with mock.patch.object(spotify, "_request", return_value=oembed) as req, mock.patch.object(spotify.time, "sleep"):
+            self.assertEqual(spotify.fill_art(sites, cache, itunes), (1, 1))
+            self.assertEqual(spotify.fill_art(sites, cache, itunes), (0, 0))  # cached
+        self.assertIn("track%2FB", req.call_args[0][0].full_url)
+        self.assertEqual(cache[spotify_only]["art"], art)
+        with mock.patch.object(spotify, "_request", return_value={"thumbnail_url": "https://evil.example/x.jpg"}):
+            self.assertIsNone(spotify.fetch_art("C"))
+        cache[on_both]["art"] = art  # an iTunes track wins even if a Spotify cover is cached
+        counts = enrich.annotate(sites, itunes, {}, spotify=cache)
+        rows = sites["vtuber"]["charts"][0]["rows"]
+        self.assertEqual([r.get("sp_art") for r in rows], [None, art])
+        self.assertEqual((rows[1]["spotify"], counts["spotify_art"]), ("B", 1))
 
 
 try:
@@ -957,6 +982,21 @@ class VtuberChartTest(unittest.TestCase):
         groups = {g["title"]: (g["artist"], sorted(g["videos"])) for g in vtuber.group_covers(videos, songs, overrides).values()}
         self.assertEqual(groups, {"I Really Want to Stay At Your House": ("Rosa Walton", ["v1", "v2"]),
                                   "Lemon": ("米津玄師", ["v3"])})
+
+    def test_artist_only_override(self):
+        videos = {"v1": {"t": "99次我愛他 - 某V ft. 某V2【Cover】", "ch": "A", "pub": "2026-11-01"},
+                  "v2": {"t": "99次我愛他 / cover by B", "ch": "B", "pub": "2026-11-02"}}
+        songs = {match.norm(vtuber.term_of(v)[1]): {"status": "none"} for v in videos.values()}
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "o.json"
+            path.write_text(json.dumps({"songs": [{"title": "99次我愛他", "artist": " 元若藍 "}]}), encoding="utf-8")
+            overrides = vtuber.load_overrides(path)
+        self.assertEqual(overrides, [{"title": "99次我愛他", "artist": "元若藍"}])
+        with mock.patch.object(vtuber, "get_text") as get:
+            self.assertEqual(vtuber.resolve_overrides(overrides, songs, {}, dt.date(2026, 12, 16)), 0)
+        get.assert_not_called()
+        groups = [(g["title"], g["artist"], sorted(g["videos"])) for g in vtuber.group_covers(videos, songs, overrides).values()]
+        self.assertEqual(groups, [("99次我愛他", "元若藍", ["v1", "v2"])])
 
     def test_load_overrides_skips_bad_entries(self):
         with tempfile.TemporaryDirectory() as d:

@@ -86,6 +86,7 @@ GitHub Actions（每天 03:17 UTC，台灣時間 11:17）
 | Apple Music 試聽 | iTunes 比對到的 `trackId` | 嵌入 `https://embed.music.apple.com/{tw 或 jp}/song/{trackId}`，可試聽 30 秒 |
 | KKBOX 試聽 | KKBOX 風雲榜的 `song_id`，以及好樂迪排行榜 `songurl` 裡的 KKBOX 曲目 ID | 嵌入 KKBOX 官方 widget。其他來源的同一首歌依歌名歌手套用 |
 | Spotify 試聽 | Spotify Web API 搜尋到的曲目 ID | 嵌入 `https://open.spotify.com/embed/track/{id}`，比對規則與 iTunes 相同 |
+| Spotify 封面 | Spotify oEmbed 回傳的 `thumbnail_url` | 只在沒有 iTunes 曲目、但有 Spotify 曲目的歌使用，見「Spotify 曲目」 |
 | 在YouTube搜尋 | 歌名與歌手 | 開啟 YouTube 搜尋結果，不指定特定影片 |
 | BPM | Beat This! 模型分析 iTunes 30 秒試聽 | 見下方「BPM 識別方式」 |
 | Hashtag 標籤 | Essentia Discogs-EffNet 模型分析 iTunes 30 秒試聽 | 見下方「Hashtag 標籤」 |
@@ -122,6 +123,12 @@ KKBOX 曲目 ID 的跨來源對應：歌名歌手正規化後完全相同就套�
 - **快取**：結果存在 `data/spotify.json`，找到的永遠不再查，查不到的 30 天後重試。
 - **速度**：開發模式的配額沒有公開。一次送出約 700 個搜尋後，Spotify 回了 24 小時的 `Retry-After`，所以每次執行最多查 150 首、間隔 1.5 秒。收到長時間的限流時，截止時間會寫進 `data/spotify-pause.json`，在那之前的執行直接跳過查詢。
 - **Premium 的限制**：從 2026 年起，開發模式的 App 只在擁有者有 Spotify Premium 時才能呼叫 API。Premium 到期後查詢步驟會記錄警告並跳過，但嵌入播放器不需要 API，已查到 ID 的歌照常顯示「Spotify 試聽」，新歌則顯示灰色的「Spotify 搜尋」。重新訂閱後，下一次執行會自動補查這段期間的新歌。
+- **Spotify 封面**：iTunes 沒有、但 Spotify 有的歌（例如 VTuber 翻唱榜的〈fiction模樣〉），改用 Spotify 的專輯封面。
+  - 來源是公開的 oEmbed（`https://open.spotify.com/oembed?url=https://open.spotify.com/track/{id}`），不需要 Client ID，所以沒有 Secret 或 Premium 過期時也會補。
+  - 只把圖片 ID（40 個十六進位字元）存進 `data/spotify.json` 的 `art` 欄位，網頁再組成 `https://i.scdn.co/image/{id}`（300×300），不下載圖檔。查不到時存 `null`，不再重查。
+  - 照 Spotify 提供的樣子顯示，不裁切、不加濾鏡，點封面開啟該曲的 Spotify 頁面，和「Spotify 試聽」是同一首。
+  - 有 iTunes 曲目的歌一律用 Apple 的封面，不混用兩邊。
+  - 封面只用來顯示。BPM、hashtag、音域與 AI 評分只分析 iTunes 試聽，沒有 iTunes 曲目的歌不會有這些資料；Spotify 的開發者條款也不允許拿它的內容做模型分析。
 
 設定 Secret（會提示輸入值，不會留在 shell 歷史裡）：
 
@@ -460,6 +467,7 @@ gh secret set SPOTIFY_CLIENT_SECRET --repo <你的帳號>/ktv-charts
    - `apple`：`商店代碼/曲目 ID`。曲目 ID 是 Apple Music 歌曲網址裡 `?i=` 後面的數字，商店代碼是網址裡的 `jp`、`tw`、`us`。
    - 抓排行榜時，程式用 iTunes Lookup API 查一次曲名、原唱與曲風（快取在 `data/vtuber-songs.json` 的 `apple:jp/…`），再把榜上所有同名的翻唱併成這一首。之後的試聽連結、BPM、音域與 AI 美學評分都會自動補上。
    - iTunes 根本沒有的歌（VTuber 原創曲、同人曲）沒有試聽可以分析，例外表也補不了音訊。
+   - iTunes 沒有、但知道原唱的歌，可以只寫原唱，不寫 `apple`：`{"title": "99次我愛他", "artist": "元若藍"}`。榜上同名的翻唱會併成這一首並顯示原唱，Spotify 步驟就能用歌名加原唱找到曲目，補上「Spotify 試聽」與 Spotify 封面。
 7. **翻唱者**：每首歌列出上傳頻道的名稱，去掉「Ch.」「Channel」與【…所屬】，有中日文名時只留中日文名（例如「森森鈴蘭 / Lily Linglan【箱箱The Box所屬】」顯示成「森森鈴蘭」）。同一個頻道翻唱兩次只列一次，連到較新的那部。合唱影片只列上傳的頻道。
 
 YouTube Data API 沒有提供影片的音樂資訊：網頁上「這部影片中的音樂」來自 Content ID，只在網頁顯示，API 拿不到，翻唱影片也常沒被辨識，所以改用 iTunes 判斷是不是同一首歌。
@@ -670,6 +678,8 @@ flowchart LR
 - 只寫歌名（`title`，可加 `aka` 列出其他寫法），不寫歌手，因為翻唱標題常沒寫原唱。榜上所有同歌名（不分大小寫、符號與異體字）的翻唱都會併進指定的曲目。
 - 歌名很普通的歌（例如 `MORE`、`Departures`）要小心：以後所有同名的翻唱都會算成同一首。
 - 新增的步驟同上：在 Apple Music 確認翻唱的是哪一個原唱版本，填 `apple`，推送後由 Action 套用。
+- iTunes 找不到原曲時，先到 Spotify 網頁（`https://open.spotify.com/search/歌名`，不用登入）找原唱。找得到就只填 `artist`（見上面第 6 步），Spotify 步驟會補上試聽與封面；兩邊都沒有的歌就不要寫，維持「--」。
+- 格式不對的條目（`apple` 不是 `商店代碼/數字`，或沒有 `apple` 也沒有 `artist`）會被略過，Action 記錄裡會出現 `Bad VTuber override` 警告。
 
 ### 異體字映射表（`_KANJI_FOLD`）
 

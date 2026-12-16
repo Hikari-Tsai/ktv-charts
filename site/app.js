@@ -20,6 +20,7 @@ const I18N = {
     ytAria: "在 YouTube 搜尋「{q}」",
     appleListen: "Apple Music 試聽",
     artHint: "在 Apple Music 開啟〈{title}〉",
+    artHintSpotify: "在 Spotify 開啟〈{title}〉",
     appleSearch: "Apple Music 搜尋",
     kkboxListen: "KKBOX 試聽",
     kkboxSearch: "KKBOX 搜尋",
@@ -29,7 +30,7 @@ const I18N = {
     closePlayer: "再點一次收起播放器",
     searchHint: "沒有找到對應曲目，改為搜尋「{q}」",
     genreHint: "曲風：{g}（Apple Music 分類）",
-    genreCredit: "曲風、專輯封面與 Apple Music 連結來自 iTunes Search API（封面著作權屬各唱片公司，點封面開啟 Apple Music），Spotify 曲目來自 Spotify Web API；BPM 由 Beat This! 模型、特色標籤由 Essentia（MTG Discogs-EffNet）模型分析 30 秒試聽估算。",
+    genreCredit: "曲風、專輯封面與 Apple Music 連結來自 iTunes Search API（封面著作權屬各唱片公司，點封面開啟 Apple Music），Spotify 曲目來自 Spotify Web API（iTunes 沒有的歌改用 Spotify 的封面，點封面開啟 Spotify）；BPM 由 Beat This! 模型、特色標籤由 Essentia（MTG Discogs-EffNet）模型分析 30 秒試聽估算。",
     tagHint: "{group}：{tag}（Essentia 模型分析 30 秒試聽）",
     tagGroup_genre: "風格",
     tagGroup_mood: "情緒",
@@ -211,6 +212,7 @@ const I18N = {
     ytAria: "Search YouTube for “{q}”",
     appleListen: "Listen on Apple Music",
     artHint: "Open “{title}” in Apple Music",
+    artHintSpotify: "Open “{title}” on Spotify",
     appleSearch: "Search Apple Music",
     kkboxListen: "Listen on KKBOX",
     kkboxSearch: "Search KKBOX",
@@ -220,7 +222,7 @@ const I18N = {
     closePlayer: "Click again to close the player",
     searchHint: "No matching track found; searches for “{q}”",
     genreHint: "Genre: {g} (Apple Music category)",
-    genreCredit: "Genres, cover art and Apple Music links come from the iTunes Search API (cover art belongs to its labels; click a cover to open it in Apple Music), and Spotify tracks from the Spotify Web API; BPM (Beat This! model) and song tags (Essentia's MTG Discogs-EffNet models) are estimated from 30-second previews.",
+    genreCredit: "Genres, cover art and Apple Music links come from the iTunes Search API (cover art belongs to its labels; click a cover to open it in Apple Music), and Spotify tracks from the Spotify Web API (songs missing from iTunes show Spotify's cover art, which opens Spotify); BPM (Beat This! model) and song tags (Essentia's MTG Discogs-EffNet models) are estimated from 30-second previews.",
     tagHint: "{group}: {tag} (Essentia models on a 30-second preview)",
     tagGroup_genre: "Style",
     tagGroup_mood: "Mood",
@@ -402,6 +404,7 @@ const I18N = {
     ytAria: "YouTube で「{q}」を検索",
     appleListen: "Apple Music で試聴",
     artHint: "Apple Music で「{title}」を開く",
+    artHintSpotify: "Spotify で「{title}」を開く",
     appleSearch: "Apple Music で検索",
     kkboxListen: "KKBOX で試聴",
     kkboxSearch: "KKBOX で検索",
@@ -411,7 +414,7 @@ const I18N = {
     closePlayer: "もう一度押すとプレーヤーを閉じます",
     searchHint: "該当曲が見つからないため「{q}」を検索します",
     genreHint: "ジャンル：{g}（Apple Music の分類）",
-    genreCredit: "ジャンル、ジャケット画像、Apple Music のリンクは iTunes Search API（ジャケットの著作権は各レーベルに帰属。クリックで Apple Music を開きます）、Spotify の曲は Spotify Web API から取得。BPM（Beat This! モデル）と特徴タグ（Essentia の MTG Discogs-EffNet モデル）は 30 秒の試聴音源から推定しています。",
+    genreCredit: "ジャンル、ジャケット画像、Apple Music のリンクは iTunes Search API（ジャケットの著作権は各レーベルに帰属。クリックで Apple Music を開きます）、Spotify の曲は Spotify Web API から取得（iTunes にない曲は Spotify のジャケットを表示し、クリックで Spotify を開きます）。BPM（Beat This! モデル）と特徴タグ（Essentia の MTG Discogs-EffNet モデル）は 30 秒の試聴音源から推定しています。",
     tagHint: "{group}：{tag}（Essentia モデルで 30 秒の試聴音源から推定）",
     tagGroup_genre: "スタイル",
     tagGroup_mood: "ムード",
@@ -807,18 +810,30 @@ function artUrl(art, size) {
 
 const NOTE_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 17.5V6.2l10-2.2v11.3a3 3 0 1 1-2-2.83V7.3l-6 1.33v8.87a3 3 0 1 1-2-2.83z"/></svg>';
 
+// A song with no Apple track may have Spotify's cover instead: row.sp_art is the image id
+// (scraper/spotify.py fill_art), shown as supplied and linked to the same track on Spotify.
+const SPOTIFY_ART_HOST = "https://i.scdn.co/image/";
+
 function coverArt(row) {
-  if (!row.art || !row.apple) {
-    // No Apple track: a note in place of the cover keeps the rows lined up.
+  let cover = null;
+  if (row.art && row.apple) {
+    cover = { href: appleLink(row).href, label: t("artHint", { title: row.title }),
+              src: artUrl(row.art, 88), srcset: `${artUrl(row.art, 88)} 1x, ${artUrl(row.art, 176)} 2x` };
+  } else if (row.sp_art && row.spotify && /^[0-9a-f]{40}$/.test(row.sp_art)) {
+    const src = SPOTIFY_ART_HOST + row.sp_art;  // 300px, enough for the 88px cover at 2x
+    cover = { href: spotifyLink(row).href, label: t("artHintSpotify", { title: row.title }), src, srcset: null };
+  }
+  if (!cover) {
+    // No cover: a note in its place keeps the rows lined up.
     const empty = el("span", { class: "song-art song-art-empty", "aria-hidden": "true" });
     empty.innerHTML = NOTE_ICON;
     return empty;
   }
-  const label = t("artHint", { title: row.title });
-  return el("a", { class: "song-art", href: appleLink(row).href, target: "_blank", rel: "noopener", title: label, "aria-label": label },
+  const label = cover.label;
+  return el("a", { class: "song-art", href: cover.href, target: "_blank", rel: "noopener", title: label, "aria-label": label },
     el("img", {
-      src: artUrl(row.art, 88),
-      srcset: `${artUrl(row.art, 88)} 1x, ${artUrl(row.art, 176)} 2x`,
+      src: cover.src,
+      srcset: cover.srcset,
       alt: "",
       width: "88",
       height: "88",

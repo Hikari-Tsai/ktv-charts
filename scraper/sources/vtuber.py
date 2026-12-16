@@ -224,7 +224,10 @@ def _fold_term(term: str) -> str:
 # ---------- overrides ----------
 
 def load_overrides(path: Path = OVERRIDES) -> list[dict]:
-    """[{"title": ..., "apple": "jp/1585332602", "aka": [...]}, ...] from data/vtuber-overrides.json."""
+    """[{"title": ..., "apple": "jp/1585332602", "aka": [...]}, ...] from data/vtuber-overrides.json.
+
+    A song not on iTunes can name just its original artist instead of "apple"
+    ({"title": ..., "artist": ...}); the Spotify step can then find it by title and artist."""
     if not path.exists():
         return []
     out = []
@@ -232,6 +235,10 @@ def load_overrides(path: Path = OVERRIDES) -> list[dict]:
         cc, _, tid = str(item.get("apple", "")).partition("/")
         if item.get("title") and cc and tid.isdigit():
             out.append({**item, "cc": cc, "id": int(tid)})
+        elif item.get("title") and not item.get("apple") and str(item.get("artist", "")).strip():
+            out.append({**item, "artist": item["artist"].strip()})
+        else:
+            print(f"::warning title=Bad VTuber override::{json.dumps(item, ensure_ascii=False)}", file=sys.stderr)
     return out
 
 
@@ -244,6 +251,8 @@ def resolve_overrides(items: list[dict], songs: dict, itunes: dict, today: dt.da
     vtuber-songs.json under "apple:cc/id") and share it with the genre / Apple Music step."""
     looked = 0
     for item in items:
+        if "id" not in item:  # artist only: nothing to look up
+            continue
         key = _override_key(item)
         if songs.get(key, {}).get("status") != "ok":
             query = urllib.parse.urlencode({"id": item["id"], "country": item["cc"], "entity": "song"})
@@ -272,11 +281,15 @@ def resolve_overrides(items: list[dict], songs: dict, itunes: dict, today: dt.da
 
 def apply_overrides(groups: dict[str, dict], items: list[dict], songs: dict) -> None:
     """Every group whose title is an override's title (or one of its other spellings) becomes
-    that iTunes track, with its real title and original artist."""
+    that iTunes track, with its real title and original artist (or, for an artist-only entry,
+    the override's title and artist)."""
     for item in items:
-        entry = songs.get(_override_key(item))
-        if not entry or entry.get("status") != "ok":
-            continue
+        if "id" in item:
+            entry = songs.get(_override_key(item))
+            if not entry or entry.get("status") != "ok":
+                continue
+        else:
+            entry = {"name": item["title"], "artist": item["artist"]}
         titles = {match.fold(match.clean_title(t)) for t in [item["title"], entry["name"], *item.get("aka", [])]}
         target = covers.song_group(entry["name"], entry["artist"])
         videos = []

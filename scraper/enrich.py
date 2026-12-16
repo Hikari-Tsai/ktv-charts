@@ -366,15 +366,15 @@ def art_path(url: str | None) -> str | None:
 def annotate(sites: dict[str, dict], cache: dict, kkbox_ids: dict, bpm: dict | None = None,
              tags: dict | None = None, spotify: dict | None = None, credits: tuple | None = None,
              ranges: dict | None = None, aes: dict | None = None) -> dict:
-    counts = {"rows": 0, "genre": 0, "apple": 0, "art": 0, "kkbox": 0, "spotify": 0, "bpm": 0, "tags": 0,
-              "info": 0, "range": 0, "aes": 0}
+    counts = {"rows": 0, "genre": 0, "apple": 0, "art": 0, "kkbox": 0, "spotify": 0, "spotify_art": 0, "bpm": 0,
+              "tags": 0, "info": 0, "range": 0, "aes": 0}
     bpm, tags, spotify, ranges, aes = bpm or {}, tags or {}, spotify or {}, ranges or {}, aes or {}
     ncl, mb, albums = credits or ({}, {}, {})
     prefix_index = _prefix_index(kkbox_ids)
     for _, _, row in iter_rows(sites):
         counts["rows"] += 1
         key = match.song_key(row.get("title"), row.get("artist"))
-        for field in ("genre", "apple", "art", "spotify", "bpm", "tags", "info", "range", "aes"):
+        for field in ("genre", "apple", "art", "spotify", "sp_art", "bpm", "tags", "info", "range", "aes"):
             row.pop(field, None)
         entry = cache.get(key) if not key.startswith("|") else None
         if entry and entry.get("status") == "ok":
@@ -394,6 +394,10 @@ def annotate(sites: dict[str, dict], cache: dict, kkbox_ids: dict, bpm: dict | N
         if sp and sp.get("status") == "ok" and sp.get("id"):
             row["spotify"] = sp["id"]
             counts["spotify"] += 1
+            # No Apple track: Spotify's cover instead, shown only with its Spotify link (same track).
+            if sp.get("art") and "apple" not in row:
+                row["sp_art"] = sp["art"]
+                counts["spotify_art"] += 1
         tempo = bpm.get(key) if not key.startswith("|") else None
         if tempo and tempo.get("status") == "ok" and tempo.get("bpm"):
             row["bpm"] = round(tempo["bpm"])

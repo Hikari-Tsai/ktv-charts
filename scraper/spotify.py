@@ -11,6 +11,10 @@ songs found while the subscription was active keep their button after it lapses.
 
 Matching reuses the iTunes rules (scraper.enrich.pick_best): title similarity >= 0.85,
 artist >= 0.6, and no live/karaoke/remix versions unless the chart title says so.
+
+Songs with no iTunes track also get their Spotify cover (fill_art), read from Spotify's
+public oEmbed endpoint, which needs no credentials. Only the image id is kept; the page
+shows it linked to the track on Spotify, as Spotify's guidelines ask for artwork.
 """
 
 from __future__ import annotations
@@ -20,6 +24,7 @@ import base64
 import datetime as dt
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -32,6 +37,9 @@ from .net import USER_AGENT
 SPOTIFY_CACHE = enrich.SPOTIFY_CACHE
 TOKEN_URL = "https://accounts.spotify.com/api/token"
 SEARCH_URL = "https://api.spotify.com/v1/search?"
+OEMBED_URL = "https://open.spotify.com/oembed?"
+# oEmbed thumbnails: https://i.scdn.co/image/<id> or https://image-cdn-*.spotifycdn.com/image/<id>
+_ART = re.compile(r"^https://(?:i\.scdn\.co|image-cdn-[a-z0-9-]+\.spotifycdn\.com)/image/([0-9a-f]{40})$")
 MARKET = {"tw": "TW", "jp": "JP"}
 # Spotify returns localized artist names only when asked; without this, 米津玄師 comes
 # back as "Kenshi Yonezu" and 陳奕迅 as "Eason Chan", and the artist check fails.
@@ -185,6 +193,43 @@ def lookup(todo: list[dict], cache: dict, token: str, budget: float) -> dict:
     return stats
 
 
+def art_targets(sites: dict, cache: dict, itunes: dict) -> list[str]:
+    """Song keys shown with a Spotify track but no iTunes track, whose cover is not cached."""
+    keys = []
+    for _, _, row in enrich.iter_rows(sites):
+        key = match.song_key(row.get("title"), row.get("artist"))
+        entry = cache.get(key)
+        if (key.startswith("|") or key.endswith("|") or not entry or entry.get("status") != "ok"
+                or not entry.get("id") or "art" in entry or itunes.get(key, {}).get("status") == "ok"):
+            continue
+        if key not in keys:
+            keys.append(key)
+    return keys
+
+
+def fetch_art(track_id: str) -> str | None:
+    """The cover image id of a Spotify track, from the public oEmbed endpoint."""
+    url = OEMBED_URL + urllib.parse.urlencode({"url": f"https://open.spotify.com/track/{track_id}"})
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+    m = _ART.match(_request(req).get("thumbnail_url") or "")
+    return m.group(1) if m else None
+
+
+def fill_art(sites: dict, cache: dict, itunes: dict, limit: int = 50) -> tuple[int, int]:
+    """Cache Spotify covers for up to `limit` songs that have no iTunes track: (tried, found)."""
+    todo, found = art_targets(sites, cache, itunes)[:limit], 0
+    for key in todo:
+        try:
+            cache[key]["art"] = fetch_art(cache[key]["id"])
+        except Exception as exc:  # noqa: BLE001 - try again next run
+            print(f"Spotify cover failed for {key}: {exc}", file=sys.stderr)
+            continue
+        finally:
+            time.sleep(DELAY)
+        found += bool(cache[key]["art"])
+    return len(todo), found
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="python -m scraper.spotify")
     parser.add_argument("--max", type=int, default=150, help="max songs to look up this run")
@@ -216,6 +261,12 @@ def main(argv: list[str] | None = None) -> int:
                     print(f"::warning title=Spotify stopped early::{stats['stopped']}", file=sys.stderr)
                 if stats["retry_after"]:
                     pause(now, stats["retry_after"])
+    # Covers come from oEmbed, so this runs even without credentials or while paused.
+    cache = enrich.load_cache(SPOTIFY_CACHE)
+    tried, found = fill_art(enrich.load_sites(), cache, enrich.load_cache(enrich.ITUNES_CACHE))
+    if tried:
+        print(f"Spotify covers: {found} of {tried} found", flush=True)
+        enrich.save_cache(SPOTIFY_CACHE, cache)
     counts = enrich.apply_files()
     print("annotated rows: " + ", ".join(f"{k}={v}" for k, v in counts.items()))
     return 0
