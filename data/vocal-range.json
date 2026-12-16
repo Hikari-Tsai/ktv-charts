@@ -5619,6 +5619,20 @@
   "v": 1,
   "voiced": 24.0
  },
+ "mirror|rubyeye": {
+  "checked": "2026-12-16",
+  "dropped": 3,
+  "high": 77,
+  "high_name": "F5",
+  "low": 58,
+  "low_name": "A#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 77,
+  "status": "ok",
+  "track": "kr/1865850161",
+  "v": 1,
+  "voiced": 26.0
+ },
  "missing|久保田利伸": {
   "checked": "2026-11-27",
   "dropped": 3,
@@ -12060,6 +12074,20 @@
   "track": "jp/1539320812",
   "v": 1,
   "voiced": 21.1
+ },
+ "ケイドロ|task": {
+  "checked": "2026-12-16",
+  "dropped": 6,
+  "high": 79,
+  "high_name": "G5",
+  "low": 61,
+  "low_name": "C#4",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 89,
+  "status": "ok",
+  "track": "jp/773095816",
+  "v": 1,
+  "voiced": 22.0
  },
  "ケセラセラ|mrsgreenapple": {
   "checked": "2026-11-20",
@@ -28107,6 +28135,20 @@
   "v": 1,
   "voiced": 28.4
  },
+ "起初說|薩頂頂": {
+  "checked": "2026-12-16",
+  "dropped": 3,
+  "high": 68,
+  "high_name": "G#4",
+  "low": 60,
+  "low_name": "C4",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 68,
+  "status": "ok",
+  "track": "tw/6783804184",
+  "v": 1,
+  "voiced": 19.9
+ },
  "趁早|張宇": {
   "checked": "2026-11-17",
   "dropped": 1,
@@ -28934,6 +28976,20 @@
   "track": "tw/1726970401",
   "v": 1,
   "voiced": 25.6
+ },
+ "闇のbaroqueバロック|シェシェミミ": {
+  "checked": "2026-12-16",
+  "dropped": 2,
+  "high": 72,
+  "high_name": "C5",
+  "low": 57,
+  "low_name": "A3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 69,
+  "status": "ok",
+  "track": "jp/1363064715",
+  "v": 1,
+  "voiced": 21.3
  },
  "阿嬤的話|蕭煌奇": {
   "checked": "2026-11-18",
