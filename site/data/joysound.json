@@ -22842,7 +22842,20 @@
      "artist": "ディズニー",
      "song_url": "https://www.joysound.com/web/search/song/22760",
      "last_rank": 56,
-     "is_new": false
+     "is_new": false,
+     "genre": "Soundtrack",
+     "apple": "jp/1436998419",
+     "art": "Music116/v4/bf/4e/3d/bf4e3de4-ffc5-4b96-bbb0-c4b4efbc3147/18UMGIM52620.rgb.jpg",
+     "info": {
+      "year": "1992",
+      "released": "1992-01-01",
+      "label": "Walt Disney Records",
+      "album": "アラジン (オリジナル・サウンドトラック)",
+      "copyright": "℗ 1992 Walt Disney Records",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
      "rank": 57,
@@ -27753,6 +27766,9 @@
      "song_url": "https://www.joysound.com/web/search/song/643416",
      "last_rank": 35,
      "is_new": false,
+     "genre": "Rock",
+     "apple": "jp/1535624172",
+     "art": "Music211/v4/4e/53/4f/4e534f39-292b-a4fc-403a-5b225f096ff0/4547366336511.jpg",
      "info": {
       "lyricist": [
        "wowaka"
@@ -27762,11 +27778,14 @@
       ],
       "year": "2017",
       "released": "2017-08-30",
-      "album": "HATSUNE MIKU 10th Anniversary Album 「Re:Start」",
+      "label": "Sony Music Entertainment (Japan) Inc",
+      "album": "アンノウン・マザーグース - Single",
       "isrc": "JPA651703835",
+      "copyright": "℗ 2017 Sony Music Entertainment (Japan) Inc.",
       "mb": "1971c040-3887-46a2-8b74-b0ffb9558534",
       "src": [
-       "mb"
+       "mb",
+       "apple"
       ]
      }
     },
@@ -28604,6 +28623,9 @@
      "song_url": "https://www.joysound.com/web/search/song/134537",
      "last_rank": 47,
      "is_new": false,
+     "genre": "Anime",
+     "apple": "jp/1328575633",
+     "art": "Music118/v4/4c/0d/cf/4c0dcfbe-d010-5d29-a962-59d573f32d22/859753892734_cover.jpg",
      "info": {
       "lyricist": [
        "ryo"
@@ -28616,11 +28638,14 @@
       ],
       "year": "2008",
       "released": "2008-01-13",
-      "album": "VOCALOID BEST from ニコニコ動画(あか)",
+      "label": "Ryo (Supercell) & Yanaginagi",
+      "album": "メルト 10th ANNIVERSARY MIX - Single",
       "isrc": "JPP400900041",
+      "copyright": "℗ 2017 Ryo (Supercell) & Yanaginagi",
       "mb": "86733fae-4ee5-45ab-8c29-777d6689e736",
       "src": [
-       "mb"
+       "mb",
+       "apple"
       ]
      }
     },
@@ -29171,6 +29196,9 @@
      "song_url": "https://www.joysound.com/web/search/song/134538",
      "last_rank": 51,
      "is_new": false,
+     "genre": "Pop",
+     "apple": "jp/642832873",
+     "art": "Music125/v4/f6/a2/af/f6a2affc-e480-13f1-170c-38b07f89652f/KRHS-92359_VariousArt_MIKUNOPOLI.jpg",
      "info": {
       "lyricist": [
        "ryo"
@@ -29180,10 +29208,13 @@
       ],
       "year": "2008",
       "released": "2008-08-16",
-      "album": "supercell",
+      "label": "SEGA / Crypton Future Media, Inc",
+      "album": "MIKUNOPOLIS in LOS ANGELES “はじめまして、初音ミクです” [Live]",
+      "copyright": "℗ 2012 SEGA / Crypton Future Media, Inc.",
       "mb": "be45c857-e7a2-4d5b-a664-5113deb745c2",
       "src": [
-       "mb"
+       "mb",
+       "apple"
       ]
      }
     },
@@ -31384,13 +31415,19 @@
      "song_url": "https://www.joysound.com/web/search/song/717826",
      "last_rank": 96,
      "is_new": false,
+     "genre": "Alternative",
+     "apple": "jp/1434542852",
+     "art": "Music125/v4/6e/df/9d/6edf9dee-9d19-7b18-c063-23d0f1dcd7f2/4522197130613_cover.jpg",
      "info": {
       "year": "2018",
       "released": "2018-04-28",
-      "album": "悪魔の踊り方",
+      "label": "Tatsuya Kitani",
+      "album": "I DO (NOT) LOVE YOU.",
+      "copyright": "℗ 2018 Tatsuya Kitani",
       "mb": "b4b3e301-6bd8-4baa-8f00-581cbdefc4bf",
       "src": [
-       "mb"
+       "mb",
+       "apple"
       ]
      }
     },
@@ -36514,7 +36551,20 @@
      "song_url": "https://www.joysound.com/web/search/song/18356",
      "last_rank": 84,
      "is_new": false,
-     "spotify": "1fVFL1bAZyYGP3Oa9EbHRl"
+     "genre": "Enka",
+     "apple": "jp/1862900560",
+     "art": "Music211/v4/2c/26/0f/2c260fac-2e73-aa10-2cce-c3ef98e6287a/cover.jpg",
+     "spotify": "1fVFL1bAZyYGP3Oa9EbHRl",
+     "info": {
+      "year": "2015",
+      "released": "2015-11-18",
+      "label": "TEICHIKU ENTERTAINMENT,INC",
+      "album": "川中美幸大全集",
+      "copyright": "℗ 2015 TEICHIKU ENTERTAINMENT,INC.",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
      "rank": 86,

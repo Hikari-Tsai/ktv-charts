@@ -3798,6 +3798,9 @@
      "song_no": "76058",
      "last_rank": 26,
      "is_new": false,
+     "genre": "Mandopop",
+     "apple": "tw/1813891390",
+     "art": "Music221/v4/6b/41/e8/6b41e8c7-4604-6160-9ba6-a3a03433ecc6/4894965731606.jpg",
      "info": {
       "lyricist": [
        "陳明章"
@@ -3813,9 +3816,11 @@
       "label": "滾石",
       "album": "1哥1姐滾石2000年國台語雙贏總霸主",
       "isrc": "TWB870008701",
+      "copyright": "℗ 2002 飞碟文化",
       "ncl": 43028,
       "src": [
-       "ncl"
+       "ncl",
+       "apple"
       ]
      }
     },
@@ -11370,7 +11375,20 @@
      "artist": "金旼鐘",
      "song_no": "02003",
      "last_rank": 32,
-     "is_new": false
+     "is_new": false,
+     "genre": "K-Pop",
+     "apple": "kr/1643448682",
+     "art": "Music112/v4/d4/77/2d/d4772d32-9abf-d7a5-5f43-ec2921f8cde7/cover_KM0016056_1.jpg",
+     "info": {
+      "year": "2022",
+      "released": "2022-09-03",
+      "label": "STUDIO Jamm,Showplay",
+      "album": "비원(悲願) (from 히든싱어7 - Episode. 3) - Single",
+      "copyright": "℗ 2022 STUDIO Jamm,Showplay,under license to Kakao Entertainment",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
      "rank": 30,
