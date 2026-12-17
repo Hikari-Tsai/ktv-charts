@@ -8,8 +8,17 @@
  "region": "jp",
  "kind": "ktv",
  "site_url": "https://www.clubdam.com/",
- "checked_at": "2026-12-17T17:51:26+08:00",
- "errors": [],
+ "checked_at": "2026-12-18T07:10:21+08:00",
+ "errors": [
+  "ranking: GET https://www.clubdam.com/ranking/ failed: HTTP Error 503: Service Temporarily Unavailable",
+  "burst: GET https://www.clubdam.com/ranking/burst/ failed: HTTP Error 503: Service Temporarily Unavailable",
+  "anison: GET https://www.clubdam.com/genre/anison/ failed: HTTP Error 503: Service Temporarily Unavailable",
+  "vocaloid: GET https://www.clubdam.com/genre/vocaloid/ failed: HTTP Error 503: Service Temporarily Unavailable",
+  "vtuber: GET https://www.clubdam.com/genre/vtuber/ failed: HTTP Error 503: Service Temporarily Unavailable",
+  "enka: GET https://www.clubdam.com/genre/enka/ failed: HTTP Error 503: Service Temporarily Unavailable",
+  "foreign: GET https://www.clubdam.com/genre/foreign/ failed: HTTP Error 503: Service Temporarily Unavailable",
+  "duet: GET https://www.clubdam.com/ranking/duet/ failed: HTTP Error 503: Service Temporarily Unavailable"
+ ],
  "charts": [
   {
    "id": "all-daily",
@@ -6467,7 +6476,7 @@
    "period_key": "2026-12-16",
    "rank_change": "history",
    "fetched_at": "2026-12-17T17:51:17+08:00",
-   "stale": false
+   "stale": true
   },
   {
    "id": "all-weekly",
@@ -12973,7 +12982,7 @@
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
    "fetched_at": "2026-12-17T17:51:17+08:00",
-   "stale": false
+   "stale": true
   },
   {
    "id": "all-monthly",
@@ -19468,7 +19477,7 @@
    "period_key": "2026-11-01_2026-11-30",
    "rank_change": "history",
    "fetched_at": "2026-12-17T17:51:17+08:00",
-   "stale": false
+   "stale": true
   },
   {
    "id": "burst-weekly",
@@ -25631,7 +25640,7 @@
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
    "fetched_at": "2026-12-17T17:51:19+08:00",
-   "stale": false
+   "stale": true
   },
   {
    "id": "anime-weekly",
@@ -32248,7 +32257,7 @@
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
    "fetched_at": "2026-12-17T17:51:20+08:00",
-   "stale": false
+   "stale": true
   },
   {
    "id": "vocaloid-weekly",
@@ -38565,7 +38574,7 @@
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
    "fetched_at": "2026-12-17T17:51:21+08:00",
-   "stale": false
+   "stale": true
   },
   {
    "id": "vtuber-weekly",
@@ -44986,7 +44995,7 @@
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
    "fetched_at": "2026-12-17T17:51:23+08:00",
-   "stale": false
+   "stale": true
   },
   {
    "id": "enka-weekly",
@@ -50775,7 +50784,7 @@
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
    "fetched_at": "2026-12-17T17:51:24+08:00",
-   "stale": false
+   "stale": true
   },
   {
    "id": "foreign-weekly",
@@ -57461,7 +57470,7 @@
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
    "fetched_at": "2026-12-17T17:51:25+08:00",
-   "stale": false
+   "stale": true
   },
   {
    "id": "duet-weekly",
@@ -63497,7 +63506,7 @@
    "period_key": "2026-12-06_2026-12-12",
    "rank_change": "history",
    "fetched_at": "2026-12-17T17:51:26+08:00",
-   "stale": false
+   "stale": true
   }
  ]
 }
