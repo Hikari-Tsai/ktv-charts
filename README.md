@@ -710,6 +710,37 @@ flowchart LR
 - 全站 iTunes：把 `scraper/enrich.py` 的 `MATCH_VERSION` 加 1，以前查不到的歌會在下次執行時用新規則重查一次（每次最多 300 首、20 分鐘，查不完下次接著查）。
 - VTuber 翻唱：已經用日文字形重查過的搜尋字串（快取裡有 `"folded": true`）會等 30 天後的例行重查；急的話可以從 `data/vtuber-songs.json` 刪掉那幾筆 `status: none` 的紀錄。
 
+## iTunes 試聽的使用方式與條款風險
+
+BPM、hashtag、音域與 AI 美學評分都是分析 iTunes 的 30 秒試聽得來的。這一節記錄程式實際怎麼取得試聽、Apple 的條款怎麼寫，以及兩者對不上的地方。
+
+**試聽連結是什麼**：iTunes Search / Lookup API 回傳的 `previewUrl` 指向 `audio-ssl.itunes.apple.com` 上的一個靜態音檔（AAC `.m4a`，約 1 MB、30 秒），不是 HLS 之類的串流協定。瀏覽器是邊下載邊播放，程式送一個 GET 就能拿到整個檔案。
+
+**程式怎麼使用**：
+
+- `scraper.bpm`、`scraper.tags`、`scraper.vocal`、`scraper.songeval` 四個步驟各自用 `get_bytes(previewUrl)` 把整個檔案讀進記憶體，寫進 `tempfile.NamedTemporaryFile`（ffmpeg 讀 m4a 需要可以跳轉的檔案），解碼後交給模型，離開 `with` 區塊時暫存檔就刪除。
+- 每首歌每個步驟只分析一次。快取（`data/bpm.json` 等）只存分析出來的數字與曲目 ID，不存音訊。
+- GitHub Actions 的 `actions/cache` 只快取模型檔，不快取試聽。網站不提供試聽下載，播放試聽一律用 Apple Music 官方嵌入播放器。
+- 網站底部的資料來源說明與 BPM、標籤、音域、AI 評分的提示文字，都標示試聽由 iTunes 提供（Provided courtesy of iTunes）。
+
+**Apple 的條款**（[Search API 條款](https://performance-partners.apple.com/search-api)，2017 年的[舊版文件](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html)內容相同）對歌曲試聽這類「Promo Content」的要求：
+
+1. 只能放在推銷該內容的頁面，用途是推銷 Apple 商店的內容，不能當成娛樂內容本身。
+2. 要放在 Apple 核可的商店徽章附近，徽章直接連到 iTunes 或 App Store 的頁面。
+3. 要標示由 iTunes 提供。
+4. 只能串流，不能下載、儲存或快取。
+5. 不能用來推銷其他商品或服務；Apple 要求時要立刻移除。
+
+**對不上的地方**：
+
+- 程式整檔下載並寫進暫存檔，照第 4 點的字面就是下載與儲存，即使分析完馬上刪除。
+- 分析是為了產生 BPM、音域等資料，不是第 1 點說的推銷用途。條款沒有提到分析或機器學習，既沒有允許也沒有禁止。Apple 開發者論壇上有人問過用試聽做音訊分析、教學用途算不算推銷，查詢時（2026 年 12 月）沒有看到 Apple 的回覆。
+- 第 3 點的標示已經補上。第 2 點目前是每首歌旁的「Apple Music 試聽」按鈕與連到 Apple Music 的封面，不是 Apple 的官方徽章圖。
+
+所以這部分的使用屬於灰色地帶，保守來看不符合條款。要有確定答案，只能用書面向 Apple 詢問（Apple Services Performance Partners 或 Apple Developer Support）。
+
+**如果 Apple 要求停止**：刪掉 `.github/workflows/update.yml` 裡 Detect BPM、Detect hashtags、Detect vocal range、Score song aesthetics 四個步驟（以及它們的模型快取步驟），再清空 `data/bpm.json`、`data/essentia.json`、`data/vocal-range.json`、`data/songeval.json` 並執行 `python -m scraper.enrich --no-network`，網站就不再顯示這些資料。曲風、封面與 Apple Music 連結只用 API 的文字資料與 Apple 提供的封面網址，不受這部分影響。
+
 ## 分批查詢機制
 
 iTunes 每分鐘約只接受 20 次請求，第一次要查的歌有約 1,400 首，所以查詢分成多次 Action 執行完成。
@@ -878,7 +909,7 @@ VTuber 翻唱排行需要 YouTube Data API 金鑰：在 Google Cloud Console 啟
 - VTuber 翻唱排行依社群整理的公開播放清單計算，歌曲由標題自動辨識，可能算錯或漏算。
 - 排行榜資料取自各家官方網站的公開頁面與網站內部介面，著作權與相關權利屬原網站所有。這些介面沒有官方文件，網站改版時可能失效。
 - 曲風、專輯封面與 Apple Music 連結來自 Apple 的 iTunes Search API，曲風是 Apple 商店的分類，不是分析音訊得來的，也可能對到不同版本。專輯封面的著作權屬各唱片公司，本站不保存圖檔，只連到 Apple 提供的圖片並連回 Apple Music。
-- BPM、hashtag 與音域是模型分析 30 秒試聽的估計，可能出錯；男女生建議只是一般參考。
+- BPM、hashtag 與音域是模型分析 iTunes 提供的 30 秒試聽得到的估計，可能出錯；男女生建議只是一般參考。試聽只在分析時暫時讀取，分析完即刪除，不保存也不轉載；這種用法和 Apple 條款的關係見「iTunes 試聽的使用方式與條款風險」。
 - AI 美學評分是 SongEval 模型對 30 秒試聽的判斷，模型以 AI 生成的歌曲訓練，不代表歌曲好壞，也不影響排名。
 - 出版資訊依歌名與歌手自動比對國家圖書館 ISRC、MusicBrainz 與 Apple 的資料，可能對到翻唱或同名的錄音。
 - 網頁底部也有免責聲明：曲風、BPM、音域與男女生建議、特色標籤、AI 美學評分與出版資訊由人工智慧模型與自動比對產生，人工智慧有其極限，可能有錯誤或遺漏，僅供參考。
