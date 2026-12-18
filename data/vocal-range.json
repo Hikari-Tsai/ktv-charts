@@ -2893,6 +2893,20 @@
   "v": 1,
   "voiced": 24.9
  },
+ "fire|藝聲": {
+  "checked": "2026-12-18",
+  "dropped": 2,
+  "high": 72,
+  "high_name": "C5",
+  "low": 55,
+  "low_name": "G3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 66,
+  "status": "ok",
+  "track": "tw/1893502381",
+  "v": 1,
+  "voiced": 26.1
+ },
  "firstlove|宇多田ヒカル": {
   "checked": "2026-11-08",
   "dropped": 3,
@@ -7208,6 +7222,20 @@
   "track": "jp/1523021641",
   "v": 1,
   "voiced": 24.1
+ },
+ "shiroihoshi|藝聲": {
+  "checked": "2026-12-18",
+  "dropped": 1,
+  "high": 63,
+  "high_name": "D#4",
+  "low": 49,
+  "low_name": "C#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 44,
+  "status": "ok",
+  "track": "tw/1893502690",
+  "v": 1,
+  "voiced": 20.0
  },
  "silent|sekainoowari": {
   "checked": "2026-11-08",
@@ -16476,18 +16504,18 @@
   "voiced": 26.7
  },
  "倔強|variousartists": {
-  "checked": "2026-12-15",
-  "dropped": 0,
-  "high": 71,
-  "high_name": "B4",
-  "low": 53,
-  "low_name": "F3",
+  "checked": "2026-12-18",
+  "dropped": 2,
+  "high": 62,
+  "high_name": "D4",
+  "low": 48,
+  "low_name": "C3",
   "model": "game-small-1.0.3+kim-vocal-2",
-  "notes": 74,
+  "notes": 44,
   "status": "ok",
-  "track": "tw/6844465769",
+  "track": "tw/183919743",
   "v": 1,
-  "voiced": 25.8
+  "voiced": 15.3
  },
  "倖せさがして|五木ひろし": {
   "checked": "2026-12-14",
@@ -19221,6 +19249,20 @@
   "v": 1,
   "voiced": 22.9
  },
+ "天晴|士杰": {
+  "checked": "2026-12-18",
+  "dropped": 1,
+  "high": 62,
+  "high_name": "D4",
+  "low": 55,
+  "low_name": "G3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 58,
+  "status": "ok",
+  "track": "tw/6842773162",
+  "v": 1,
+  "voiced": 23.9
+ },
  "天若有情|袁鳳瑛": {
   "checked": "2026-11-24",
   "dropped": 1,
@@ -19900,6 +19942,20 @@
   "track": "jp/1887501692",
   "v": 1,
   "voiced": 14.3
+ },
+ "將要離開你|任賢齊": {
+  "checked": "2026-12-18",
+  "dropped": 2,
+  "high": 64,
+  "high_name": "E4",
+  "low": 50,
+  "low_name": "D3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 61,
+  "status": "ok",
+  "track": "tw/6842390682",
+  "v": 1,
+  "voiced": 23.4
  },
  "對我祝福|許富凱": {
   "checked": "2026-11-13",
@@ -25387,6 +25443,20 @@
   "v": 1,
   "voiced": 27.3
  },
+ "無人知曉|田馥甄": {
+  "checked": "2026-12-18",
+  "dropped": 0,
+  "high": 64,
+  "high_name": "E4",
+  "low": 57,
+  "low_name": "A3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 36,
+  "status": "ok",
+  "track": "tw/1534005710",
+  "v": 1,
+  "voiced": 10.0
+ },
  "無人知曉的我|周興哲": {
   "checked": "2026-12-04",
   "dropped": 3,
@@ -29418,6 +29488,14 @@
   "track": "tw/1859554874",
   "v": 1,
   "voiced": 25.9
+ },
+ "霧|王菲": {
+  "checked": "2026-12-18",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "reason": "few_notes",
+  "status": "none",
+  "track": "tw/6844427559",
+  "v": 1
  },
  "露水|李婭莎": {
   "checked": "2026-11-18",

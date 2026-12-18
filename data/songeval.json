@@ -2317,6 +2317,20 @@
   "track": "tw/6813197034",
   "v": 1
  },
+ "fire|藝聲": {
+  "checked": "2026-12-18",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.396,
+   4.123,
+   4.166,
+   4.011,
+   3.933
+  ],
+  "status": "ok",
+  "track": "tw/1893502381",
+  "v": 1
+ },
  "firstlove|宇多田ヒカル": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -2441,6 +2455,20 @@
   ],
   "status": "ok",
   "track": "tw/1791495637",
+  "v": 1
+ },
+ "foryou|bts防彈少年團": {
+  "checked": "2026-12-18",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.05,
+   3.84,
+   4.082,
+   3.756,
+   3.622
+  ],
+  "status": "ok",
+  "track": "tw/1147103086",
   "v": 1
  },
  "free|rumijinuejaeandrewchoikpopdemonhunterscast": {
@@ -5831,6 +5859,20 @@
   "track": "jp/1523021641",
   "v": 1
  },
+ "shiroihoshi|藝聲": {
+  "checked": "2026-12-18",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.204,
+   4.204,
+   4.195,
+   4.002,
+   3.875
+  ],
+  "status": "ok",
+  "track": "tw/1893502690",
+  "v": 1
+ },
  "sispuellamagica|梶浦由記": {
   "checked": "2026-12-16",
   "model": "songeval-muq6-fp32",
@@ -5983,6 +6025,20 @@
   ],
   "status": "ok",
   "track": "jp/270060782",
+  "v": 1
+ },
+ "specialz|kinggnu": {
+  "checked": "2026-12-18",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.125,
+   3.806,
+   3.966,
+   3.836,
+   3.749
+  ],
+  "status": "ok",
+  "track": "tw/1716523329",
   "v": 1
  },
  "spicy|aespa": {
@@ -13476,17 +13532,17 @@
   "v": 1
  },
  "倔強|variousartists": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-18",
   "model": "songeval-muq6-fp32",
   "scores": [
-   4.489,
-   4.432,
-   4.461,
-   4.351,
-   4.285
+   4.202,
+   3.831,
+   3.91,
+   3.661,
+   3.614
   ],
   "status": "ok",
-  "track": "tw/6844465769",
+  "track": "tw/183919743",
   "v": 1
  },
  "倖せさがして|五木ひろし": {
@@ -15281,6 +15337,20 @@
   "track": "tw/892751137",
   "v": 1
  },
+ "夕陽無限好|陳奕迅": {
+  "checked": "2026-12-18",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.279,
+   4.118,
+   4.19,
+   4.13,
+   3.975
+  ],
+  "status": "ok",
+  "track": "tw/1443375265",
+  "v": 1
+ },
  "多遠都要在一起|gem鄧紫棋": {
   "checked": "2026-12-16",
   "model": "songeval-muq6-fp32",
@@ -15419,6 +15489,20 @@
   ],
   "status": "ok",
   "track": "jp/938553963",
+  "v": 1
+ },
+ "夢中人|王菲": {
+  "checked": "2026-12-18",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.89,
+   3.779,
+   3.828,
+   3.446,
+   3.393
+  ],
+  "status": "ok",
+  "track": "tw/1463501535",
   "v": 1
  },
  "夢中的情話|江蕙": {
@@ -15685,6 +15769,20 @@
   ],
   "status": "ok",
   "track": "jp/1862900054",
+  "v": 1
+ },
+ "天晴|士杰": {
+  "checked": "2026-12-18",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.33,
+   4.088,
+   4.152,
+   4.252,
+   4.029
+  ],
+  "status": "ok",
+  "track": "tw/6842773162",
   "v": 1
  },
  "天行九歌|霍尊": {
@@ -16245,6 +16343,20 @@
   ],
   "status": "ok",
   "track": "jp/1887501692",
+  "v": 1
+ },
+ "將要離開你|任賢齊": {
+  "checked": "2026-12-18",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.25,
+   4.116,
+   4.21,
+   4.033,
+   4.037
+  ],
+  "status": "ok",
+  "track": "tw/6842390682",
   "v": 1
  },
  "對我祝福|許富凱": {
@@ -20511,6 +20623,20 @@
   "track": "tw/1722002879",
   "v": 1
  },
+ "無人知曉|田馥甄": {
+  "checked": "2026-12-18",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.995,
+   3.76,
+   3.841,
+   3.6,
+   3.584
+  ],
+  "status": "ok",
+  "track": "tw/1534005710",
+  "v": 1
+ },
  "無人知曉的我|周興哲": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -22415,6 +22541,20 @@
   "track": "tw/6789014110",
   "v": 1
  },
+ "血汗涙|bts防彈少年團": {
+  "checked": "2026-12-18",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.165,
+   4.031,
+   4.039,
+   3.86,
+   3.943
+  ],
+  "status": "ok",
+  "track": "jp/1445297312",
+  "v": 1
+ },
  "行星|理想混蛋": {
   "checked": "2026-12-15",
   "model": "songeval-muq6-fp32",
@@ -23015,6 +23155,20 @@
   ],
   "status": "ok",
   "track": "tw/1731074668",
+  "v": 1
+ },
+ "過了幾天|郭家瑋": {
+  "checked": "2026-12-18",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.423,
+   4.271,
+   4.413,
+   4.258,
+   3.959
+  ],
+  "status": "ok",
+  "track": "tw/1802541284",
   "v": 1
  },
  "過去を喰らう|花譜": {
@@ -23659,6 +23813,20 @@
   ],
   "status": "ok",
   "track": "tw/1859554874",
+  "v": 1
+ },
+ "霧|王菲": {
+  "checked": "2026-12-18",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.67,
+   3.524,
+   3.399,
+   3.396,
+   3.29
+  ],
+  "status": "ok",
+  "track": "tw/6844427559",
   "v": 1
  },
  "露水|李婭莎": {

@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "cover",
  "site_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
- "checked_at": "2026-12-18T07:23:26+08:00",
+ "checked_at": "2026-12-18T17:51:16+08:00",
  "errors": [],
  "charts": [
   {
@@ -17912,7 +17912,7 @@
    ],
    "period_key": "2026-12-18",
    "rank_change": "history",
-   "fetched_at": "2026-12-18T07:23:26+08:00",
+   "fetched_at": "2026-12-18T17:51:16+08:00",
    "stale": false
   },
   {
@@ -17924,7 +17924,7 @@
    },
    "period": "2026/09/20 ~ 2026/12/18",
    "source_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
-   "videos": 222,
+   "videos": 223,
    "rows": [
     {
      "rank": 1,
@@ -19230,6 +19230,21 @@
        "apple"
       ]
      }
+    },
+    {
+     "rank": 18,
+     "title": "強風オールバッグ",
+     "artist": "",
+     "covers": 1,
+     "cover_video": "C6X7h_7w45I",
+     "performers": [
+      [
+       "Echira薇音",
+       "C6X7h_7w45I"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true
     },
     {
      "rank": 18,
@@ -31836,7 +31851,7 @@
    ],
    "period_key": "2026-09-20_2026-12-18",
    "rank_change": "history",
-   "fetched_at": "2026-12-18T07:23:26+08:00",
+   "fetched_at": "2026-12-18T17:51:16+08:00",
    "stale": false
   }
  ]
