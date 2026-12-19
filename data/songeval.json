@@ -4655,6 +4655,20 @@
   "track": "tw/1440650039",
   "v": 1
  },
+ "mono|idle": {
+  "checked": "2026-12-19",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.472,
+   4.411,
+   4.494,
+   4.306,
+   4.229
+  ],
+  "status": "ok",
+  "track": "tw/1869130804",
+  "v": 1
+ },
  "moonriver|andywilliams": {
   "checked": "2026-12-15",
   "model": "songeval-muq6-fp32",
@@ -6111,6 +6125,20 @@
   "track": "tw/1709554997",
   "v": 1
  },
+ "starsalign|r3habjolintsai": {
+  "checked": "2026-12-19",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.549,
+   4.281,
+   4.417,
+   4.393,
+   4.258
+  ],
+  "status": "ok",
+  "track": "tw/1558457970",
+  "v": 1
+ },
  "startingfromzero|grandtheftautovi": {
   "checked": "2026-12-15",
   "model": "songeval-muq6-fp32",
@@ -7313,6 +7341,20 @@
   ],
   "status": "ok",
   "track": "jp/283306773",
+  "v": 1
+ },
+ "winteragain|glay": {
+  "checked": "2026-12-19",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.649,
+   3.457,
+   3.425,
+   3.214,
+   3.481
+  ],
+  "status": "ok",
+  "track": "jp/1502221893",
   "v": 1
  },
  "wonderfultonight|ericclapton": {
@@ -11095,6 +11137,20 @@
   "track": "jp/1494664821",
   "v": 1
  },
+ "ファンファーレ|玉置浩二": {
+  "checked": "2026-12-19",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.43,
+   4.192,
+   4.322,
+   4.066,
+   4.11
+  ],
+  "status": "ok",
+  "track": "jp/1844327943",
+  "v": 1
+ },
  "フィクサー|ぬゆり": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -12159,6 +12215,20 @@
   "track": "jp/1808602518",
   "v": 1
  },
+ "レイニーブルー|徳永英明": {
+  "checked": "2026-12-19",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.037,
+   3.769,
+   3.74,
+   3.542,
+   3.58
+  ],
+  "status": "ok",
+  "track": "jp/1442930595",
+  "v": 1
+ },
  "レクイエム|kanaria": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -12285,6 +12355,20 @@
   "track": "jp/1440746483",
   "v": 1
  },
+ "ロマンスの神様|広瀬香美": {
+  "checked": "2026-12-19",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.069,
+   3.895,
+   3.863,
+   3.923,
+   3.767
+  ],
+  "status": "ok",
+  "track": "jp/162932332",
+  "v": 1
+ },
  "ロミオとシンデレラ|doriko": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -12311,6 +12395,20 @@
   ],
   "status": "ok",
   "track": "jp/944116792",
+  "v": 1
+ },
+ "ロンリーチャップリン|鈴木聖美withratsstar": {
+  "checked": "2026-12-19",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.142,
+   3.87,
+   3.839,
+   3.834,
+   3.656
+  ],
+  "status": "ok",
+  "track": "jp/1536764195",
   "v": 1
  },
  "ロンリーチャップリン|鈴木聖美withラッツスター": {
@@ -20119,6 +20217,20 @@
   "track": "tw/1726967549",
   "v": 1
  },
+ "浪漫飛行|米米club": {
+  "checked": "2026-12-19",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.136,
+   3.908,
+   3.852,
+   3.797,
+   3.836
+  ],
+  "status": "ok",
+  "track": "jp/1537514736",
+  "v": 1
+ },
  "浪花恋しぐれ|都はるみ岡千秋": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -22163,6 +22275,20 @@
   "track": "jp/1828134663",
   "v": 1
  },
+ "與龍共舞|鄺美雲": {
+  "checked": "2026-12-19",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.301,
+   3.314,
+   3.102,
+   3.172,
+   3.137
+  ],
+  "status": "ok",
+  "track": "tw/1739730852",
+  "v": 1
+ },
  "舊傘|丁姵均": {
   "checked": "2026-12-14",
   "model": "songeval-muq6-fp32",
@@ -22357,6 +22483,20 @@
   ],
   "status": "ok",
   "track": "tw/1824122176",
+  "v": 1
+ },
+ "莫等以後|徐若瑄": {
+  "checked": "2026-12-19",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   3.96,
+   3.754,
+   3.756,
+   3.772,
+   3.689
+  ],
+  "status": "ok",
+  "track": "tw/6842865171",
   "v": 1
  },
  "萬千花蕊慈母悲哀|珂拉琪": {
@@ -22875,6 +23015,20 @@
   ],
   "status": "ok",
   "track": "tw/6783804184",
+  "v": 1
+ },
+ "趁我還會記|荒山亮": {
+  "checked": "2026-12-19",
+  "model": "songeval-muq6-fp32",
+  "scores": [
+   4.21,
+   4.163,
+   4.12,
+   4.069,
+   3.884
+  ],
+  "status": "ok",
+  "track": "tw/859838196",
   "v": 1
  },
  "趁早|張宇": {
