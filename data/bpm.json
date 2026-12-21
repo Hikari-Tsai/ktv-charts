@@ -3973,6 +3973,17 @@
   "status": "ok",
   "track": "jp/1840081736"
  },
+ "jinglebellrock|bobbyhelmshallotates": {
+  "avg_bpm": 121.067,
+  "beats": 60,
+  "bpm": 121.067,
+  "checked": "2026-12-21",
+  "mode": "variable",
+  "model": "beat-this-final0",
+  "signature": 4,
+  "status": "ok",
+  "track": "jp/815714668"
+ },
  "jumpingmachine|lbi利比": {
   "avg_bpm": 127.962,
   "beats": 64,
@@ -6546,6 +6557,17 @@
   "signature": 4,
   "status": "ok",
   "track": "tw/1891050046"
+ },
+ "snowman|sia": {
+  "avg_bpm": 209.96,
+  "beats": 105,
+  "bpm": 209.988,
+  "checked": "2026-12-21",
+  "mode": "constant",
+  "model": "beat-this-final0",
+  "signature": 6,
+  "status": "ok",
+  "track": "jp/1440098017"
  },
  "snowman|林家謙": {
   "avg_bpm": 123.984,
