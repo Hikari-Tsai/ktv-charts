@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "cover",
  "site_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
- "checked_at": "2026-12-22T18:28:13+08:00",
+ "checked_at": "2026-12-23T02:41:00+08:00",
  "errors": [],
  "charts": [
   {
@@ -18,7 +18,7 @@
     "en": "Most Covered · All Time",
     "ja": "累計カバー数"
    },
-   "period": "2026/12/22",
+   "period": "2026/12/23",
    "source_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
    "videos": 1095,
    "rows": [
@@ -17918,9 +17918,9 @@
      }
     }
    ],
-   "period_key": "2026-12-22",
+   "period_key": "2026-12-23",
    "rank_change": "history",
-   "fetched_at": "2026-12-22T18:28:13+08:00",
+   "fetched_at": "2026-12-23T02:41:00+08:00",
    "stale": false
   },
   {
@@ -17930,9 +17930,9 @@
     "en": "Most Covered · Last 90 Days",
     "ja": "直近 90 日のカバー数"
    },
-   "period": "2026/09/24 ~ 2026/12/22",
+   "period": "2026/09/25 ~ 2026/12/23",
    "source_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
-   "videos": 223,
+   "videos": 221,
    "rows": [
     {
      "rank": 1,
@@ -18945,95 +18945,140 @@
      }
     },
     {
-     "rank": 6,
-     "title": "刺到整身軀",
-     "artist": "970, 春風 & 潤少",
-     "covers": 2,
-     "cover_video": "lHpzGmElCdI",
+     "rank": 14,
+     "title": "藍悼花",
+     "artist": "酔シグレ",
+     "covers": 1,
+     "cover_video": "Bwo_CNRkGH4",
      "performers": [
       [
-       "Eruru 白音エルル",
-       "lHpzGmElCdI"
-      ],
-      [
-       "xxhacucoxx 白白虹",
-       "Gus2znmfZrc"
+       "Akari 灯理",
+       "Bwo_CNRkGH4"
       ]
      ],
-     "last_rank": 6,
-     "is_new": false,
-     "genre": "台灣流行樂",
-     "apple": "tw/1761320048",
-     "art": "Music221/v4/06/20/3d/06203d9e-1e56-aa67-de9f-b9117d7419d5/4710149711045_cover.jpg",
-     "spotify": "3owjOfhRyHi08hDbNXKPui",
-     "bpm": 135,
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "tw/1623966142",
+     "art": "Music122/v4/9c/39/de/9c39deaf-5efc-dd7d-e7d2-44856d299130/859758213954_cover.jpg",
+     "spotify": "3M7kQm1onVirNS9wwh6PHi",
+     "bpm": 77,
      "range": {
-      "low": 52,
-      "high": 65,
+      "low": 60,
+      "high": 77,
       "m": {
-       "v": "ok"
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
       },
       "f": {
-       "v": "low",
-       "key": 1,
+       "v": "vhigh",
+       "key": -5,
        "oct": 0
       },
-      "fit": "m"
+      "fit": "f"
      },
      "aes": [
-      3.86,
-      3.41,
-      3.68,
-      3.49,
-      3.51
+      4.61,
+      4.45,
+      4.5,
+      4.5,
+      4.39
      ],
      "tags": {
       "genre": [
-       "Disco Polo"
-      ],
-      "mood": [
-       "danceable",
-       "party"
+       "Ballad",
+       "Pop Rock"
       ],
       "instrument": [
-       "synthesizer"
+       "drums",
+       "electricguitar"
+      ],
+      "vocal": [
+       "female"
       ]
      },
      "info": {
-      "lyricist": [
-       "蔡秉潤",
-       "洪瑜鴻",
-       "王偉駿",
-       "何兆民"
-      ],
-      "composer": [
-       "蔡秉潤",
-       "洪瑜鴻",
-       "王偉駿",
-       "何兆民"
-      ],
-      "arranger": [
-       "DJ CK 搖擺叔叔"
-      ],
-      "producer": [
-       "DJ CK 搖擺叔叔"
-      ],
-      "year": "2024",
-      "released": "2024-08-22",
-      "label": "混血兒娛樂股份有限公司",
-      "album": "刺到整身軀",
-      "isrc": "TWDJ52400007",
-      "type": "台語流行專輯",
-      "copyright": "℗ 2024 混血兒娛樂工作室",
-      "ncl": 547567,
+      "year": "2022",
+      "released": "2022-05-27",
+      "label": "Various Artists",
+      "album": "HARMONICS",
+      "copyright": "℗ 2022 Various Artists",
       "src": [
-       "ncl",
        "apple"
       ]
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
+     "title": "言霊",
+     "artist": "V.W.P",
+     "covers": 1,
+     "cover_video": "8xN1WFt_0E8",
+     "performers": [
+      [
+       "Oumua 埃穆亞",
+       "8xN1WFt_0E8"
+      ]
+     ],
+     "last_rank": 15,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "tw/1700379464",
+     "art": "Music116/v4/3a/d3/1e/3ad31ec1-ca1b-1c54-fb34-b52f9f011015/ANTCD-48892.jpg",
+     "spotify": "65oyqRXMd1Nf3z2AZroTOR",
+     "bpm": 85,
+     "range": {
+      "low": 64,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": 1,
+       "oct": -12
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.1,
+      3.92,
+      4.06,
+      3.93,
+      3.84
+     ],
+     "tags": {
+      "mood": [
+       "relaxed"
+      ],
+      "instrument": [
+       "piano"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "カンザキイオリ"
+      ],
+      "composer": [
+       "カンザキイオリ"
+      ],
+      "year": "2022",
+      "released": "2022-01-21",
+      "label": "PHENOMENON RECORD",
+      "album": "運命 (feat. KAF, RIM, Harusaruhi, Isekaijoucho & KOKO)",
+      "copyright": "℗ 2023 PHENOMENON RECORD",
+      "mb": "ca92d3d6-8fae-453f-b46d-181592f7f4e6",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 14,
      "title": "GALisMIND",
      "artist": "",
      "covers": 1,
@@ -19044,11 +19089,90 @@
        "FYTNdDHtqjE"
       ]
      ],
+     "last_rank": 15,
+     "is_new": false
+    },
+    {
+     "rank": 14,
+     "title": "孤勇者",
+     "artist": "陳奕迅",
+     "covers": 1,
+     "cover_video": "EZ_Jnd2heFQ",
+     "performers": [
+      [
+       "艾瑟莉雅Axeria",
+       "EZ_Jnd2heFQ"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Mandopop",
+     "apple": "tw/1596938779",
+     "art": "Music126/v4/2f/fd/80/2ffd80da-797f-2a9f-f7c1-9c7f34c802f0/21UM1IM38495.rgb.jpg",
+     "spotify": "6akVETVeqqPVvuBS5e0EB1",
+     "bpm": 65,
+     "range": {
+      "low": 44,
+      "high": 58,
+      "m": {
+       "v": "low",
+       "key": 1,
+       "oct": 0
+      },
+      "f": {
+       "v": "low",
+       "key": 0,
+       "oct": 12
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.89,
+      4.05,
+      3.83,
+      3.71,
+      3.7
+     ],
+     "tags": {
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "male"
+      ]
+     },
+     "info": {
+      "year": "2021",
+      "released": "2021-11-08",
+      "label": "Eas Music Ltd",
+      "album": "孤勇者 (《英雄聯盟:雙城之戰》動畫劇集中文主題曲) - Single",
+      "copyright": "℗ 2021 Eas Music Ltd",
+      "src": [
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 14,
+     "title": "黑暗的盡頭",
+     "artist": "",
+     "covers": 1,
+     "cover_video": "-yvE0X19Sfs",
+     "performers": [
+      [
+       "森森鈴蘭",
+       "-yvE0X19Sfs"
+      ]
+     ],
      "last_rank": null,
      "is_new": true
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Internet Overdose",
      "artist": "",
      "covers": 1,
@@ -19059,11 +19183,11 @@
        "vs1ce_gEY2o"
       ]
      ],
-     "last_rank": null,
-     "is_new": true
+     "last_rank": 15,
+     "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ラブチーノ",
      "artist": "",
      "covers": 1,
@@ -19074,11 +19198,11 @@
        "Xkb0pFmlvFQ"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "シャルル",
      "artist": "バルーン",
      "covers": 1,
@@ -19089,7 +19213,7 @@
        "h0TbUmEJEvg"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1271271759",
@@ -19149,7 +19273,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ソラゴト",
      "artist": "明透",
      "covers": 1,
@@ -19160,7 +19284,7 @@
        "9ocEtBM4DsQ"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1680653177",
@@ -19208,22 +19332,7 @@
      }
     },
     {
-     "rank": 15,
-     "title": "藍悼花",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "Bwo_CNRkGH4",
-     "performers": [
-      [
-       "Akari 灯理",
-       "Bwo_CNRkGH4"
-      ]
-     ],
-     "last_rank": 17,
-     "is_new": false
-    },
-    {
-     "rank": 15,
+     "rank": 14,
      "title": "天使にふれたよ",
      "artist": "",
      "covers": 1,
@@ -19234,71 +19343,11 @@
        "hde1ZglG6bA"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false
     },
     {
-     "rank": 15,
-     "title": "言霊",
-     "artist": "V.W.P",
-     "covers": 1,
-     "cover_video": "8xN1WFt_0E8",
-     "performers": [
-      [
-       "Oumua 埃穆亞",
-       "8xN1WFt_0E8"
-      ]
-     ],
-     "last_rank": null,
-     "is_new": true,
-     "genre": "J-Pop",
-     "apple": "tw/1700379464",
-     "art": "Music116/v4/3a/d3/1e/3ad31ec1-ca1b-1c54-fb34-b52f9f011015/ANTCD-48892.jpg",
-     "spotify": "65oyqRXMd1Nf3z2AZroTOR",
-     "bpm": 85,
-     "range": {
-      "low": 64,
-      "high": 74,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": 1,
-       "oct": -12
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.1,
-      3.92,
-      4.06,
-      3.93,
-      3.84
-     ],
-     "tags": {
-      "mood": [
-       "relaxed"
-      ],
-      "instrument": [
-       "piano"
-      ]
-     },
-     "info": {
-      "year": "2022",
-      "released": "2022-01-21",
-      "label": "PHENOMENON RECORD",
-      "album": "運命 (feat. KAF, RIM, Harusaruhi, Isekaijoucho & KOKO)",
-      "copyright": "℗ 2023 PHENOMENON RECORD",
-      "src": [
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 15,
+     "rank": 14,
      "title": "起初說.在時間尚未命名、天地尚未分明之時,故事由此開始。誰才是我溫柔悍勇的造物,賜我筋骨賜我血肉與髮膚。",
      "artist": "",
      "covers": 1,
@@ -19309,11 +19358,11 @@
        "fyM0W1Nrvww"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "強風オールバッグ",
      "artist": "",
      "covers": 1,
@@ -19324,11 +19373,11 @@
        "C6X7h_7w45I"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "蜜月アン・ドゥ・トロワ",
      "artist": "DATEKEN feat. 下田麻美",
      "covers": 1,
@@ -19339,7 +19388,7 @@
        "RKB0x2c7vwA"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "アニメ",
      "apple": "jp/1333438903",
@@ -19385,7 +19434,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "夢と葉桜",
      "artist": "",
      "covers": 1,
@@ -19396,11 +19445,11 @@
        "3TrpS2EdXM8"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "恋だろ",
      "artist": "wacci",
      "covers": 1,
@@ -19411,7 +19460,7 @@
        "KyRvqsO-5zM"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1651436674",
@@ -19468,7 +19517,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Golden",
      "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
      "covers": 1,
@@ -19479,7 +19528,7 @@
        "7aSRYeIxohM"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/1820264150",
@@ -19565,7 +19614,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "the EmpErroR",
      "artist": "Sasakure.Uk",
      "covers": 1,
@@ -19576,7 +19625,7 @@
        "N3IehI9hUec"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "tw/1633648715",
@@ -19629,7 +19678,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "星降る海",
      "artist": "Aqu3ra, 超かぐや姫! & 月見ヤチヨ(cv.早見沙織)",
      "covers": 1,
@@ -19640,7 +19689,7 @@
        "6cCuY_dAfh0"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1869843665",
@@ -19705,7 +19754,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Avid",
      "artist": "SawanoHiroyuki[nZk]",
      "covers": 1,
@@ -19716,7 +19765,7 @@
        "HlThjo6dqk0"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Rock",
      "apple": "tw/1562122319",
@@ -19779,7 +19828,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ブレインロット",
      "artist": "東京真中",
      "covers": 1,
@@ -19790,7 +19839,7 @@
        "BtHz4iGD34A"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1875880766",
@@ -19861,7 +19910,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "月亮代表我的心",
      "artist": "鄧麗君",
      "covers": 1,
@@ -19872,7 +19921,7 @@
        "G-1ddKREGkQ"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "華語流行樂",
      "apple": "tw/1443430112",
@@ -19941,7 +19990,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "あなたのために",
      "artist": "",
      "covers": 1,
@@ -19952,11 +20001,11 @@
        "T2qJnsLDffM"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "怪獣の花唄",
      "artist": "Vaundy",
      "covers": 1,
@@ -19967,7 +20016,7 @@
        "x83I6OcBzbE"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "kkbox": "P-DEF6WWhnTeOCytlD",
      "genre": "Rock",
@@ -20037,7 +20086,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "虎視眈々",
      "artist": "梅とら",
      "covers": 1,
@@ -20048,7 +20097,7 @@
        "OXez0TfhLkI"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1009280068",
@@ -20105,7 +20154,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "雪の華",
      "artist": "中島 美嘉",
      "covers": 1,
@@ -20116,7 +20165,7 @@
        "-UftJmFwLbg"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1535491085",
@@ -20178,7 +20227,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "迷星叫",
      "artist": "MyGO!!!!!",
      "covers": 1,
@@ -20189,7 +20238,7 @@
        "vztywps0dR8"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "tw/1783644604",
@@ -20247,7 +20296,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "すうぃ〜と♡ぱーてぃー",
      "artist": "小倉 唯",
      "covers": 1,
@@ -20258,7 +20307,7 @@
        "UyB3zHe3Dh8"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1804266948",
@@ -20326,7 +20375,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "EveR ∞ LastinG ∞ NighT feat.初音ミク、鏡音リン・レン、巡音ルカ、KAITO、MEIKO、GUMI、神威がくぽ",
      "artist": "ひとしずくP × やま△",
      "covers": 1,
@@ -20337,7 +20386,7 @@
        "y3fKKsWAYNc"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/980248405",
@@ -20386,7 +20435,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "MORE",
      "artist": "K/DA, Madison Beer & i-dle",
      "covers": 1,
@@ -20397,7 +20446,7 @@
        "QUsQO2VXf3w"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Pop",
      "apple": "tw/1832564134",
@@ -20457,7 +20506,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "99次我愛他",
      "artist": "元若藍",
      "covers": 1,
@@ -20468,7 +20517,7 @@
        "St-wp0FGjik"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "spotify": "4I0pvuRzUM0MenwlZNpvHR",
      "sp_art": "ab67616d00001e029bc7770d92012fb58c2dfab8",
@@ -20490,7 +20539,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "fake face dance music",
      "artist": "音田 雅則",
      "covers": 1,
@@ -20501,7 +20550,7 @@
        "Q5dH6haM9zU"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1693751401",
@@ -20557,7 +20606,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "I'm Stuck",
      "artist": "陳忻玥、老K",
      "covers": 1,
@@ -20568,11 +20617,11 @@
        "hxnAoleijf4"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "如果",
      "artist": "Bo Peep & 菠蘿賽東",
      "covers": 1,
@@ -20583,7 +20632,7 @@
        "r8o1ngnsuOc"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "華語嘻哈",
      "apple": "tw/6794273960",
@@ -20628,7 +20677,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "弄舌",
      "artist": "王子健",
      "covers": 1,
@@ -20639,7 +20688,7 @@
        "B-iJgRJ69iA"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "マンドポップ",
      "apple": "jp/1804529867",
@@ -20683,7 +20732,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "探し人の紡ぎ歌",
      "artist": "未来古代楽団",
      "covers": 1,
@@ -20694,7 +20743,7 @@
        "Ljiz-lrVyxs"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "ワールド",
      "apple": "jp/1849057864",
@@ -20743,7 +20792,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "有形的翅膀",
      "artist": "張韶涵",
      "covers": 1,
@@ -20754,7 +20803,7 @@
        "VrUfPzQRCUY"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1732197373",
@@ -20822,7 +20871,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "PSYCHO",
      "artist": "BABYMONSTER",
      "covers": 1,
@@ -20833,7 +20882,7 @@
        "syUA3QAk2qs"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "kkbox": "5aeyLBeDyKyO6pp84t",
      "genre": "Dance",
@@ -20889,7 +20938,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Stereo Love",
      "artist": "Edward Maya & Vika Jigulina",
      "covers": 1,
@@ -20900,7 +20949,7 @@
        "P5x66TrsMR0"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Dance",
      "apple": "us/351996354",
@@ -20967,7 +21016,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "うっせぇわ",
      "artist": "Ado",
      "covers": 1,
@@ -20978,7 +21027,7 @@
        "8zdQqPXm-D4"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1535123742",
@@ -21037,7 +21086,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "千本桜",
      "artist": "黒うさP",
      "covers": 1,
@@ -21048,7 +21097,7 @@
        "dYyFch52lRc"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "ポップ",
      "apple": "jp/505371452",
@@ -21110,7 +21159,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "晩餐歌",
      "artist": "tuki.",
      "covers": 1,
@@ -21121,7 +21170,7 @@
        "OKjRsBttwNI"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "kkbox": "9XBRIdzi3wYrDq5D6G",
      "genre": "J-Pop",
@@ -21179,7 +21228,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ALWAYS BE",
      "artist": "",
      "covers": 1,
@@ -21190,11 +21239,11 @@
        "RvFHUKBGj6g"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "I Won't Give Up",
      "artist": "Jason Mraz",
      "covers": 1,
@@ -21205,7 +21254,7 @@
        "25zDGWmvq9Q"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Pop",
      "apple": "tw/509536631",
@@ -21256,7 +21305,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "シャンティ",
      "artist": "wotaku",
      "covers": 1,
@@ -21267,7 +21316,7 @@
        "xo_g4RKUtms"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1585735600",
@@ -21324,7 +21373,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "二時間だけのバカンス",
      "artist": "宇多田ヒカル",
      "covers": 1,
@@ -21335,7 +21384,7 @@
        "k5qfXl1N-aw"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1428767883",
@@ -21390,7 +21439,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "海嶼你",
      "artist": "馬也_Crabbit & Cole先生",
      "covers": 1,
@@ -21401,7 +21450,7 @@
        "yrCIQPu-ilE"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1692508528",
@@ -21449,7 +21498,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Abracadabra",
      "artist": "Lady Gaga",
      "covers": 1,
@@ -21460,7 +21509,7 @@
        "u42yqIEyW7o"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Pop",
      "apple": "tw/1792667005",
@@ -21532,7 +21581,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Drama",
      "artist": "aespa",
      "covers": 1,
@@ -21543,7 +21592,7 @@
        "OJOXtt6vPeM"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/1715939931",
@@ -21609,7 +21658,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Keep Being Kind",
      "artist": "EmptyORio",
      "covers": 1,
@@ -21620,7 +21669,7 @@
        "5Ybzm8GOh7c"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Punk",
      "apple": "tw/1868290671",
@@ -21676,7 +21725,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ROSE",
      "artist": "HANA",
      "covers": 1,
@@ -21687,7 +21736,7 @@
        "WmI4u0qJnbo"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1803063210",
@@ -21760,7 +21809,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "アイデンティティ",
      "artist": "Kanaria",
      "covers": 1,
@@ -21771,7 +21820,7 @@
        "J2OvybkU5mc"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Pop",
      "apple": "jp/1604539599",
@@ -21832,7 +21881,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Gimme×Gimme",
      "artist": "八王子P × Giga",
      "covers": 1,
@@ -21843,7 +21892,7 @@
        "s5DNYOUlDWk"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Electronic",
      "apple": "tw/1475739739",
@@ -21913,7 +21962,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "TEST ME",
      "artist": "Chanmina",
      "covers": 1,
@@ -21924,7 +21973,7 @@
        "vjRrDNiA3NI"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1866862252",
@@ -21975,7 +22024,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "一二三",
      "artist": "Penthouse",
      "covers": 1,
@@ -21986,7 +22035,7 @@
        "UJEr_bi4c7k"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "R&B/Soul",
      "apple": "jp/1887443952",
@@ -22037,7 +22086,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "恋するフォーチュンクッキー",
      "artist": "AKB48",
      "covers": 1,
@@ -22048,7 +22097,7 @@
        "22n1D68guEk"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/793025506",
@@ -22107,7 +22156,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "下潛",
      "artist": "川青 & Morerare",
      "covers": 1,
@@ -22118,7 +22167,7 @@
        "pT8mm1bpaus"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "華語流行樂",
      "apple": "tw/1776305879",
@@ -22182,7 +22231,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "心做し",
      "artist": "蝶々P",
      "covers": 1,
@@ -22193,7 +22242,7 @@
        "um8-vmeNmk0"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1521399728",
@@ -22256,7 +22305,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "老公天下第一",
      "artist": "葉洛洛",
      "covers": 1,
@@ -22267,7 +22316,7 @@
        "X3LUla9RIMg"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "華語流行樂",
      "apple": "tw/1594570222",
@@ -22318,7 +22367,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "壱雫空",
      "artist": "MyGO!!!!!",
      "covers": 1,
@@ -22329,7 +22378,7 @@
        "rSBWzTAUJ7w"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "tw/1777382324",
@@ -22394,7 +22443,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "花に亡霊",
      "artist": "ヨルシカ",
      "covers": 1,
@@ -22405,7 +22454,7 @@
        "ZDfMGxoePkY"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1519740266",
@@ -22473,7 +22522,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "雨愛",
      "artist": "楊丞琳",
      "covers": 1,
@@ -22484,7 +22533,7 @@
        "MYidnZe4SQU"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "kkbox": "8snyrQ7NV0ZqmaxIzZ",
      "genre": "Mandopop",
@@ -22546,7 +22595,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "NIGHT DANCER",
      "artist": "imase",
      "covers": 1,
@@ -22557,7 +22606,7 @@
        "4EpGLNNyWZA"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "kkbox": "4o56KQl6tWt5k55ttq",
      "genre": "J-Pop",
@@ -22620,7 +22669,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ゲシュタルト",
      "artist": "花譜",
      "covers": 1,
@@ -22631,7 +22680,7 @@
        "XAVCScW2Uq4"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1747225955",
@@ -22701,7 +22750,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "六等星",
      "artist": "ざらめ",
      "covers": 1,
@@ -22712,7 +22761,7 @@
        "D7ZTP0Xr4Yk"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1754900277",
@@ -22776,7 +22825,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "恋",
      "artist": "星野源",
      "covers": 1,
@@ -22787,7 +22836,7 @@
        "ac6TBdAqm9c"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1156375396",
@@ -22851,7 +22900,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "新時代",
      "artist": "Ado",
      "covers": 1,
@@ -22862,7 +22911,7 @@
        "VQHJFRGgO-I"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1626392364",
@@ -22925,7 +22974,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "睡魔",
      "artist": "缶缶 & Ayase",
      "covers": 1,
@@ -22936,7 +22985,7 @@
        "zsXm5W4BUZY"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1566131357",
@@ -23001,7 +23050,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ルーマー",
      "artist": "ポリスピカデリー",
      "covers": 1,
@@ -23012,7 +23061,7 @@
        "eMsAE2HQZjY"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1492852448",
@@ -23063,7 +23112,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "天文学者",
      "artist": "",
      "covers": 1,
@@ -23074,11 +23123,11 @@
        "cDawB_Rvq5A"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "可愛くてごめん",
      "artist": "HoneyWorks",
      "covers": 1,
@@ -23089,7 +23138,7 @@
        "l6hnMhl7h-8"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1638049033",
@@ -23146,7 +23195,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "プロポーズ",
      "artist": "なとり",
      "covers": 1,
@@ -23157,7 +23206,7 @@
        "cOxmbHQY3FE"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1815738585",
@@ -23214,7 +23263,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "numb numb",
      "artist": "TAK",
      "covers": 1,
@@ -23225,7 +23274,7 @@
        "P_8CoG2lJOc"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/6766820661",
@@ -23278,7 +23327,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Sis puella magica!",
      "artist": "梶浦由記",
      "covers": 1,
@@ -23289,7 +23338,7 @@
        "8Iu4eTcAP8k"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "tw/1563448726",
@@ -23363,7 +23412,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "とっておきの一撃を!",
      "artist": "榊ネス",
      "covers": 1,
@@ -23374,7 +23423,7 @@
        "66xHLM10mko"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/6833425466",
@@ -23423,7 +23472,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ただ声一つ",
      "artist": "ロクデナシ",
      "covers": 1,
@@ -23434,7 +23483,7 @@
        "Ln9zJ9sk28I"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1599674592",
@@ -23499,7 +23548,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "エンヴィーベイビー",
      "artist": "Kanaria",
      "covers": 1,
@@ -23510,7 +23559,7 @@
        "3AfTCyWjPNg"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1554407037",
@@ -23568,7 +23617,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "リードコントロール",
      "artist": "なるみや",
      "covers": 1,
@@ -23579,7 +23628,7 @@
        "IfxJ-VsHdYo"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1765448512",
@@ -23641,7 +23690,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "他守恆",
      "artist": "",
      "covers": 1,
@@ -23652,11 +23701,11 @@
        "TZKx9gfMDus"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "病欠",
      "artist": "",
      "covers": 1,
@@ -23667,11 +23716,11 @@
        "8Q4qCNKneXw"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Bois Lie",
      "artist": "Avril Lavigne",
      "covers": 1,
@@ -23682,7 +23731,7 @@
        "qXTdiR63vts"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Pop",
      "apple": "us/1744965335",
@@ -23759,7 +23808,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "想和你看五月的晚霞",
      "artist": "陳華",
      "covers": 1,
@@ -23770,7 +23819,7 @@
        "nQCQMRmwNM4"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "kkbox": "4m43tA6nf387qp8Wsm",
      "genre": "Pop",
@@ -23838,7 +23887,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "直到我遇見了你",
      "artist": "李友廷",
      "covers": 1,
@@ -23849,7 +23898,7 @@
        "2WIYMGnMplU"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1454484572",
@@ -23904,7 +23953,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ウワサのあの子",
      "artist": "紫 今",
      "covers": 1,
@@ -23915,7 +23964,7 @@
        "WevVWKtlfGY"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1807477063",
@@ -23969,7 +24018,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Legend of Mermaid",
      "artist": "中田あすみ、寺門仁美、浅野まゆみ",
      "covers": 1,
@@ -23980,7 +24029,7 @@
        "xTGNYZ9icJQ"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "アニメ",
      "apple": "jp/1360211465",
@@ -24042,7 +24091,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "-ERROR",
      "artist": "niki",
      "covers": 1,
@@ -24053,7 +24102,7 @@
        "d_pDfnmlOkc"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "tw/976473632",
@@ -24110,7 +24159,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "I Want It That Way",
      "artist": "Backstreet Boys",
      "covers": 1,
@@ -24121,7 +24170,7 @@
        "u7MS3ic_3os"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "kkbox": "OmB65Ue9TsIBfk3QDV",
      "genre": "Pop",
@@ -24183,7 +24232,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "おもかげ",
      "artist": "milet, Aimer & 幾田りら",
      "covers": 1,
@@ -24194,7 +24243,7 @@
        "q82N1LqRTPM"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1598330658",
@@ -24259,7 +24308,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "どうして",
      "artist": "高瀬統也",
      "covers": 1,
@@ -24270,7 +24319,7 @@
        "nZ2lYdON1kc"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "kkbox": "Sofuf5q81DbhZVQduB",
      "genre": "Electronic",
@@ -24317,7 +24366,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "你是不是有點動心",
      "artist": "吳卓源",
      "covers": 1,
@@ -24328,7 +24377,7 @@
        "Fb6uLaCqbts"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "R&B/Soul",
      "apple": "tw/1800791057",
@@ -24384,7 +24433,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "掰掰",
      "artist": "持修",
      "covers": 1,
@@ -24395,7 +24444,7 @@
        "kCZXB_eJwIc"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1784887066",
@@ -24466,7 +24515,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "モニタリング",
      "artist": "DECO*27",
      "covers": 1,
@@ -24477,7 +24526,7 @@
        "Yh2recpNjM0"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1775600454",
@@ -24544,7 +24593,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "BANG!!!",
      "artist": "EGOIST",
      "covers": 1,
@@ -24555,7 +24604,7 @@
        "gMhphMjRnps"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "tw/1593580383",
@@ -24626,7 +24675,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Magnetic",
      "artist": "ILLIT",
      "covers": 1,
@@ -24637,7 +24686,7 @@
        "9ufbct_gmsY"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "kkbox": "OoZ0jmuq32Aqaj806c",
      "genre": "K-Pop",
@@ -24696,7 +24745,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "チェリーポップ",
      "artist": "DECO*27",
      "covers": 1,
@@ -24707,7 +24756,7 @@
        "Vx_2hp5PW9w"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1822895966",
@@ -24768,7 +24817,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "革命道中",
      "artist": "Aina The End",
      "covers": 1,
@@ -24779,7 +24828,7 @@
        "5XYkKjsobsE"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1821087731",
@@ -24830,7 +24879,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Luna say maybe",
      "artist": "初星学園 & 月村手毬",
      "covers": 1,
@@ -24841,7 +24890,7 @@
        "SNA9JICWZ4Q"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1744083898",
@@ -24914,7 +24963,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "アンノウン・マザーグース",
      "artist": "wowaka",
      "covers": 1,
@@ -24925,7 +24974,7 @@
        "0Kh-6vc_vcI"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1535624172",
@@ -24978,7 +25027,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Legends Never Die",
      "artist": "League of Legends Music & Against The Current",
      "covers": 1,
@@ -24989,7 +25038,7 @@
        "l0Lv8HmYRJk"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Indie Rock",
      "apple": "tw/1833078315",
@@ -25041,7 +25090,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "The Everlasting Guilty Crown",
      "artist": "EGOIST",
      "covers": 1,
@@ -25052,7 +25101,7 @@
        "dl-GsPKoTdw"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "tw/1537442939",
@@ -25124,7 +25173,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "比翼の羽根",
      "artist": "eufonius",
      "covers": 1,
@@ -25135,7 +25184,7 @@
        "tux7nfIHOnM"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/398118228",
@@ -25201,7 +25250,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "要不然我們就這樣一萬年",
      "artist": "黃霄雲",
      "covers": 1,
@@ -25212,7 +25261,7 @@
        "X5fbMuzE5AQ"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1681260838",
@@ -25283,7 +25332,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "深昏睡",
      "artist": "春野",
      "covers": 1,
@@ -25294,7 +25343,7 @@
        "yfNAW21lX80"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Electronic",
      "apple": "tw/1335309746",
@@ -25349,7 +25398,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "FIRESTARTER",
      "artist": "K/DA, League of Legends Music, i-dle & Mimi Webb",
      "covers": 1,
@@ -25360,7 +25409,7 @@
        "0p70ELKq2Cc"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/6813197034",
@@ -25415,7 +25464,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "不埒な喝采",
      "artist": "ポリスピカデリー",
      "covers": 1,
@@ -25426,7 +25475,7 @@
        "Yl0H9e1djOI"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1688512535",
@@ -25488,7 +25537,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Bunny Girl",
      "artist": "AKASAKI",
      "covers": 1,
@@ -25499,7 +25548,7 @@
        "qD3h1ObZBLs"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1769165500",
@@ -25563,7 +25612,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "FOCUS",
      "artist": "KIRA",
      "covers": 1,
@@ -25574,7 +25623,7 @@
        "B3gCLpr9CbQ"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1791495637",
@@ -25625,7 +25674,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Magical Lights",
      "artist": "NTE10AM",
      "covers": 1,
@@ -25636,7 +25685,7 @@
        "fDPD8V_AHUg"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Pop",
      "apple": "us/6763326353",
@@ -25695,7 +25744,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Welcome To MY World",
      "artist": "aespa",
      "covers": 1,
@@ -25706,7 +25755,7 @@
        "hQB9k6HHd-Y"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/1890393510",
@@ -25760,7 +25809,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "甲乙丙丁Strangers",
      "artist": "李佳薇",
      "covers": 1,
@@ -25771,7 +25820,7 @@
        "4at-24133A8"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "kkbox": "9aZj43Hd1jmuKdJdYU",
      "genre": "Mandopop",
@@ -25828,7 +25877,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Be My Guest",
      "artist": "Azari",
      "covers": 1,
@@ -25839,7 +25888,7 @@
        "9s6tcQADAIQ"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1867377162",
@@ -25896,7 +25945,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ケイドロ",
      "artist": "Task",
      "covers": 1,
@@ -25907,7 +25956,7 @@
        "vVAozXH5RVg"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/773095816",
@@ -25961,7 +26010,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "旅人へ",
      "artist": "まつり",
      "covers": 1,
@@ -25972,7 +26021,7 @@
        "GGThQ1gOOO8"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1723506574",
@@ -26030,7 +26079,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "狂乱 Hey Kids!!",
      "artist": "THE ORAL CIGARETTES",
      "covers": 1,
@@ -26041,7 +26090,7 @@
        "6JtWRTuyMPo"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1838917398",
@@ -26105,7 +26154,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "INMU KING 中文版",
      "artist": "",
      "covers": 1,
@@ -26116,11 +26165,11 @@
        "j-4ummev2EQ"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "This Is Halloween",
      "artist": "The Citizens of Halloween",
      "covers": 1,
@@ -26131,7 +26180,7 @@
        "zmgE7eXb1Lk"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Soundtrack",
      "apple": "tw/1440662595",
@@ -26199,7 +26248,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Villain",
      "artist": "Stella Jang",
      "covers": 1,
@@ -26210,7 +26259,7 @@
        "GhiAn1fpP1I"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "us/1506735199",
@@ -26258,7 +26307,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "キリヱ",
      "artist": "てにをは",
      "covers": 1,
@@ -26269,7 +26318,7 @@
        "BdrVc3dwkOI"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1764262669",
@@ -26323,7 +26372,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ザムザ",
      "artist": "てにをは",
      "covers": 1,
@@ -26334,7 +26383,7 @@
        "HcIlVKxr1SE"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1681228886",
@@ -26393,7 +26442,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "デビットビット",
      "artist": "アボガド6",
      "covers": 1,
@@ -26404,7 +26453,7 @@
        "crGFaCXbKgg"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/6810578320",
@@ -26463,7 +26512,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "心予報",
      "artist": "Eve",
      "covers": 1,
@@ -26474,7 +26523,7 @@
        "8DryJT7JLkI"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1495748563",
@@ -26545,7 +26594,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "VOIDS",
      "artist": "Pretty Patterns",
      "covers": 1,
@@ -26556,7 +26605,7 @@
        "AwEmelD0SHM"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Singer/Songwriter",
      "apple": "tw/1830306857",
@@ -26611,7 +26660,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "DUET",
      "artist": "ZICO & Lilas Ikuta",
      "covers": 1,
@@ -26622,7 +26671,7 @@
        "cz3piDQq3k4"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/1859542280",
@@ -26678,7 +26727,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "I’m Your Treasure Box *あなたは マリンせんちょうを たからばこからみつけた。",
      "artist": "宝鐘マリン",
      "covers": 1,
@@ -26689,7 +26738,7 @@
        "V9GzJAmrpdo"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1635276994",
@@ -26746,7 +26795,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ジャックポットサッドガール",
      "artist": "syudou",
      "covers": 1,
@@ -26757,7 +26806,7 @@
        "GyjVhvJWkiQ"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1838981493",
@@ -26820,7 +26869,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "キャットラビング",
      "artist": "香椎モイミ",
      "covers": 1,
@@ -26831,7 +26880,7 @@
        "SxIkExmff64"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1688513108",
@@ -26888,7 +26937,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "星の消えた夜に",
      "artist": "Aimer",
      "covers": 1,
@@ -26899,7 +26948,7 @@
        "Z6Uq5gokpvk"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1536126606",
@@ -26958,7 +27007,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "さみしいひと",
      "artist": "理芽",
      "covers": 1,
@@ -26969,7 +27018,7 @@
        "DeKD2dek5_8"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1688521735",
@@ -27035,7 +27084,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "激昂サバイブ Complete Edition",
      "artist": "フランシュシュ",
      "covers": 1,
@@ -27046,7 +27095,7 @@
        "XEVg2y6Kygg"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1644821936",
@@ -27121,7 +27170,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "真夜中マーメイド",
      "artist": "=LOVE",
      "covers": 1,
@@ -27132,7 +27181,7 @@
        "56srsELixOg"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1652633647",
@@ -27192,7 +27241,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "風月吻眉梢",
      "artist": "禮越",
      "covers": 1,
@@ -27203,7 +27252,7 @@
        "0X7NlC6TOQQ"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "華語流行樂",
      "apple": "tw/1835989609",
@@ -27246,7 +27295,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "MirroR",
      "artist": "RUBYEYE",
      "covers": 1,
@@ -27257,7 +27306,7 @@
        "bojMmYIXzVE"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "R&B/소울",
      "apple": "kr/1865850161",
@@ -27313,7 +27362,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "愛言葉IV",
      "artist": "DECO*27",
      "covers": 1,
@@ -27324,7 +27373,7 @@
        "clZf-N_SXqY"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Pop",
      "apple": "jp/1624476862",
@@ -27386,7 +27435,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Standing Next to You",
      "artist": "Jung Kook",
      "covers": 1,
@@ -27397,7 +27446,7 @@
        "nLqsV0MUEjw"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/1709554997",
@@ -27455,7 +27504,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "T.B.H",
      "artist": "QWER",
      "covers": 1,
@@ -27466,7 +27515,7 @@
        "v4Q5Csy_Kbs"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/1737366585",
@@ -27521,7 +27570,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "The Story of Us",
      "artist": "milet",
      "covers": 1,
@@ -27532,7 +27581,7 @@
        "lGOnsYJf4jg"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1863631485",
@@ -27593,7 +27642,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ACTOR",
      "artist": "友成空",
      "covers": 1,
@@ -27604,7 +27653,7 @@
        "chR6tQZbqMA"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1779065010",
@@ -27652,7 +27701,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "海鳴り",
      "artist": "katawara",
      "covers": 1,
@@ -27663,7 +27712,7 @@
        "Xbc85GBo3CE"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/6803469575",
@@ -27714,7 +27763,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Pentas",
      "artist": "アルランディス, 律可, 夕刻ロベル, 影山シエン & 荒咬オウガ",
      "covers": 1,
@@ -27725,7 +27774,7 @@
        "SzNh2mUooQ0"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1597567773",
@@ -27780,7 +27829,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Song for...",
      "artist": "ROOKiEZ is PUNK'D",
      "covers": 1,
@@ -27791,7 +27840,7 @@
        "dCLbUlJVZXA"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Rock",
      "apple": "tw/1539321793",
@@ -27853,7 +27902,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "三時のキス",
      "artist": "ロクデナシ",
      "covers": 1,
@@ -27864,7 +27913,7 @@
        "hJHlkIJBaIQ"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1572215361",
@@ -27935,7 +27984,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "月が綺麗ねと言われたい!",
      "artist": "柿崎ユウタ",
      "covers": 1,
@@ -27946,7 +27995,7 @@
        "TR3ftBbv0tA"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1868879494",
@@ -28014,7 +28063,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "螺旋",
      "artist": "9Lana",
      "covers": 1,
@@ -28025,7 +28074,7 @@
        "QmA1bA0NyYo"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "kkbox": "LYBXezJ0B5Nio9XaQV",
      "genre": "J-Pop",
@@ -28098,7 +28147,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "彩色復活券",
      "artist": "黃齡",
      "covers": 1,
@@ -28109,7 +28158,7 @@
        "ny5VmaKrgsA"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1786926032",
@@ -28160,7 +28209,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "モエチャッカファイア",
      "artist": "弌誠",
      "covers": 1,
@@ -28171,7 +28220,7 @@
        "EP9IJxkFlY0"
       ]
      ],
-     "last_rank": 6,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1755481328",
@@ -28231,7 +28280,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "中華料理屋の酢豚が食べたい",
      "artist": "琳子",
      "covers": 1,
@@ -28242,7 +28291,7 @@
        "1dqhBKeKr70"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1778931921",
@@ -28297,7 +28346,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "少女A",
      "artist": "椎名もた",
      "covers": 1,
@@ -28308,7 +28357,7 @@
        "P0Y-xQJeHcc"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1589119763",
@@ -28366,7 +28415,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "夢醒時分",
      "artist": "陳淑樺",
      "covers": 1,
@@ -28377,7 +28426,7 @@
        "GJaSPU1Fh4w"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1046470325",
@@ -28440,7 +28489,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "打上花火",
      "artist": "米津玄師",
      "covers": 1,
@@ -28451,7 +28500,7 @@
        "Xi1NXYbO1w4"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "kkbox": "Cs_XOi7d3ZiY3N-8lZ",
      "genre": "J-Pop",
@@ -28521,7 +28570,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "跳樓機",
      "artist": "LBI利比",
      "covers": 1,
@@ -28532,7 +28581,7 @@
        "Ye23L-kAGFk"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "kkbox": "9YnRorQutUrZ3I2Jpm",
      "genre": "Mandopop",
@@ -28582,7 +28631,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "嘆雲兮",
      "artist": "鞠婧禕",
      "covers": 1,
@@ -28593,7 +28642,7 @@
        "MEAFZZxHSgs"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "電視原聲帶",
      "apple": "tw/1703177157",
@@ -28647,7 +28696,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "APT.",
      "artist": "ROSÉ & Bruno Mars",
      "covers": 1,
@@ -28658,7 +28707,7 @@
        "Rk4jfTDpMgk"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "kkbox": "Gn-uxRzGJNIVLFDmPF",
      "genre": "Pop",
@@ -28724,7 +28773,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ファンサ",
      "artist": "HoneyWorks",
      "covers": 1,
@@ -28735,7 +28784,7 @@
        "m-jLQc22whA"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1494664821",
@@ -28793,7 +28842,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "蝶々結び",
      "artist": "Aimer",
      "covers": 1,
@@ -28804,7 +28853,7 @@
        "rPMn5FtQOPY"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1538259003",
@@ -28877,7 +28926,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Departures",
      "artist": "EGOIST",
      "covers": 1,
@@ -28888,7 +28937,7 @@
        "rtwZSaqLMgs"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "アニメ",
      "apple": "jp/1537785429",
@@ -28952,7 +29001,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "不系舟",
      "artist": "Braska",
      "covers": 1,
@@ -28963,7 +29012,7 @@
        "YrLanFF-AE8"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "jp/1662069581",
@@ -29008,7 +29057,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "小夜子",
      "artist": "みきとP",
      "covers": 1,
@@ -29019,7 +29068,7 @@
        "47ZYKliUKOo"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "tw/980989352",
@@ -29084,7 +29133,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Anytime Anywhere",
      "artist": "milet",
      "covers": 1,
@@ -29095,7 +29144,7 @@
        "glfud4Hysro"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1708333825",
@@ -29158,7 +29207,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "STAGE OF SEKAI",
      "artist": "針原 翼(はりーP)",
      "covers": 1,
@@ -29169,7 +29218,7 @@
        "n4e0Ze-tT7M"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "ポップ",
      "apple": "jp/1610956599",
@@ -29221,7 +29270,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "WINDY SUMMER",
      "artist": "杏里",
      "covers": 1,
@@ -29232,7 +29281,7 @@
        "GOpQdGefnic"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/283306773",
@@ -29292,7 +29341,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "一個人想著一個人",
      "artist": "曾沛慈",
      "covers": 1,
@@ -29303,7 +29352,7 @@
        "8r0dEohNDYQ"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "kkbox": "8sXF4g7NV0ZqkyYDDr",
      "genre": "Mandopop",
@@ -29359,7 +29408,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Mela!",
      "artist": "緑黃色社會",
      "covers": 1,
@@ -29370,7 +29419,7 @@
        "CzRkDB7bic4"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1538137547",
@@ -29447,7 +29496,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "心月辭·何所往",
      "artist": "鳴潮先約電台 & 蘇詩丁",
      "covers": 1,
@@ -29458,7 +29507,7 @@
        "cq0fJoHmQ4c"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Video Game",
      "apple": "tw/6812959105",
@@ -29506,7 +29555,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "点描の唄",
      "artist": "Mrs. GREEN APPLE",
      "covers": 1,
@@ -29517,7 +29566,7 @@
        "rshsfIcMMlI"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1408505419",
@@ -29580,7 +29629,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "褪黑素",
      "artist": "江皓南",
      "covers": 1,
@@ -29591,7 +29640,7 @@
        "vlPN7wlFGvA"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1863202344",
@@ -29643,7 +29692,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "CH4NGE",
      "artist": "Giga",
      "covers": 1,
@@ -29654,7 +29703,7 @@
        "QRcTX1JJaVo"
       ]
      ],
-     "last_rank": 6,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1625063291",
@@ -29709,7 +29758,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "自己肯定感爆上げ↑↑しゅきしゅきソング",
      "artist": "初星学園 & 藤田ことね",
      "covers": 1,
@@ -29720,7 +29769,7 @@
        "Wkh6nRqDsTI"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1828134663",
@@ -29778,7 +29827,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Alice in N.Y.",
      "artist": "ひとしずく×やま△",
      "covers": 1,
@@ -29789,7 +29838,7 @@
        "b9AEhGlkslg"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "ポップ",
      "apple": "jp/1547923874",
@@ -29844,7 +29893,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Episode X",
      "artist": "Ado",
      "covers": 1,
@@ -29855,7 +29904,7 @@
        "JeWuni4t5Uc"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1781190972",
@@ -29901,7 +29950,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "SAYONARA MAYBE",
      "artist": "NOMELON NOLEMON",
      "covers": 1,
@@ -29912,7 +29961,7 @@
        "7F71LacvS2o"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1698047115",
@@ -29978,7 +30027,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "我又不是女超人",
      "artist": "孫盛希",
      "covers": 1,
@@ -29989,7 +30038,7 @@
        "TG8IVixGaFI"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1440113121",
@@ -30057,7 +30106,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ブレーメン",
      "artist": "ヨルシカ",
      "covers": 1,
@@ -30068,7 +30117,7 @@
        "hZk8w64tOqo"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1674468254",
@@ -30120,7 +30169,91 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
+     "title": "刺到整身軀",
+     "artist": "970, 春風 & 潤少",
+     "covers": 1,
+     "cover_video": "lHpzGmElCdI",
+     "performers": [
+      [
+       "Eruru 白音エルル",
+       "lHpzGmElCdI"
+      ]
+     ],
+     "last_rank": 6,
+     "is_new": false,
+     "genre": "台灣流行樂",
+     "apple": "tw/1761320048",
+     "art": "Music221/v4/06/20/3d/06203d9e-1e56-aa67-de9f-b9117d7419d5/4710149711045_cover.jpg",
+     "spotify": "3owjOfhRyHi08hDbNXKPui",
+     "bpm": 135,
+     "range": {
+      "low": 52,
+      "high": 65,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 1,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.86,
+      3.41,
+      3.68,
+      3.49,
+      3.51
+     ],
+     "tags": {
+      "genre": [
+       "Disco Polo"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "蔡秉潤",
+       "洪瑜鴻",
+       "王偉駿",
+       "何兆民"
+      ],
+      "composer": [
+       "蔡秉潤",
+       "洪瑜鴻",
+       "王偉駿",
+       "何兆民"
+      ],
+      "arranger": [
+       "DJ CK 搖擺叔叔"
+      ],
+      "producer": [
+       "DJ CK 搖擺叔叔"
+      ],
+      "year": "2024",
+      "released": "2024-08-22",
+      "label": "混血兒娛樂股份有限公司",
+      "album": "刺到整身軀",
+      "isrc": "TWDJ52400007",
+      "type": "台語流行專輯",
+      "copyright": "℗ 2024 混血兒娛樂工作室",
+      "ncl": 547567,
+      "src": [
+       "ncl",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 14,
      "title": "愛你",
      "artist": "王心凌",
      "covers": 1,
@@ -30131,7 +30264,7 @@
        "YLp6iRqaFu8"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1708557590",
@@ -30196,7 +30329,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "旋轉木馬",
      "artist": "米爺 & 黃淑蔓",
      "covers": 1,
@@ -30207,7 +30340,7 @@
        "_oZU-NXYuRc"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "粵語流行樂",
      "apple": "tw/6789835836",
@@ -30251,7 +30384,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "雪の音",
      "artist": "Novelbright",
      "covers": 1,
@@ -30262,7 +30395,7 @@
        "uit0Bf7y-WA"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1719724057",
@@ -30313,7 +30446,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "VII. THE RUST A.A",
      "artist": "茅原実里",
      "covers": 1,
@@ -30324,7 +30457,7 @@
        "sUgRCE4SU74"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1861453534",
@@ -30379,7 +30512,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ロミオとシンデレラ",
      "artist": "doriko",
      "covers": 1,
@@ -30390,7 +30523,7 @@
        "Fd0SIf37MW8"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1648263854",
@@ -30444,7 +30577,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "WDA",
      "artist": "aespa",
      "covers": 1,
@@ -30455,7 +30588,7 @@
        "r5XGBIbzAaU"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/1894805932",
@@ -30513,7 +30646,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "ビビデバ",
      "artist": "星街すいせい",
      "covers": 1,
@@ -30524,7 +30657,7 @@
        "CxWoaTbTvus"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1737099644",
@@ -30597,7 +30730,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "不小心愛上你",
      "artist": "甜約翰",
      "covers": 1,
@@ -30608,7 +30741,7 @@
        "Do_WaG1ymdY"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "流行樂/搖滾",
      "apple": "tw/1650918474",
@@ -30667,7 +30800,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "僕が死のうと思ったのは",
      "artist": "中島 美嘉",
      "covers": 1,
@@ -30678,7 +30811,7 @@
        "BWqhsPfrjBg"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1535552050",
@@ -30742,7 +30875,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "夏祭り",
      "artist": "Whiteberry",
      "covers": 1,
@@ -30753,7 +30886,7 @@
        "Dw4eix1mdmU"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1536722730",
@@ -30813,7 +30946,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Teeth",
      "artist": "5 Seconds of Summer",
      "covers": 1,
@@ -30824,7 +30957,7 @@
        "Bka2Vp6N4lY"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Pop",
      "apple": "tw/1474712488",
@@ -30896,7 +31029,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "来世で会おう",
      "artist": "さユり",
      "covers": 1,
@@ -30907,7 +31040,7 @@
        "s-4dGrTJbkE"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1536017194",
@@ -30971,7 +31104,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "小喋日和",
      "artist": "FantasticYouth",
      "covers": 1,
@@ -30982,7 +31115,7 @@
        "jMhFod7DpwQ"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1618155350",
@@ -31045,7 +31178,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "on the rocks",
      "artist": "OSTER project",
      "covers": 1,
@@ -31056,7 +31189,7 @@
        "jHEhKrx6wjU"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/858270700",
@@ -31114,7 +31247,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Virtual Insanity",
      "artist": "Jamiroquai",
      "covers": 1,
@@ -31125,7 +31258,7 @@
        "6XtiCn0xJlI"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Pop",
      "apple": "tw/1479062292",
@@ -31184,7 +31317,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "千鳥",
      "artist": "ヨルシカ",
      "covers": 1,
@@ -31195,7 +31328,7 @@
        "CBCI8ASlusg"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Alternative",
      "apple": "jp/1876728685",
@@ -31262,7 +31395,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "唯一",
      "artist": "告五人",
      "covers": 1,
@@ -31273,7 +31406,7 @@
        "BIuJIiq1cX8"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1544722556",
@@ -31345,7 +31478,7 @@
      }
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "想成為守護你的那個人",
      "artist": "",
      "covers": 1,
@@ -31356,227 +31489,13 @@
        "cGMdg_TwQ3A"
       ]
      ],
-     "last_rank": 17,
+     "last_rank": 15,
      "is_new": false
-    },
-    {
-     "rank": 15,
-     "title": "Lulala! Lululala!",
-     "artist": "鳴潮先約電台 & Maggie 麥吉",
-     "covers": 1,
-     "cover_video": "23-9K2f730c",
-     "performers": [
-      [
-       "yuzzmi 有・柚実",
-       "23-9K2f730c"
-      ]
-     ],
-     "last_rank": 17,
-     "is_new": false,
-     "genre": "Video Game",
-     "apple": "tw/1816428367",
-     "art": "Music211/v4/14/53/71/14537126-a041-678e-4b7b-875a7a800cce/4894965758344.jpg",
-     "bpm": 120,
-     "range": {
-      "low": 61,
-      "high": 76,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -4,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.51,
-      4.38,
-      4.36,
-      4.31,
-      4.21
-     ],
-     "tags": {
-      "genre": [
-       "Dance-pop"
-      ],
-      "mood": [
-       "danceable",
-       "party"
-      ],
-      "instrument": [
-       "electricguitar"
-      ]
-     },
-     "info": {
-      "year": "2025",
-      "released": "2025-05-26",
-      "label": "KURO GAMES",
-      "album": "Lulala! Lululala!(Original Game Soundtrack) - EP",
-      "copyright": "℗ 2025 KURO GAMES",
-      "src": [
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 15,
-     "title": "セプテンバーさん",
-     "artist": "Aimer",
-     "covers": 1,
-     "cover_video": "P2_fgEyoUC0",
-     "performers": [
-      [
-       "幽星",
-       "P2_fgEyoUC0"
-      ]
-     ],
-     "last_rank": 17,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1538258771",
-     "art": "Music124/v4/62/8e/a7/628ea70a-4680-2579-b0a9-d6fd3c73a5e9/jacket_SECL01969B00Z_550.jpg",
-     "spotify": "0TNCFV9nHsEz3E01HO3QrM",
-     "bpm": 124,
-     "range": {
-      "low": 56,
-      "high": 73,
-      "m": {
-       "v": "vhigh",
-       "key": 1,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -1,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.38,
-      4.1,
-      4.24,
-      4.05,
-      4.15
-     ],
-     "tags": {
-      "genre": [
-       "House",
-       "Dance-pop"
-      ],
-      "mood": [
-       "danceable"
-      ],
-      "instrument": [
-       "synthesizer"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "野田洋次郎"
-      ],
-      "composer": [
-       "野田洋次郎"
-      ],
-      "arranger": [
-       "玉井健二",
-       "飛内将大"
-      ],
-      "producer": [
-       "玉井健二"
-      ],
-      "mix": [
-       "熊坂敏"
-      ],
-      "recording": [
-       "森真樹"
-      ],
-      "year": "2016",
-      "released": "2016-08-17",
-      "label": "Sony Music Entertainment (Japan) Inc",
-      "album": "蝶々結び - Single",
-      "isrc": "JPU901601798",
-      "copyright": "℗ 2016 Sony Music Entertainment (Japan) Inc.",
-      "mb": "a956f087-944e-434c-8206-d66d5ec1392f",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 15,
-     "title": "恋愛裁判",
-     "artist": "40mP",
-     "covers": 1,
-     "cover_video": "kq06Ay9yeXE",
-     "performers": [
-      [
-       "Laphria 拉斐利婭",
-       "kq06Ay9yeXE"
-      ]
-     ],
-     "last_rank": 17,
-     "is_new": false,
-     "genre": "Anime",
-     "apple": "tw/1119977582",
-     "art": "Music60/v4/20/0c/b2/200cb2c2-aedc-2511-fd44-48321b9e9823/4562251592889_cover.png",
-     "spotify": "6FAu0o2lio1akrQbnf877P",
-     "bpm": 134,
-     "range": {
-      "low": 59,
-      "high": 73,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -1,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.34,
-      3.98,
-      3.91,
-      3.99,
-      3.93
-     ],
-     "tags": {
-      "mood": [
-       "danceable",
-       "happy",
-       "energetic"
-      ],
-      "instrument": [
-       "electricguitar"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "year": "2014",
-      "released": "2014-06-10",
-      "label": "40mp",
-      "album": "41m",
-      "copyright": "℗ 2014 40mp",
-      "src": [
-       "apple"
-      ]
-     }
     }
    ],
-   "period_key": "2026-09-24_2026-12-22",
+   "period_key": "2026-09-25_2026-12-23",
    "rank_change": "history",
-   "fetched_at": "2026-12-22T18:28:13+08:00",
+   "fetched_at": "2026-12-23T02:41:00+08:00",
    "stale": false
   }
  ]
