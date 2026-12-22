@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="site/assets/logo.svg" alt="ktv-charts logo" width="120">
+</p>
+
 # KTV 點歌排行榜
 
 [![Update rankings](https://github.com/Hikari-Tsai/ktv-charts/actions/workflows/update.yml/badge.svg)](https://github.com/Hikari-Tsai/ktv-charts/actions/workflows/update.yml)
