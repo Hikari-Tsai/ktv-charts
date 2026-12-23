@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "cover",
  "site_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
- "checked_at": "2026-12-23T02:41:00+08:00",
+ "checked_at": "2026-12-23T18:21:38+08:00",
  "errors": [],
  "charts": [
   {
@@ -17920,7 +17920,7 @@
    ],
    "period_key": "2026-12-23",
    "rank_change": "history",
-   "fetched_at": "2026-12-23T02:41:00+08:00",
+   "fetched_at": "2026-12-23T18:21:38+08:00",
    "stale": false
   },
   {
@@ -19159,7 +19159,7 @@
     {
      "rank": 14,
      "title": "黑暗的盡頭",
-     "artist": "",
+     "artist": "脆樂團",
      "covers": 1,
      "cover_video": "-yvE0X19Sfs",
      "performers": [
@@ -19169,7 +19169,67 @@
       ]
      ],
      "last_rank": null,
-     "is_new": true
+     "is_new": true,
+     "genre": "Mandopop",
+     "apple": "tw/1532393184",
+     "art": "Music114/v4/bb/0b/6d/bb0b6d55-246e-a63b-8dc7-fb713e8047cc/cover.jpg",
+     "spotify": "0n6Cn6pByPTwBkMTw7KQkX",
+     "bpm": 80,
+     "range": {
+      "low": 47,
+      "high": 66,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 6,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      4.08,
+      3.98,
+      4.11,
+      3.93,
+      3.93
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "instrument": [
+       "piano"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "盧羿安 Skippy"
+      ],
+      "composer": [
+       "盧羿安 Skippy"
+      ],
+      "arranger": [
+       "盧羿安 Skippy"
+      ],
+      "year": "2020",
+      "released": "2020-12-07",
+      "label": "銀翼文創有限公司",
+      "album": "時間的手悄悄地翻",
+      "isrc": "TW2152030001",
+      "type": "國語流行專輯",
+      "copyright": "℗ 2020 何樂音樂Pqpmusic",
+      "ncl": 334643,
+      "src": [
+       "ncl",
+       "apple"
+      ]
+     }
     },
     {
      "rank": 14,
@@ -31495,7 +31555,7 @@
    ],
    "period_key": "2026-09-25_2026-12-23",
    "rank_change": "history",
-   "fetched_at": "2026-12-23T02:41:00+08:00",
+   "fetched_at": "2026-12-23T18:21:38+08:00",
    "stale": false
   }
  ]
