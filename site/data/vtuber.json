@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "cover",
  "site_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
- "checked_at": "2026-12-23T18:21:38+08:00",
+ "checked_at": "2026-12-24T18:42:36+08:00",
  "errors": [],
  "charts": [
   {
@@ -18,7 +18,7 @@
     "en": "Most Covered · All Time",
     "ja": "累計カバー数"
    },
-   "period": "2026/12/23",
+   "period": "2026/12/24",
    "source_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
    "videos": 1095,
    "rows": [
@@ -17918,9 +17918,9 @@
      }
     }
    ],
-   "period_key": "2026-12-23",
+   "period_key": "2026-12-24",
    "rank_change": "history",
-   "fetched_at": "2026-12-23T18:21:38+08:00",
+   "fetched_at": "2026-12-24T18:42:36+08:00",
    "stale": false
   },
   {
@@ -17930,9 +17930,9 @@
     "en": "Most Covered · Last 90 Days",
     "ja": "直近 90 日のカバー数"
    },
-   "period": "2026/09/25 ~ 2026/12/23",
+   "period": "2026/09/26 ~ 2026/12/24",
    "source_url": "https://www.youtube.com/playlist?list=PLg42Bx1jWLfnUmAMCEEwsKE0yNUW5X6Jl",
-   "videos": 221,
+   "videos": 222,
    "rows": [
     {
      "rank": 1,
@@ -18946,6 +18946,176 @@
     },
     {
      "rank": 14,
+     "title": "ray",
+     "artist": "かぐや(cv.夏吉ゆうこ), 月見ヤチヨ(cv.早見沙織) & 超かぐや姫!",
+     "covers": 1,
+     "cover_video": "OPBmIYsvsZ0",
+     "performers": [
+      [
+       "雨恩-あめ",
+       "OPBmIYsvsZ0"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Anime",
+     "apple": "jp/1869843696",
+     "art": "Music221/v4/b3/1b/50/b31b50d3-c70b-3272-bfea-e370638593b3/4550752693389_cover.png",
+     "spotify": "3V5bJpqNCHHi56pGZHNy1f",
+     "bpm": 132,
+     "range": {
+      "low": 63,
+      "high": 75,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": 2,
+       "oct": -12
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.28,
+      4.16,
+      4.19,
+      4.2,
+      4.0
+     ],
+     "tags": {
+      "genre": [
+       "Synth-pop"
+      ],
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "synthesizer"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "year": "2026",
+      "released": "2026-01-23",
+      "label": "Cosmic Princess Kaguya!",
+      "album": "超かぐや姫!",
+      "copyright": "℗ 2026 Cosmic Princess Kaguya!",
+      "src": [
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 14,
+     "title": "無法抗拒的你",
+     "artist": "",
+     "covers": 1,
+     "cover_video": "7Y8FHobnY-w",
+     "performers": [
+      [
+       "RunRunLuna 跑跑璐娜",
+       "7Y8FHobnY-w"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true
+    },
+    {
+     "rank": 14,
+     "title": "DEMON'S SHOT",
+     "artist": "",
+     "covers": 1,
+     "cover_video": "qEhbRklDWC8",
+     "performers": [
+      [
+       "Yomiii 悠蜜",
+       "qEhbRklDWC8"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true
+    },
+    {
+     "rank": 14,
+     "title": "冬の魔法",
+     "artist": "Aogumo",
+     "covers": 1,
+     "cover_video": "1labx2nBp94",
+     "performers": [
+      [
+       "月洛櫻Luoying",
+       "1labx2nBp94"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Pop",
+     "apple": "jp/6790044776",
+     "art": "Music221/v4/2b/2f/af/2b2faf25-4c80-cc72-b12c-8748f195578f/5029119.jpg",
+     "spotify": "2NwRxvht8Z6hc7bkvuIo4h",
+     "bpm": 111,
+     "range": {
+      "low": 58,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.12,
+      4.21,
+      4.16,
+      4.07,
+      3.97
+     ],
+     "tags": {
+      "mood": [
+       "happy"
+      ]
+     },
+     "info": {
+      "year": "2025",
+      "released": "2025-11-17",
+      "label": "Aogumo",
+      "album": "冬の魔法 - Single",
+      "copyright": "℗ 2025 Aogumo",
+      "src": [
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 14,
+     "title": "千訂感謝!超燃絕美戲腔高音無後期一次出",
+     "artist": "",
+     "covers": 1,
+     "cover_video": "Uy9sSGr1XTs",
+     "performers": [
+      [
+       "蒲娑娑 Pusuosuo",
+       "Uy9sSGr1XTs"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true
+    },
+    {
+     "rank": 14,
      "title": "藍悼花",
      "artist": "酔シグレ",
      "covers": 1,
@@ -18956,8 +19126,8 @@
        "Bwo_CNRkGH4"
       ]
      ],
-     "last_rank": null,
-     "is_new": true,
+     "last_rank": 14,
+     "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1623966142",
      "art": "Music122/v4/9c/39/de/9c39deaf-5efc-dd7d-e7d2-44856d299130/859758213954_cover.jpg",
@@ -18999,12 +19169,17 @@
       ]
      },
      "info": {
+      "arranger": [
+       "さぶろう"
+      ],
       "year": "2022",
       "released": "2022-05-27",
       "label": "Various Artists",
       "album": "HARMONICS",
       "copyright": "℗ 2022 Various Artists",
+      "mb": "baaa76cb-b66b-448e-b7eb-05738d02a62d",
       "src": [
+       "mb",
        "apple"
       ]
      }
@@ -19021,7 +19196,7 @@
        "8xN1WFt_0E8"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1700379464",
@@ -19089,7 +19264,7 @@
        "FYTNdDHtqjE"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false
     },
     {
@@ -19104,8 +19279,8 @@
        "EZ_Jnd2heFQ"
       ]
      ],
-     "last_rank": null,
-     "is_new": true,
+     "last_rank": 14,
+     "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1596938779",
      "art": "Music126/v4/2f/fd/80/2ffd80da-797f-2a9f-f7c1-9c7f34c802f0/21UM1IM38495.rgb.jpg",
@@ -19146,12 +19321,20 @@
       ]
      },
      "info": {
+      "lyricist": [
+       "唐恬"
+      ],
+      "composer": [
+       "钱雷"
+      ],
       "year": "2021",
-      "released": "2021-11-08",
+      "released": "2021-12-07",
       "label": "Eas Music Ltd",
       "album": "孤勇者 (《英雄聯盟:雙城之戰》動畫劇集中文主題曲) - Single",
       "copyright": "℗ 2021 Eas Music Ltd",
+      "mb": "b251f573-a252-4521-a22c-bcb43d7a3b97",
       "src": [
+       "mb",
        "apple"
       ]
      }
@@ -19168,8 +19351,8 @@
        "-yvE0X19Sfs"
       ]
      ],
-     "last_rank": null,
-     "is_new": true,
+     "last_rank": 14,
+     "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1532393184",
      "art": "Music114/v4/bb/0b/6d/bb0b6d55-246e-a63b-8dc7-fb713e8047cc/cover.jpg",
@@ -19243,7 +19426,7 @@
        "vs1ce_gEY2o"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false
     },
     {
@@ -19258,7 +19441,7 @@
        "Xkb0pFmlvFQ"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false
     },
     {
@@ -19273,7 +19456,7 @@
        "h0TbUmEJEvg"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1271271759",
@@ -19344,7 +19527,7 @@
        "9ocEtBM4DsQ"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1680653177",
@@ -19403,7 +19586,7 @@
        "hde1ZglG6bA"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false
     },
     {
@@ -19418,7 +19601,7 @@
        "fyM0W1Nrvww"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false
     },
     {
@@ -19433,7 +19616,7 @@
        "C6X7h_7w45I"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false
     },
     {
@@ -19448,7 +19631,7 @@
        "RKB0x2c7vwA"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "アニメ",
      "apple": "jp/1333438903",
@@ -19505,7 +19688,7 @@
        "3TrpS2EdXM8"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false
     },
     {
@@ -19520,7 +19703,7 @@
        "KyRvqsO-5zM"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1651436674",
@@ -19588,7 +19771,7 @@
        "7aSRYeIxohM"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/1820264150",
@@ -19685,7 +19868,7 @@
        "N3IehI9hUec"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "tw/1633648715",
@@ -19749,7 +19932,7 @@
        "6cCuY_dAfh0"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1869843665",
@@ -19825,7 +20008,7 @@
        "HlThjo6dqk0"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Rock",
      "apple": "tw/1562122319",
@@ -19899,7 +20082,7 @@
        "BtHz4iGD34A"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1875880766",
@@ -19981,7 +20164,7 @@
        "G-1ddKREGkQ"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "華語流行樂",
      "apple": "tw/1443430112",
@@ -20061,7 +20244,7 @@
        "T2qJnsLDffM"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false
     },
     {
@@ -20076,7 +20259,7 @@
        "x83I6OcBzbE"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "kkbox": "P-DEF6WWhnTeOCytlD",
      "genre": "Rock",
@@ -20157,7 +20340,7 @@
        "OXez0TfhLkI"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1009280068",
@@ -20225,7 +20408,7 @@
        "-UftJmFwLbg"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1535491085",
@@ -20298,7 +20481,7 @@
        "vztywps0dR8"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "tw/1783644604",
@@ -20367,7 +20550,7 @@
        "UyB3zHe3Dh8"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1804266948",
@@ -20446,7 +20629,7 @@
        "y3fKKsWAYNc"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/980248405",
@@ -20506,7 +20689,7 @@
        "QUsQO2VXf3w"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Pop",
      "apple": "tw/1832564134",
@@ -20577,7 +20760,7 @@
        "St-wp0FGjik"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "spotify": "4I0pvuRzUM0MenwlZNpvHR",
      "sp_art": "ab67616d00001e029bc7770d92012fb58c2dfab8",
@@ -20610,7 +20793,7 @@
        "Q5dH6haM9zU"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1693751401",
@@ -20677,7 +20860,7 @@
        "hxnAoleijf4"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false
     },
     {
@@ -20692,7 +20875,7 @@
        "r8o1ngnsuOc"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "華語嘻哈",
      "apple": "tw/6794273960",
@@ -20748,7 +20931,7 @@
        "B-iJgRJ69iA"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "マンドポップ",
      "apple": "jp/1804529867",
@@ -20803,7 +20986,7 @@
        "Ljiz-lrVyxs"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "ワールド",
      "apple": "jp/1849057864",
@@ -20863,7 +21046,7 @@
        "VrUfPzQRCUY"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1732197373",
@@ -20942,7 +21125,7 @@
        "syUA3QAk2qs"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "kkbox": "5aeyLBeDyKyO6pp84t",
      "genre": "Dance",
@@ -21009,7 +21192,7 @@
        "P5x66TrsMR0"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Dance",
      "apple": "us/351996354",
@@ -21087,7 +21270,7 @@
        "8zdQqPXm-D4"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1535123742",
@@ -21157,7 +21340,7 @@
        "dYyFch52lRc"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "ポップ",
      "apple": "jp/505371452",
@@ -21230,7 +21413,7 @@
        "OKjRsBttwNI"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "kkbox": "9XBRIdzi3wYrDq5D6G",
      "genre": "J-Pop",
@@ -21299,7 +21482,7 @@
        "RvFHUKBGj6g"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false
     },
     {
@@ -21314,7 +21497,7 @@
        "25zDGWmvq9Q"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Pop",
      "apple": "tw/509536631",
@@ -21376,7 +21559,7 @@
        "xo_g4RKUtms"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1585735600",
@@ -21444,7 +21627,7 @@
        "k5qfXl1N-aw"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1428767883",
@@ -21510,7 +21693,7 @@
        "yrCIQPu-ilE"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1692508528",
@@ -21569,7 +21752,7 @@
        "u42yqIEyW7o"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Pop",
      "apple": "tw/1792667005",
@@ -21652,7 +21835,7 @@
        "OJOXtt6vPeM"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/1715939931",
@@ -21729,7 +21912,7 @@
        "5Ybzm8GOh7c"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Punk",
      "apple": "tw/1868290671",
@@ -21796,7 +21979,7 @@
        "WmI4u0qJnbo"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1803063210",
@@ -21880,7 +22063,7 @@
        "J2OvybkU5mc"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Pop",
      "apple": "jp/1604539599",
@@ -21952,7 +22135,7 @@
        "s5DNYOUlDWk"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Electronic",
      "apple": "tw/1475739739",
@@ -22033,7 +22216,7 @@
        "vjRrDNiA3NI"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1866862252",
@@ -22095,7 +22278,7 @@
        "UJEr_bi4c7k"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "R&B/Soul",
      "apple": "jp/1887443952",
@@ -22157,7 +22340,7 @@
        "22n1D68guEk"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/793025506",
@@ -22227,7 +22410,7 @@
        "pT8mm1bpaus"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "華語流行樂",
      "apple": "tw/1776305879",
@@ -22302,7 +22485,7 @@
        "um8-vmeNmk0"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1521399728",
@@ -22376,7 +22559,7 @@
        "X3LUla9RIMg"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "華語流行樂",
      "apple": "tw/1594570222",
@@ -22438,7 +22621,7 @@
        "rSBWzTAUJ7w"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "tw/1777382324",
@@ -22514,7 +22697,7 @@
        "ZDfMGxoePkY"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1519740266",
@@ -22593,7 +22776,7 @@
        "MYidnZe4SQU"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "kkbox": "8snyrQ7NV0ZqmaxIzZ",
      "genre": "Mandopop",
@@ -22666,7 +22849,7 @@
        "4EpGLNNyWZA"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "kkbox": "4o56KQl6tWt5k55ttq",
      "genre": "J-Pop",
@@ -22740,7 +22923,7 @@
        "XAVCScW2Uq4"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1747225955",
@@ -22811,6 +22994,21 @@
     },
     {
      "rank": 14,
+     "title": "シンクロニシティ",
+     "artist": "",
+     "covers": 1,
+     "cover_video": "mQ-2bnoUDNI",
+     "performers": [
+      [
+       "伊諾 Ino",
+       "mQ-2bnoUDNI"
+      ]
+     ],
+     "last_rank": null,
+     "is_new": true
+    },
+    {
+     "rank": 14,
      "title": "六等星",
      "artist": "ざらめ",
      "covers": 1,
@@ -22821,7 +23019,7 @@
        "D7ZTP0Xr4Yk"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1754900277",
@@ -22896,7 +23094,7 @@
        "ac6TBdAqm9c"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1156375396",
@@ -22971,7 +23169,7 @@
        "VQHJFRGgO-I"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1626392364",
@@ -23045,7 +23243,7 @@
        "zsXm5W4BUZY"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1566131357",
@@ -23121,7 +23319,7 @@
        "eMsAE2HQZjY"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1492852448",
@@ -23183,7 +23381,7 @@
        "cDawB_Rvq5A"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false
     },
     {
@@ -23198,7 +23396,7 @@
        "l6hnMhl7h-8"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1638049033",
@@ -23266,7 +23464,7 @@
        "cOxmbHQY3FE"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1815738585",
@@ -23334,7 +23532,7 @@
        "P_8CoG2lJOc"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/6766820661",
@@ -23398,7 +23596,7 @@
        "8Iu4eTcAP8k"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "tw/1563448726",
@@ -23483,7 +23681,7 @@
        "66xHLM10mko"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/6833425466",
@@ -23543,7 +23741,7 @@
        "Ln9zJ9sk28I"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1599674592",
@@ -23619,7 +23817,7 @@
        "3AfTCyWjPNg"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1554407037",
@@ -23688,7 +23886,7 @@
        "IfxJ-VsHdYo"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1765448512",
@@ -23761,7 +23959,7 @@
        "TZKx9gfMDus"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false
     },
     {
@@ -23776,7 +23974,7 @@
        "8Q4qCNKneXw"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false
     },
     {
@@ -23791,7 +23989,7 @@
        "qXTdiR63vts"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Pop",
      "apple": "us/1744965335",
@@ -23879,7 +24077,7 @@
        "nQCQMRmwNM4"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "kkbox": "4m43tA6nf387qp8Wsm",
      "genre": "Pop",
@@ -23958,7 +24156,7 @@
        "2WIYMGnMplU"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1454484572",
@@ -24024,7 +24222,7 @@
        "WevVWKtlfGY"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1807477063",
@@ -24089,7 +24287,7 @@
        "xTGNYZ9icJQ"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "アニメ",
      "apple": "jp/1360211465",
@@ -24162,7 +24360,7 @@
        "d_pDfnmlOkc"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "tw/976473632",
@@ -24230,7 +24428,7 @@
        "u7MS3ic_3os"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "kkbox": "OmB65Ue9TsIBfk3QDV",
      "genre": "Pop",
@@ -24303,7 +24501,7 @@
        "q82N1LqRTPM"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1598330658",
@@ -24379,7 +24577,7 @@
        "nZ2lYdON1kc"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "kkbox": "Sofuf5q81DbhZVQduB",
      "genre": "Electronic",
@@ -24437,7 +24635,7 @@
        "Fb6uLaCqbts"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "R&B/Soul",
      "apple": "tw/1800791057",
@@ -24504,7 +24702,7 @@
        "kCZXB_eJwIc"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1784887066",
@@ -24586,7 +24784,7 @@
        "Yh2recpNjM0"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1775600454",
@@ -24664,7 +24862,7 @@
        "gMhphMjRnps"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "tw/1593580383",
@@ -24746,7 +24944,7 @@
        "9ufbct_gmsY"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "kkbox": "OoZ0jmuq32Aqaj806c",
      "genre": "K-Pop",
@@ -24816,7 +25014,7 @@
        "Vx_2hp5PW9w"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1822895966",
@@ -24888,7 +25086,7 @@
        "5XYkKjsobsE"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1821087731",
@@ -24950,7 +25148,7 @@
        "SNA9JICWZ4Q"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1744083898",
@@ -25034,7 +25232,7 @@
        "0Kh-6vc_vcI"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1535624172",
@@ -25098,7 +25296,7 @@
        "l0Lv8HmYRJk"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Indie Rock",
      "apple": "tw/1833078315",
@@ -25161,7 +25359,7 @@
        "dl-GsPKoTdw"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "tw/1537442939",
@@ -25244,7 +25442,7 @@
        "tux7nfIHOnM"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/398118228",
@@ -25321,7 +25519,7 @@
        "X5fbMuzE5AQ"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1681260838",
@@ -25403,7 +25601,7 @@
        "yfNAW21lX80"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Electronic",
      "apple": "tw/1335309746",
@@ -25469,7 +25667,7 @@
        "0p70ELKq2Cc"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/6813197034",
@@ -25535,7 +25733,7 @@
        "Yl0H9e1djOI"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1688512535",
@@ -25608,7 +25806,7 @@
        "qD3h1ObZBLs"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1769165500",
@@ -25683,7 +25881,7 @@
        "B3gCLpr9CbQ"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1791495637",
@@ -25745,7 +25943,7 @@
        "fDPD8V_AHUg"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Pop",
      "apple": "us/6763326353",
@@ -25815,7 +26013,7 @@
        "hQB9k6HHd-Y"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/1890393510",
@@ -25880,7 +26078,7 @@
        "4at-24133A8"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "kkbox": "9aZj43Hd1jmuKdJdYU",
      "genre": "Mandopop",
@@ -25948,7 +26146,7 @@
        "9s6tcQADAIQ"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1867377162",
@@ -26016,7 +26214,7 @@
        "vVAozXH5RVg"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/773095816",
@@ -26081,7 +26279,7 @@
        "GGThQ1gOOO8"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1723506574",
@@ -26150,7 +26348,7 @@
        "6JtWRTuyMPo"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1838917398",
@@ -26225,7 +26423,7 @@
        "j-4ummev2EQ"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false
     },
     {
@@ -26240,7 +26438,7 @@
        "zmgE7eXb1Lk"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Soundtrack",
      "apple": "tw/1440662595",
@@ -26319,7 +26517,7 @@
        "GhiAn1fpP1I"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "us/1506735199",
@@ -26378,7 +26576,7 @@
        "BdrVc3dwkOI"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1764262669",
@@ -26443,7 +26641,7 @@
        "HcIlVKxr1SE"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1681228886",
@@ -26513,7 +26711,7 @@
        "crGFaCXbKgg"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/6810578320",
@@ -26583,7 +26781,7 @@
        "8DryJT7JLkI"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1495748563",
@@ -26665,7 +26863,7 @@
        "AwEmelD0SHM"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Singer/Songwriter",
      "apple": "tw/1830306857",
@@ -26731,7 +26929,7 @@
        "cz3piDQq3k4"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/1859542280",
@@ -26798,7 +26996,7 @@
        "V9GzJAmrpdo"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1635276994",
@@ -26866,7 +27064,7 @@
        "GyjVhvJWkiQ"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1838981493",
@@ -26940,7 +27138,7 @@
        "SxIkExmff64"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1688513108",
@@ -27008,7 +27206,7 @@
        "Z6Uq5gokpvk"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1536126606",
@@ -27078,7 +27276,7 @@
        "DeKD2dek5_8"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1688521735",
@@ -27155,7 +27353,7 @@
        "XEVg2y6Kygg"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1644821936",
@@ -27241,7 +27439,7 @@
        "56srsELixOg"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1652633647",
@@ -27312,7 +27510,7 @@
        "0X7NlC6TOQQ"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "華語流行樂",
      "apple": "tw/1835989609",
@@ -27366,7 +27564,7 @@
        "bojMmYIXzVE"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "R&B/소울",
      "apple": "kr/1865850161",
@@ -27433,7 +27631,7 @@
        "clZf-N_SXqY"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Pop",
      "apple": "jp/1624476862",
@@ -27506,7 +27704,7 @@
        "nLqsV0MUEjw"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/1709554997",
@@ -27575,7 +27773,7 @@
        "v4Q5Csy_Kbs"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/1737366585",
@@ -27641,7 +27839,7 @@
        "lGOnsYJf4jg"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1863631485",
@@ -27713,7 +27911,7 @@
        "chR6tQZbqMA"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1779065010",
@@ -27772,7 +27970,7 @@
        "Xbc85GBo3CE"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/6803469575",
@@ -27834,7 +28032,7 @@
        "SzNh2mUooQ0"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1597567773",
@@ -27900,7 +28098,7 @@
        "dCLbUlJVZXA"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Rock",
      "apple": "tw/1539321793",
@@ -27973,7 +28171,7 @@
        "hJHlkIJBaIQ"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1572215361",
@@ -28055,7 +28253,7 @@
        "TR3ftBbv0tA"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1868879494",
@@ -28134,7 +28332,7 @@
        "QmA1bA0NyYo"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "kkbox": "LYBXezJ0B5Nio9XaQV",
      "genre": "J-Pop",
@@ -28218,7 +28416,7 @@
        "ny5VmaKrgsA"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1786926032",
@@ -28280,7 +28478,7 @@
        "EP9IJxkFlY0"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1755481328",
@@ -28351,7 +28549,7 @@
        "1dqhBKeKr70"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1778931921",
@@ -28417,7 +28615,7 @@
        "P0Y-xQJeHcc"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1589119763",
@@ -28486,7 +28684,7 @@
        "GJaSPU1Fh4w"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1046470325",
@@ -28560,7 +28758,7 @@
        "Xi1NXYbO1w4"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "kkbox": "Cs_XOi7d3ZiY3N-8lZ",
      "genre": "J-Pop",
@@ -28641,7 +28839,7 @@
        "Ye23L-kAGFk"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "kkbox": "9YnRorQutUrZ3I2Jpm",
      "genre": "Mandopop",
@@ -28702,7 +28900,7 @@
        "MEAFZZxHSgs"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "電視原聲帶",
      "apple": "tw/1703177157",
@@ -28767,7 +28965,7 @@
        "Rk4jfTDpMgk"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "kkbox": "Gn-uxRzGJNIVLFDmPF",
      "genre": "Pop",
@@ -28844,7 +29042,7 @@
        "m-jLQc22whA"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1494664821",
@@ -28913,7 +29111,7 @@
        "rPMn5FtQOPY"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1538259003",
@@ -28997,7 +29195,7 @@
        "rtwZSaqLMgs"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "アニメ",
      "apple": "jp/1537785429",
@@ -29072,7 +29270,7 @@
        "YrLanFF-AE8"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "jp/1662069581",
@@ -29128,7 +29326,7 @@
        "47ZYKliUKOo"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "tw/980989352",
@@ -29204,7 +29402,7 @@
        "glfud4Hysro"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1708333825",
@@ -29278,7 +29476,7 @@
        "n4e0Ze-tT7M"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "ポップ",
      "apple": "jp/1610956599",
@@ -29341,7 +29539,7 @@
        "GOpQdGefnic"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/283306773",
@@ -29412,7 +29610,7 @@
        "8r0dEohNDYQ"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "kkbox": "8sXF4g7NV0ZqkyYDDr",
      "genre": "Mandopop",
@@ -29479,7 +29677,7 @@
        "CzRkDB7bic4"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1538137547",
@@ -29567,7 +29765,7 @@
        "cq0fJoHmQ4c"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Video Game",
      "apple": "tw/6812959105",
@@ -29626,7 +29824,7 @@
        "rshsfIcMMlI"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1408505419",
@@ -29700,7 +29898,7 @@
        "vlPN7wlFGvA"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1863202344",
@@ -29763,7 +29961,7 @@
        "QRcTX1JJaVo"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1625063291",
@@ -29829,7 +30027,7 @@
        "Wkh6nRqDsTI"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1828134663",
@@ -29898,7 +30096,7 @@
        "b9AEhGlkslg"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "ポップ",
      "apple": "jp/1547923874",
@@ -29964,7 +30162,7 @@
        "JeWuni4t5Uc"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1781190972",
@@ -30021,7 +30219,7 @@
        "7F71LacvS2o"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "tw/1698047115",
@@ -30098,7 +30296,7 @@
        "TG8IVixGaFI"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1440113121",
@@ -30177,7 +30375,7 @@
        "hZk8w64tOqo"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1674468254",
@@ -30240,7 +30438,7 @@
        "lHpzGmElCdI"
       ]
      ],
-     "last_rank": 6,
+     "last_rank": 14,
      "is_new": false,
      "genre": "台灣流行樂",
      "apple": "tw/1761320048",
@@ -30324,7 +30522,7 @@
        "YLp6iRqaFu8"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Mandopop",
      "apple": "tw/1708557590",
@@ -30400,7 +30598,7 @@
        "_oZU-NXYuRc"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "粵語流行樂",
      "apple": "tw/6789835836",
@@ -30455,7 +30653,7 @@
        "uit0Bf7y-WA"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1719724057",
@@ -30517,7 +30715,7 @@
        "sUgRCE4SU74"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1861453534",
@@ -30583,7 +30781,7 @@
        "Fd0SIf37MW8"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Anime",
      "apple": "jp/1648263854",
@@ -30648,7 +30846,7 @@
        "r5XGBIbzAaU"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/1894805932",
@@ -30717,7 +30915,7 @@
        "CxWoaTbTvus"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1737099644",
@@ -30801,7 +30999,7 @@
        "Do_WaG1ymdY"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "流行樂/搖滾",
      "apple": "tw/1650918474",
@@ -30871,7 +31069,7 @@
        "BWqhsPfrjBg"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1535552050",
@@ -30946,7 +31144,7 @@
        "Dw4eix1mdmU"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1536722730",
@@ -31017,7 +31215,7 @@
        "Bka2Vp6N4lY"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Pop",
      "apple": "tw/1474712488",
@@ -31100,7 +31298,7 @@
        "s-4dGrTJbkE"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1536017194",
@@ -31175,7 +31373,7 @@
        "jMhFod7DpwQ"
       ]
      ],
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1618155350",
@@ -31236,326 +31434,11 @@
        "apple"
       ]
      }
-    },
-    {
-     "rank": 14,
-     "title": "on the rocks",
-     "artist": "OSTER project",
-     "covers": 1,
-     "cover_video": "jHEhKrx6wjU",
-     "performers": [
-      [
-       "浠Mizuki",
-       "jHEhKrx6wjU"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/858270700",
-     "art": "Music114/v4/08/a1/27/08a12701-da52-fad3-7c2f-a1f2da5b2391/SCGA-00002.jpg",
-     "spotify": "5oUBjW4Bc69fcYBak14CyO",
-     "bpm": 150,
-     "range": {
-      "low": 54,
-      "high": 72,
-      "m": {
-       "v": "vhigh",
-       "key": 3,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      3.85,
-      3.39,
-      3.38,
-      3.5,
-      3.34
-     ],
-     "tags": {
-      "mood": [
-       "happy",
-       "energetic"
-      ],
-      "instrument": [
-       "drums",
-       "electricguitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "OSTER project"
-      ],
-      "composer": [
-       "OSTER project"
-      ],
-      "year": "2014",
-      "released": "2014-04-23",
-      "label": "Subcul-rise Record",
-      "album": "Attractive Museum",
-      "isrc": "JPT361400011",
-      "copyright": "℗ 2014 Subcul-rise Record",
-      "mb": "fc8e34e1-90c9-4eca-9d8b-af201603407f",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 14,
-     "title": "Virtual Insanity",
-     "artist": "Jamiroquai",
-     "covers": 1,
-     "cover_video": "6XtiCn0xJlI",
-     "performers": [
-      [
-       "毬呢Showey",
-       "6XtiCn0xJlI"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false,
-     "genre": "Pop",
-     "apple": "tw/1479062292",
-     "art": "Music124/v4/a1/35/fe/a135fe18-654d-9f23-4235-c06614add855/886447942017.jpg",
-     "spotify": "24SUWisv2lYQiB3bVpE1sn",
-     "bpm": 92,
-     "range": {
-      "low": 54,
-      "high": 70,
-      "m": {
-       "v": "vhigh",
-       "key": 3,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.2,
-      4.04,
-      4.13,
-      3.93,
-      3.81
-     ],
-     "tags": {
-      "genre": [
-       "Neo Soul",
-       "Soul"
-      ],
-      "mood": [
-       "danceable",
-       "happy"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "Jay Kay",
-       "Toby Smith"
-      ],
-      "composer": [
-       "Jay Kay",
-       "Toby Smith"
-      ],
-      "year": "1996",
-      "released": "1996-09-09",
-      "label": "Sony Music Entertainment UK Limited",
-      "album": "Travelling Without Moving (20th Anniversary Edition) [2016 Remaster]",
-      "copyright": "℗ 2013 Sony Music Entertainment UK Limited",
-      "mb": "ee8975b5-f8c5-49ac-b6ad-338a45c1eda7",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 14,
-     "title": "千鳥",
-     "artist": "ヨルシカ",
-     "covers": 1,
-     "cover_video": "CBCI8ASlusg",
-     "performers": [
-      [
-       "詩雨蔻達 Shiu Coda",
-       "CBCI8ASlusg"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false,
-     "genre": "Alternative",
-     "apple": "jp/1876728685",
-     "art": "Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg",
-     "spotify": "61uep4aDBpNnnFGfm6yzUF",
-     "bpm": 120,
-     "range": {
-      "low": 51,
-      "high": 75,
-      "m": {
-       "v": "vhigh"
-      },
-      "f": {
-       "v": "wide"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.55,
-      4.41,
-      4.55,
-      4.45,
-      4.42
-     ],
-     "tags": {
-      "mood": [
-       "danceable",
-       "happy"
-      ],
-      "instrument": [
-       "piano"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "n-buna"
-      ],
-      "composer": [
-       "n-buna"
-      ],
-      "arranger": [
-       "n-buna"
-      ],
-      "producer": [
-       "n-buna"
-      ],
-      "mix": [
-       "松橋秀幸"
-      ],
-      "year": "2026",
-      "released": "2026-03-04",
-      "label": "A Polydor Records release; ℗ 2026 UNIVERSAL MUSIC LLC",
-      "album": "二人称",
-      "isrc": "JPPO02600145",
-      "copyright": "A Polydor Records release; ℗ 2026 UNIVERSAL MUSIC LLC",
-      "mb": "de274186-ac5b-479d-90ca-b40ada67e2b7",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 14,
-     "title": "唯一",
-     "artist": "告五人",
-     "covers": 1,
-     "cover_video": "BIuJIiq1cX8",
-     "performers": [
-      [
-       "瑪格麗特 · 諾爾絲",
-       "BIuJIiq1cX8"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false,
-     "genre": "Mandopop",
-     "apple": "tw/1544722556",
-     "art": "Music115/v4/0c/2a/82/0c2a8255-9a53-e700-dd23-878a1825a6e2/1._1500.jpg",
-     "spotify": "19fp9nI0tq0lcBl7XoCHAb",
-     "bpm": 70,
-     "range": {
-      "low": 58,
-      "high": 70,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.17,
-      4.14,
-      4.19,
-      4.01,
-      4.05
-     ],
-     "tags": {
-      "genre": [
-       "Ballad"
-      ],
-      "mood": [
-       "relaxed",
-       "sad"
-      ],
-      "instrument": [
-       "piano"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "潘雲安"
-      ],
-      "composer": [
-       "潘雲安"
-      ],
-      "arranger": [
-       "告五人 Accusefive"
-      ],
-      "producer": [
-       "福祿壽 Fruit Sold Music (陳君豪 Howe Chen",
-       "韓立康 GummyBearMan",
-       "黃文萱 Ziya Huang)"
-      ],
-      "year": "2020",
-      "released": "2020-12-31",
-      "label": "相信音樂國際股份有限公司",
-      "album": "運氣來得若有似無【Easy Come, Easy Go】",
-      "isrc": "TWK232012905",
-      "type": "國語流行專輯",
-      "copyright": "℗ 2020 Bin Music International Limited",
-      "ncl": 339314,
-      "src": [
-       "ncl",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 14,
-     "title": "想成為守護你的那個人",
-     "artist": "",
-     "covers": 1,
-     "cover_video": "cGMdg_TwQ3A",
-     "performers": [
-      [
-       "早苗SANAE",
-       "cGMdg_TwQ3A"
-      ]
-     ],
-     "last_rank": 15,
-     "is_new": false
     }
    ],
-   "period_key": "2026-09-25_2026-12-23",
+   "period_key": "2026-09-26_2026-12-24",
    "rank_change": "history",
-   "fetched_at": "2026-12-23T18:21:38+08:00",
+   "fetched_at": "2026-12-24T18:42:36+08:00",
    "stale": false
   }
  ]
