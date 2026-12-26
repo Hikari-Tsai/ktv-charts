@@ -8,7 +8,7 @@
  "region": "jp",
  "kind": "ktv",
  "site_url": "https://www.joysound.com/",
- "checked_at": "2026-12-25T18:47:46+08:00",
+ "checked_at": "2026-12-26T18:13:45+08:00",
  "errors": [],
  "charts": [
   {
@@ -18,7 +18,7 @@
     "en": "Overall · Daily",
     "ja": "総合 デイリー"
    },
-   "period": "2026/12/24",
+   "period": "2026/12/25",
    "source_url": "https://www.joysound.com/web/karaoke/ranking/all",
    "rows": [
     {
@@ -99,7 +99,7 @@
      "title": "クリスマス・イブ",
      "artist": "山下達郎",
      "song_url": "https://www.joysound.com/web/search/song/924",
-     "last_rank": 6,
+     "last_rank": 3,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1300670407",
@@ -171,10 +171,70 @@
     },
     {
      "rank": 4,
+     "title": "白い恋人達",
+     "artist": "桑田佳祐",
+     "song_url": "https://www.joysound.com/web/search/song/21378",
+     "last_rank": 5,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1083421429",
+     "art": "Music124/v4/90/a4/14/90a414b7-cd1d-f49d-ab07-5b57530376f8/VEATP-30970.jpg",
+     "spotify": "5hFHG3UfvrOfhcV8anlU8g",
+     "bpm": 74,
+     "range": {
+      "low": 50,
+      "high": 62,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": -2,
+       "oct": 12
+      },
+      "fit": "m"
+     },
+     "aes": [
+      3.9,
+      3.65,
+      3.67,
+      3.46,
+      3.42
+     ],
+     "tags": {
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "instrument": [
+       "piano"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "桑田佳祐"
+      ],
+      "composer": [
+       "桑田佳祐"
+      ],
+      "year": "2001",
+      "released": "2001-10-24",
+      "label": "TAISHITA Label Music Co., Ltd",
+      "album": "白い恋人達 - Single",
+      "copyright": "℗ TAISHITA Label Music Co., Ltd.",
+      "mb": "b54756c8-b85e-46ca-b828-47e2cd2b28db",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 5,
      "title": "Yes! 東京",
      "artist": "EBiDAN (恵比寿学園男子部)",
      "song_url": "https://www.joysound.com/web/search/song/1188409",
-     "last_rank": 3,
+     "last_rank": 4,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/6793870938",
@@ -239,71 +299,11 @@
      }
     },
     {
-     "rank": 5,
-     "title": "白い恋人達",
-     "artist": "桑田佳祐",
-     "song_url": "https://www.joysound.com/web/search/song/21378",
-     "last_rank": 4,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1083421429",
-     "art": "Music124/v4/90/a4/14/90a414b7-cd1d-f49d-ab07-5b57530376f8/VEATP-30970.jpg",
-     "spotify": "5hFHG3UfvrOfhcV8anlU8g",
-     "bpm": 74,
-     "range": {
-      "low": 50,
-      "high": 62,
-      "m": {
-       "v": "ok"
-      },
-      "f": {
-       "v": "low",
-       "key": -2,
-       "oct": 12
-      },
-      "fit": "m"
-     },
-     "aes": [
-      3.9,
-      3.65,
-      3.67,
-      3.46,
-      3.42
-     ],
-     "tags": {
-      "mood": [
-       "relaxed",
-       "sad"
-      ],
-      "instrument": [
-       "piano"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "桑田佳祐"
-      ],
-      "composer": [
-       "桑田佳祐"
-      ],
-      "year": "2001",
-      "released": "2001-10-24",
-      "label": "TAISHITA Label Music Co., Ltd",
-      "album": "白い恋人達 - Single",
-      "copyright": "℗ TAISHITA Label Music Co., Ltd.",
-      "mb": "b54756c8-b85e-46ca-b828-47e2cd2b28db",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
      "rank": 6,
      "title": "好きすぎて滅!",
      "artist": "M!LK",
      "song_url": "https://www.joysound.com/web/search/song/1143475",
-     "last_rank": 5,
+     "last_rank": 6,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1846753946",
@@ -496,7 +496,7 @@
      "title": "メリクリ",
      "artist": "BoA",
      "song_url": "https://www.joysound.com/web/search/song/10226",
-     "last_rank": 12,
+     "last_rank": 9,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/200715360",
@@ -565,7 +565,7 @@
      "title": "水平線",
      "artist": "back number",
      "song_url": "https://www.joysound.com/web/search/song/850206",
-     "last_rank": 11,
+     "last_rank": 10,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1579439168",
@@ -644,7 +644,7 @@
      "title": "マリーゴールド",
      "artist": "あいみょん",
      "song_url": "https://www.joysound.com/web/search/song/696651",
-     "last_rank": 9,
+     "last_rank": 11,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1402042897",
@@ -699,81 +699,10 @@
     },
     {
      "rank": 12,
-     "title": "All I Want For Christmas Is You",
-     "artist": "MARIAH CAREY",
-     "song_url": "https://www.joysound.com/web/search/song/12572",
-     "last_rank": 28,
-     "is_new": false,
-     "kkbox": "GmK76PRz7q4F5comk9",
-     "genre": "Christmas: Pop",
-     "apple": "tw/1480780254",
-     "art": "Music125/v4/1f/db/b1/1fdbb174-b7f3-2cb9-1e28-83e8137b95ae/886447958520.jpg",
-     "spotify": "0bYg9bo50gSsH3LtXe2SQn",
-     "bpm": 150,
-     "range": {
-      "low": 55,
-      "high": 71,
-      "m": {
-       "v": "vhigh",
-       "key": 2,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.6,
-      4.46,
-      4.54,
-      4.33,
-      4.4
-     ],
-     "tags": {
-      "genre": [
-       "Synth-pop"
-      ],
-      "instrument": [
-       "synthesizer"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "Walter Afanasieff",
-       "Mariah Carey"
-      ],
-      "composer": [
-       "Walter Afanasieff",
-       "Mariah Carey"
-      ],
-      "year": "1994",
-      "released": "1994-10-28",
-      "label": "This compilation (P) 2019 Sony Music Entertainment",
-      "album": "Merry Christmas (Deluxe Anniversary Edition)",
-      "isrc": "USSM11902457",
-      "copyright": "℗ This compilation (P) 2019 Sony Music Entertainment",
-      "mb": "e3803737-0db5-4636-9c5b-72f304fe80ac",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 13,
-     "title": "ジングル・ベル",
-     "artist": "クリスマスソング",
-     "song_url": "https://www.joysound.com/web/search/song/15760",
-     "last_rank": 34,
-     "is_new": false
-    },
-    {
-     "rank": 14,
      "title": "いつかのメリークリスマス",
      "artist": "B'z",
      "song_url": "https://www.joysound.com/web/search/song/7192",
-     "last_rank": 15,
+     "last_rank": 14,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/75353680",
@@ -829,80 +758,7 @@
      }
     },
     {
-     "rank": 15,
-     "title": "赤鼻のトナカイ",
-     "artist": "クリスマスソング",
-     "song_url": "https://www.joysound.com/web/search/song/87",
-     "last_rank": 42,
-     "is_new": false
-    },
-    {
-     "rank": 16,
-     "title": "サウダージ",
-     "artist": "ポルノグラフィティ",
-     "song_url": "https://www.joysound.com/web/search/song/24592",
-     "last_rank": 10,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1538303081",
-     "art": "Music115/v4/78/f2/bb/78f2bb53-bef0-9ab2-6cc2-7a89af8eb2ac/jacket_SRCL04901B00Z_550.jpg",
-     "spotify": "7lUaEsQVwvNEjaJNcvc1CN",
-     "bpm": 120,
-     "range": {
-      "low": 59,
-      "high": 67,
-      "m": {
-       "v": "high",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.22,
-      3.87,
-      4.05,
-      3.8,
-      3.96
-     ],
-     "tags": {
-      "genre": [
-       "Euro House",
-       "House"
-      ],
-      "mood": [
-       "danceable"
-      ],
-      "instrument": [
-       "synthesizer",
-       "electricguitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "新藤晴一"
-      ],
-      "composer": [
-       "本間昭光"
-      ],
-      "year": "2000",
-      "released": "2000-09-13",
-      "label": "Sony Music Entertainment (Japan) Inc",
-      "album": "サウダージ - EP",
-      "isrc": "JPSR00005541",
-      "copyright": "℗ 2000 Sony Music Entertainment (Japan) Inc.",
-      "mb": "edebe413-32ee-4c23-9586-6bf28e1dd309",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 17,
+     "rank": 13,
      "title": "ヒロイン",
      "artist": "back number",
      "song_url": "https://www.joysound.com/web/search/song/415696",
@@ -966,67 +822,62 @@
      }
     },
     {
-     "rank": 18,
-     "title": "恋人ごっこ",
-     "artist": "マカロニえんぴつ",
-     "song_url": "https://www.joysound.com/web/search/song/822780",
-     "last_rank": 16,
+     "rank": 14,
+     "title": "All I Want For Christmas Is You",
+     "artist": "MARIAH CAREY",
+     "song_url": "https://www.joysound.com/web/search/song/12572",
+     "last_rank": 12,
      "is_new": false,
-     "genre": "Rock",
-     "apple": "jp/1496731154",
-     "art": "Music124/v4/87/88/05/8788059e-117b-439e-f3f1-e0e2da15db31/bigup13058482.jpg",
-     "spotify": "2SihT7AVMiI2VtaAyVIcnO",
-     "bpm": 102,
+     "kkbox": "GmK76PRz7q4F5comk9",
+     "genre": "Christmas: Pop",
+     "apple": "tw/1480780254",
+     "art": "Music125/v4/1f/db/b1/1fdbb174-b7f3-2cb9-1e28-83e8137b95ae/886447958520.jpg",
+     "spotify": "0bYg9bo50gSsH3LtXe2SQn",
+     "bpm": 150,
      "range": {
       "low": 55,
-      "high": 66,
+      "high": 71,
       "m": {
-       "v": "ok"
+       "v": "vhigh",
+       "key": 2,
+       "oct": -12
       },
       "f": {
        "v": "ok"
       },
-      "fit": "both"
+      "fit": "f"
      },
      "aes": [
-      4.15,
-      4.02,
-      3.99,
-      3.92,
-      4.02
+      4.6,
+      4.46,
+      4.54,
+      4.33,
+      4.4
      ],
      "tags": {
       "genre": [
-       "Indie Rock",
-       "Alternative Rock"
-      ],
-      "mood": [
-       "happy"
+       "Synth-pop"
       ],
       "instrument": [
-       "drums",
-       "electricguitar"
+       "synthesizer"
       ]
      },
      "info": {
       "lyricist": [
-       "はっとり"
+       "Walter Afanasieff",
+       "Mariah Carey"
       ],
       "composer": [
-       "はっとり"
+       "Walter Afanasieff",
+       "Mariah Carey"
       ],
-      "mix": [
-       "佐藤雅彦"
-      ],
-      "recording": [
-       "佐藤雅彦"
-      ],
-      "year": "2020",
-      "released": "2020-02-07",
-      "label": "TALTO",
-      "album": "恋人ごっこ - Single",
-      "copyright": "℗ TALTO",
-      "mb": "be471ddc-4185-4d9e-abac-8f13da1d4ff8",
+      "year": "1994",
+      "released": "1994-10-28",
+      "label": "This compilation (P) 2019 Sony Music Entertainment",
+      "album": "Merry Christmas (Deluxe Anniversary Edition)",
+      "isrc": "USSM11902457",
+      "copyright": "℗ This compilation (P) 2019 Sony Music Entertainment",
+      "mb": "e3803737-0db5-4636-9c5b-72f304fe80ac",
       "src": [
        "mb",
        "apple"
@@ -1034,11 +885,76 @@
      }
     },
     {
-     "rank": 19,
+     "rank": 15,
+     "title": "サウダージ",
+     "artist": "ポルノグラフィティ",
+     "song_url": "https://www.joysound.com/web/search/song/24592",
+     "last_rank": 16,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1538303081",
+     "art": "Music115/v4/78/f2/bb/78f2bb53-bef0-9ab2-6cc2-7a89af8eb2ac/jacket_SRCL04901B00Z_550.jpg",
+     "spotify": "7lUaEsQVwvNEjaJNcvc1CN",
+     "bpm": 120,
+     "range": {
+      "low": 59,
+      "high": 67,
+      "m": {
+       "v": "high",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.22,
+      3.87,
+      4.05,
+      3.8,
+      3.96
+     ],
+     "tags": {
+      "genre": [
+       "Euro House",
+       "House"
+      ],
+      "mood": [
+       "danceable"
+      ],
+      "instrument": [
+       "synthesizer",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "新藤晴一"
+      ],
+      "composer": [
+       "本間昭光"
+      ],
+      "year": "2000",
+      "released": "2000-09-13",
+      "label": "Sony Music Entertainment (Japan) Inc",
+      "album": "サウダージ - EP",
+      "isrc": "JPSR00005541",
+      "copyright": "℗ 2000 Sony Music Entertainment (Japan) Inc.",
+      "mb": "edebe413-32ee-4c23-9586-6bf28e1dd309",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 16,
      "title": "さよならエレジー",
      "artist": "菅田将暉",
      "song_url": "https://www.joysound.com/web/search/song/667498",
-     "last_rank": 13,
+     "last_rank": 19,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1538151144",
@@ -1103,63 +1019,67 @@
      }
     },
     {
-     "rank": 20,
-     "title": "クリスマスキャロルの頃には",
-     "artist": "稲垣潤一",
-     "song_url": "https://www.joysound.com/web/search/song/3709",
-     "last_rank": 43,
+     "rank": 17,
+     "title": "恋人ごっこ",
+     "artist": "マカロニえんぴつ",
+     "song_url": "https://www.joysound.com/web/search/song/822780",
+     "last_rank": 18,
      "is_new": false,
-     "genre": "Pop",
-     "apple": "jp/1440757242",
-     "art": "Music128/v4/f6/0b/97/f60b975d-7f03-7467-bcce-fa6f3fa7068e/00044002808325.rgb.jpg",
-     "spotify": "41d7uC7xV3u82wMN0TOoGy",
-     "bpm": 120,
+     "genre": "Rock",
+     "apple": "jp/1496731154",
+     "art": "Music124/v4/87/88/05/8788059e-117b-439e-f3f1-e0e2da15db31/bigup13058482.jpg",
+     "spotify": "2SihT7AVMiI2VtaAyVIcnO",
+     "bpm": 102,
      "range": {
-      "low": 54,
-      "high": 68,
+      "low": 55,
+      "high": 66,
       "m": {
-       "v": "high",
-       "key": -2,
-       "oct": 0
+       "v": "ok"
       },
       "f": {
        "v": "ok"
       },
-      "fit": "f"
+      "fit": "both"
      },
      "aes": [
-      4.01,
-      3.87,
-      3.83,
-      3.83,
-      3.77
+      4.15,
+      4.02,
+      3.99,
+      3.92,
+      4.02
      ],
      "tags": {
       "genre": [
-       "City Pop",
-       "Ballad"
+       "Indie Rock",
+       "Alternative Rock"
+      ],
+      "mood": [
+       "happy"
       ],
       "instrument": [
-       "synthesizer"
+       "drums",
+       "electricguitar"
       ]
      },
      "info": {
       "lyricist": [
-       "秋元康"
+       "はっとり"
       ],
       "composer": [
-       "三井誠"
+       "はっとり"
       ],
-      "arranger": [
-       "清水信之"
+      "mix": [
+       "佐藤雅彦"
       ],
-      "year": "1992",
-      "released": "1992-10-28",
-      "label": "USM JAPAN",
-      "album": "稲垣潤一25周年ベスト Rainy Voice (~Greatest Hits & Mellow Pop~)",
-      "isrc": "JPFH09207030",
-      "copyright": "This Compilation ℗ 2007 USM JAPAN,  a division of UNIVERSAL MUSIC LLC.",
-      "mb": "f9f4d69b-41e9-45e3-b317-9fb77bc156ef",
+      "recording": [
+       "佐藤雅彦"
+      ],
+      "year": "2020",
+      "released": "2020-02-07",
+      "label": "TALTO",
+      "album": "恋人ごっこ - Single",
+      "copyright": "℗ TALTO",
+      "mb": "be471ddc-4185-4d9e-abac-8f13da1d4ff8",
       "src": [
        "mb",
        "apple"
@@ -1167,11 +1087,11 @@
      }
     },
     {
-     "rank": 21,
+     "rank": 18,
      "title": "高嶺の花子さん",
      "artist": "back number",
      "song_url": "https://www.joysound.com/web/search/song/255170",
-     "last_rank": 14,
+     "last_rank": 21,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1451577752",
@@ -1235,11 +1155,11 @@
      }
     },
     {
-     "rank": 22,
+     "rank": 19,
      "title": "ドライフラワー",
      "artist": "優里",
      "song_url": "https://www.joysound.com/web/search/song/856015",
-     "last_rank": 21,
+     "last_rank": 22,
      "is_new": false,
      "kkbox": "8lxcS85nvIvoktbyrY",
      "genre": "Rock",
@@ -1299,11 +1219,97 @@
      }
     },
     {
+     "rank": 20,
+     "title": "ジングル・ベル",
+     "artist": "クリスマスソング",
+     "song_url": "https://www.joysound.com/web/search/song/15760",
+     "last_rank": 13,
+     "is_new": false
+    },
+    {
+     "rank": 21,
+     "title": "赤鼻のトナカイ",
+     "artist": "クリスマスソング",
+     "song_url": "https://www.joysound.com/web/search/song/87",
+     "last_rank": 15,
+     "is_new": false
+    },
+    {
+     "rank": 22,
+     "title": "粉雪",
+     "artist": "レミオロメン",
+     "song_url": "https://www.joysound.com/web/search/song/18909",
+     "last_rank": 32,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1857511332",
+     "art": "Music211/v4/36/1b/f2/361bf2e3-ae78-e0d9-5092-d4c428e5a9fa/VEATP-44550.jpg",
+     "spotify": "1jonTMQX0g0VLgcw3Sn2LW",
+     "bpm": 82,
+     "range": {
+      "low": 50,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
+       "key": -4,
+       "oct": 0
+      },
+      "f": {
+       "v": "low"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.34,
+      4.18,
+      4.24,
+      4.21,
+      4.08
+     ],
+     "tags": {
+      "genre": [
+       "Indie Rock",
+       "Alternative Rock"
+      ],
+      "mood": [
+       "love"
+      ],
+      "instrument": [
+       "bass",
+       "drums",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "藤巻亮太"
+      ],
+      "composer": [
+       "藤巻亮太"
+      ],
+      "arranger": [
+       "小林武史",
+       "レミオロメン"
+      ],
+      "year": "2005",
+      "released": "2005-11-16",
+      "label": "OORONG-SHA",
+      "album": "HORIZON",
+      "isrc": "JPVI00535020",
+      "copyright": "℗ OORONG-SHA",
+      "mb": "3ed9e2df-deea-4a54-abba-1f58a15c78ba",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
      "rank": 23,
      "title": "しわあわせ",
      "artist": "Vaundy",
      "song_url": "https://www.joysound.com/web/search/song/876689",
-     "last_rank": 24,
+     "last_rank": 23,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1706829387",
@@ -1371,7 +1377,7 @@
      "title": "とくべチュ、して",
      "artist": "=LOVE",
      "song_url": "https://www.joysound.com/web/search/song/1089203",
-     "last_rank": 22,
+     "last_rank": 24,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1794066813",
@@ -1439,7 +1445,7 @@
      "title": "雪の華",
      "artist": "中島美嘉",
      "song_url": "https://www.joysound.com/web/search/song/27799",
-     "last_rank": 18,
+     "last_rank": 25,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1535491085",
@@ -1502,10 +1508,74 @@
     },
     {
      "rank": 26,
+     "title": "クリスマスキャロルの頃には",
+     "artist": "稲垣潤一",
+     "song_url": "https://www.joysound.com/web/search/song/3709",
+     "last_rank": 20,
+     "is_new": false,
+     "genre": "Pop",
+     "apple": "jp/1440757242",
+     "art": "Music128/v4/f6/0b/97/f60b975d-7f03-7467-bcce-fa6f3fa7068e/00044002808325.rgb.jpg",
+     "spotify": "41d7uC7xV3u82wMN0TOoGy",
+     "bpm": 120,
+     "range": {
+      "low": 54,
+      "high": 68,
+      "m": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.01,
+      3.87,
+      3.83,
+      3.83,
+      3.77
+     ],
+     "tags": {
+      "genre": [
+       "City Pop",
+       "Ballad"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "秋元康"
+      ],
+      "composer": [
+       "三井誠"
+      ],
+      "arranger": [
+       "清水信之"
+      ],
+      "year": "1992",
+      "released": "1992-10-28",
+      "label": "USM JAPAN",
+      "album": "稲垣潤一25周年ベスト Rainy Voice (~Greatest Hits & Mellow Pop~)",
+      "isrc": "JPFH09207030",
+      "copyright": "This Compilation ℗ 2007 USM JAPAN,  a division of UNIVERSAL MUSIC LLC.",
+      "mb": "f9f4d69b-41e9-45e3-b317-9fb77bc156ef",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 27,
      "title": "ダーリン",
      "artist": "Mrs. GREEN APPLE",
      "song_url": "https://www.joysound.com/web/search/song/1051516",
-     "last_rank": 19,
+     "last_rank": 26,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1790599512",
@@ -1560,60 +1630,78 @@
      }
     },
     {
-     "rank": 27,
-     "title": "あわてんぼうのサンタクロース",
-     "artist": "森みゆき/坂田おさむ",
-     "song_url": "https://www.joysound.com/web/search/song/56310",
-     "last_rank": 67,
+     "rank": 28,
+     "title": "小さな恋のうた",
+     "artist": "MONGOL800",
+     "song_url": "https://www.joysound.com/web/search/song/21589",
+     "last_rank": 34,
      "is_new": false,
-     "genre": "Children's Music",
-     "apple": "jp/734959496",
-     "art": "Music124/v4/7e/98/3d/7e983dc0-9aa4-c4f6-16f1-17711621fb44/10764700.jpg",
-     "bpm": 106,
+     "genre": "Alternative",
+     "apple": "jp/273169347",
+     "art": "Music115/v4/62/3b/85/623b858b-d88f-2c04-cb5d-4923e1d64190/mzi.beiflkay.tif",
+     "spotify": "23atyJacJVHvB9RHBNhr35",
+     "bpm": 225,
      "range": {
-      "low": 47,
-      "high": 74,
+      "low": 45,
+      "high": 68,
       "m": {
-       "v": "vhigh"
+       "v": "high"
       },
       "f": {
-       "v": "wide"
+       "v": "low"
       },
-      "fit": "f"
+      "fit": "m"
      },
      "aes": [
-      4.05,
-      3.92,
-      3.67,
-      3.89,
-      3.8
+      3.9,
+      3.56,
+      3.43,
+      3.48,
+      3.54
      ],
      "tags": {
       "genre": [
-       "Educational"
+       "Punk"
       ],
       "mood": [
-       "relaxed",
-       "happy"
+       "aggressive",
+       "danceable"
+      ],
+      "instrument": [
+       "drums",
+       "electricguitar",
+       "bass"
+      ],
+      "vocal": [
+       "male"
       ]
      },
      "info": {
-      "year": "2013",
-      "released": "2013-11-06",
-      "label": "日本クラウン株式会社",
-      "album": "クリスマス・ソング ベスト",
-      "copyright": "℗ 2013 日本クラウン株式会社",
+      "lyricist": [
+       "上江洌清作"
+      ],
+      "composer": [
+       "MONGOL800"
+      ],
+      "year": "2001",
+      "released": "2001-09-16",
+      "label": "HIGH WAVE CO.,LTD",
+      "album": "MESSAGE",
+      "isrc": "JPB590501014",
+      "copyright": "℗ 2001 HIGH WAVE CO.,LTD.",
+      "mb": "9d49e3fb-7d90-40c4-a092-d7577c0d7b2a",
       "src": [
+       "mb",
        "apple"
       ]
      }
     },
     {
-     "rank": 28,
+     "rank": 29,
      "title": "奏(かなで)",
      "artist": "スキマスイッチ",
      "song_url": "https://www.joysound.com/web/search/song/27353",
-     "last_rank": 20,
+     "last_rank": 28,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1445037956",
@@ -1663,215 +1751,11 @@
      }
     },
     {
-     "rank": 29,
-     "title": "LAST CHRISTMAS(PUDDING MIX)",
-     "artist": "WHAM!",
-     "song_url": "https://www.joysound.com/web/search/song/8365",
-     "last_rank": 61,
-     "is_new": false,
-     "kkbox": "KtybZeF1IXgP21Qix2",
-     "genre": "Pop",
-     "apple": "tw/282658482",
-     "art": "Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg",
-     "spotify": "2FRnf9qhLbvw8fu4IBXx78",
-     "bpm": 107,
-     "range": {
-      "low": 56,
-      "high": 69,
-      "m": {
-       "v": "high",
-       "key": 1,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      3.57,
-      3.35,
-      3.59,
-      3.19,
-      3.12
-     ],
-     "tags": {
-      "genre": [
-       "Euro-Disco",
-       "Italo-Disco"
-      ],
-      "mood": [
-       "happy",
-       "danceable"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "George Michael"
-      ],
-      "composer": [
-       "George Michael"
-      ],
-      "year": "1984",
-      "released": "1984-01-01",
-      "label": "This compilation (P) 2008 Sony BMG Music Entertainment (UK) Limited",
-      "album": "Twenty Five",
-      "copyright": "℗ This compilation (P) 2008 Sony BMG Music Entertainment (UK) Limited",
-      "mb": "09284f8a-51af-4727-b672-2e9ab3b1f869",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
      "rank": 30,
-     "title": "きよしこのよる",
-     "artist": "クリスマスソング",
-     "song_url": "https://www.joysound.com/web/search/song/104",
-     "last_rank": 78,
-     "is_new": false
-    },
-    {
-     "rank": 31,
-     "title": "丸ノ内サディスティック",
-     "artist": "椎名林檎",
-     "song_url": "https://www.joysound.com/web/search/song/19738",
-     "last_rank": 25,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1384341683",
-     "art": "Music126/v4/bd/da/b4/bddab4d2-176e-6438-76dc-54bd4eac3914/18UMGIM22257.rgb.jpg",
-     "spotify": "1mWN1USPKg632qQXG9sfDL",
-     "bpm": 100,
-     "range": {
-      "low": 58,
-      "high": 72,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.17,
-      4.05,
-      4.13,
-      3.93,
-      4.1
-     ],
-     "tags": {
-      "mood": [
-       "danceable",
-       "happy"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "椎名林檎"
-      ],
-      "composer": [
-       "椎名林檎"
-      ],
-      "arranger": [
-       "亀田誠治"
-      ],
-      "year": "1999",
-      "released": "1999-02-24",
-      "label": "An EMI Records release; ℗ 1999 UNIVERSAL MUSIC LLC",
-      "album": "無罪モラトリアム",
-      "isrc": "JPPO01903925",
-      "copyright": "An EMI Records release; ℗ 1999 UNIVERSAL MUSIC LLC",
-      "mb": "da30f72c-e241-4c66-ba1c-ca2082f685a9",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 32,
-     "title": "粉雪",
-     "artist": "レミオロメン",
-     "song_url": "https://www.joysound.com/web/search/song/18909",
-     "last_rank": 31,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1857511332",
-     "art": "Music211/v4/36/1b/f2/361bf2e3-ae78-e0d9-5092-d4c428e5a9fa/VEATP-44550.jpg",
-     "spotify": "1jonTMQX0g0VLgcw3Sn2LW",
-     "bpm": 82,
-     "range": {
-      "low": 50,
-      "high": 70,
-      "m": {
-       "v": "vhigh",
-       "key": -4,
-       "oct": 0
-      },
-      "f": {
-       "v": "low"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.34,
-      4.18,
-      4.24,
-      4.21,
-      4.08
-     ],
-     "tags": {
-      "genre": [
-       "Indie Rock",
-       "Alternative Rock"
-      ],
-      "mood": [
-       "love"
-      ],
-      "instrument": [
-       "bass",
-       "drums",
-       "electricguitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "藤巻亮太"
-      ],
-      "composer": [
-       "藤巻亮太"
-      ],
-      "arranger": [
-       "小林武史",
-       "レミオロメン"
-      ],
-      "year": "2005",
-      "released": "2005-11-16",
-      "label": "OORONG-SHA",
-      "album": "HORIZON",
-      "isrc": "JPVI00535020",
-      "copyright": "℗ OORONG-SHA",
-      "mb": "3ed9e2df-deea-4a54-abba-1f58a15c78ba",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 33,
      "title": "ひまわりの約束",
      "artist": "秦 基博",
      "song_url": "https://www.joysound.com/web/search/song/408793",
-     "last_rank": 27,
+     "last_rank": 33,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1440865459",
@@ -1936,66 +1820,63 @@
      }
     },
     {
-     "rank": 34,
-     "title": "小さな恋のうた",
-     "artist": "MONGOL800",
-     "song_url": "https://www.joysound.com/web/search/song/21589",
-     "last_rank": 23,
+     "rank": 31,
+     "title": "丸ノ内サディスティック",
+     "artist": "椎名林檎",
+     "song_url": "https://www.joysound.com/web/search/song/19738",
+     "last_rank": 31,
      "is_new": false,
-     "genre": "Alternative",
-     "apple": "jp/273169347",
-     "art": "Music115/v4/62/3b/85/623b858b-d88f-2c04-cb5d-4923e1d64190/mzi.beiflkay.tif",
-     "spotify": "23atyJacJVHvB9RHBNhr35",
-     "bpm": 225,
+     "genre": "J-Pop",
+     "apple": "jp/1384341683",
+     "art": "Music126/v4/bd/da/b4/bddab4d2-176e-6438-76dc-54bd4eac3914/18UMGIM22257.rgb.jpg",
+     "spotify": "1mWN1USPKg632qQXG9sfDL",
+     "bpm": 100,
      "range": {
-      "low": 45,
-      "high": 68,
+      "low": 58,
+      "high": 72,
       "m": {
-       "v": "high"
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
       },
       "f": {
-       "v": "low"
+       "v": "ok"
       },
-      "fit": "m"
+      "fit": "f"
      },
      "aes": [
-      3.9,
-      3.56,
-      3.43,
-      3.48,
-      3.54
+      4.17,
+      4.05,
+      4.13,
+      3.93,
+      4.1
      ],
      "tags": {
-      "genre": [
-       "Punk"
-      ],
       "mood": [
-       "aggressive",
-       "danceable"
-      ],
-      "instrument": [
-       "drums",
-       "electricguitar",
-       "bass"
+       "danceable",
+       "happy"
       ],
       "vocal": [
-       "male"
+       "female"
       ]
      },
      "info": {
       "lyricist": [
-       "上江洌清作"
+       "椎名林檎"
       ],
       "composer": [
-       "MONGOL800"
+       "椎名林檎"
       ],
-      "year": "2001",
-      "released": "2001-09-16",
-      "label": "HIGH WAVE CO.,LTD",
-      "album": "MESSAGE",
-      "isrc": "JPB590501014",
-      "copyright": "℗ 2001 HIGH WAVE CO.,LTD.",
-      "mb": "9d49e3fb-7d90-40c4-a092-d7577c0d7b2a",
+      "arranger": [
+       "亀田誠治"
+      ],
+      "year": "1999",
+      "released": "1999-02-24",
+      "label": "An EMI Records release; ℗ 1999 UNIVERSAL MUSIC LLC",
+      "album": "無罪モラトリアム",
+      "isrc": "JPPO01903925",
+      "copyright": "An EMI Records release; ℗ 1999 UNIVERSAL MUSIC LLC",
+      "mb": "da30f72c-e241-4c66-ba1c-ca2082f685a9",
       "src": [
        "mb",
        "apple"
@@ -2003,11 +1884,73 @@
      }
     },
     {
-     "rank": 35,
+     "rank": 32,
+     "title": "LAST CHRISTMAS(PUDDING MIX)",
+     "artist": "WHAM!",
+     "song_url": "https://www.joysound.com/web/search/song/8365",
+     "last_rank": 29,
+     "is_new": false,
+     "kkbox": "KtybZeF1IXgP21Qix2",
+     "genre": "Pop",
+     "apple": "tw/282658482",
+     "art": "Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg",
+     "spotify": "2FRnf9qhLbvw8fu4IBXx78",
+     "bpm": 107,
+     "range": {
+      "low": 56,
+      "high": 69,
+      "m": {
+       "v": "high",
+       "key": 1,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.57,
+      3.35,
+      3.59,
+      3.19,
+      3.12
+     ],
+     "tags": {
+      "genre": [
+       "Euro-Disco",
+       "Italo-Disco"
+      ],
+      "mood": [
+       "happy",
+       "danceable"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "George Michael"
+      ],
+      "composer": [
+       "George Michael"
+      ],
+      "year": "1984",
+      "released": "1984-01-01",
+      "label": "This compilation (P) 2008 Sony BMG Music Entertainment (UK) Limited",
+      "album": "Twenty Five",
+      "copyright": "℗ This compilation (P) 2008 Sony BMG Music Entertainment (UK) Limited",
+      "mb": "09284f8a-51af-4727-b672-2e9ab3b1f869",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 33,
      "title": "爆裂愛してる",
      "artist": "M!LK",
      "song_url": "https://www.joysound.com/web/search/song/1150854",
-     "last_rank": 30,
+     "last_rank": 35,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1869537742",
@@ -2070,11 +2013,78 @@
      }
     },
     {
-     "rank": 36,
+     "rank": 34,
+     "title": "点描の唄 (feat. 井上苑子)",
+     "artist": "Mrs. GREEN APPLE",
+     "song_url": "https://www.joysound.com/web/search/song/697675",
+     "last_rank": 37,
+     "is_new": false,
+     "genre": "Rock",
+     "apple": "jp/1408505419",
+     "art": "Music116/v4/34/27/08/3427087f-2d39-4847-9b19-052dd3589014/18UMGIM36633.rgb.jpg",
+     "spotify": "1sIIlVrnPhrvmTrHtzM7tV",
+     "bpm": 76,
+     "range": {
+      "low": 57,
+      "high": 69,
+      "m": {
+       "v": "high",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.52,
+      4.4,
+      4.44,
+      4.42,
+      4.12
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "大森元貴"
+      ],
+      "composer": [
+       "大森元貴"
+      ],
+      "year": "2018",
+      "released": "2018-08-01",
+      "label": "An EMI Records release; ℗ 2018 UNIVERSAL MUSIC LLC",
+      "album": "青と夏 - EP",
+      "isrc": "JPPO01903279",
+      "copyright": "An EMI Records release; ℗ 2018 UNIVERSAL MUSIC LLC",
+      "mb": "3366be5c-4433-40fc-84cb-d70fc97a7085",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 35,
      "title": "IRIS OUT",
      "artist": "米津玄師",
      "song_url": "https://www.joysound.com/web/search/song/1122881",
-     "last_rank": 28,
+     "last_rank": 36,
      "is_new": false,
      "kkbox": "X-rukn0L-uxSg85u8t",
      "genre": "J-Pop",
@@ -2148,22 +2158,22 @@
      }
     },
     {
-     "rank": 37,
-     "title": "点描の唄 (feat. 井上苑子)",
-     "artist": "Mrs. GREEN APPLE",
-     "song_url": "https://www.joysound.com/web/search/song/697675",
-     "last_rank": 36,
+     "rank": 36,
+     "title": "キセキ",
+     "artist": "GReeeeN",
+     "song_url": "https://www.joysound.com/web/search/song/117766",
+     "last_rank": 39,
      "is_new": false,
-     "genre": "Rock",
-     "apple": "jp/1408505419",
-     "art": "Music116/v4/34/27/08/3427087f-2d39-4847-9b19-052dd3589014/18UMGIM36633.rgb.jpg",
-     "spotify": "1sIIlVrnPhrvmTrHtzM7tV",
-     "bpm": 76,
+     "genre": "J-Pop",
+     "apple": "jp/1440780922",
+     "art": "Music124/v4/59/71/a5/5971a58d-9b81-1c64-195e-9e896c804d06/00044002897312.rgb.jpg",
+     "spotify": "2bzdhN6Y5AP1zRRf12QwJq",
+     "bpm": 90,
      "range": {
-      "low": 57,
-      "high": 69,
+      "low": 60,
+      "high": 70,
       "m": {
-       "v": "high",
+       "v": "vhigh",
        "key": 0,
        "oct": -12
       },
@@ -2173,43 +2183,83 @@
       "fit": "f"
      },
      "aes": [
-      4.52,
-      4.4,
-      4.44,
-      4.42,
-      4.12
+      4.2,
+      3.83,
+      4.03,
+      4.0,
+      3.91
      ],
      "tags": {
       "genre": [
-       "Ballad"
+       "Pop Rock",
+       "Alternative Rock"
       ],
       "mood": [
-       "relaxed",
-       "sad"
+       "happy",
+       "party"
       ],
       "instrument": [
-       "piano"
-      ],
-      "vocal": [
-       "female"
+       "electricguitar"
       ]
      },
      "info": {
-      "lyricist": [
-       "大森元貴"
-      ],
-      "composer": [
-       "大森元貴"
-      ],
-      "year": "2018",
-      "released": "2018-08-01",
-      "label": "An EMI Records release; ℗ 2018 UNIVERSAL MUSIC LLC",
-      "album": "青と夏 - EP",
-      "isrc": "JPPO01903279",
-      "copyright": "An EMI Records release; ℗ 2018 UNIVERSAL MUSIC LLC",
-      "mb": "3366be5c-4433-40fc-84cb-d70fc97a7085",
+      "year": "2008",
+      "released": "2008-05-28",
+      "label": "NAYUTAWAVE RECORDS",
+      "album": "キセキ - Single",
+      "copyright": "℗ 2008 NAYUTAWAVE RECORDS, a division of UNIVERSAL MUSIC LLC",
+      "mb": "6f8b21f1-aede-468e-9054-89b753461da8",
       "src": [
        "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 37,
+     "title": "あわてんぼうのサンタクロース",
+     "artist": "森みゆき/坂田おさむ",
+     "song_url": "https://www.joysound.com/web/search/song/56310",
+     "last_rank": 27,
+     "is_new": false,
+     "genre": "Children's Music",
+     "apple": "jp/734959496",
+     "art": "Music124/v4/7e/98/3d/7e983dc0-9aa4-c4f6-16f1-17711621fb44/10764700.jpg",
+     "bpm": 106,
+     "range": {
+      "low": 47,
+      "high": 74,
+      "m": {
+       "v": "vhigh"
+      },
+      "f": {
+       "v": "wide"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.05,
+      3.92,
+      3.67,
+      3.89,
+      3.8
+     ],
+     "tags": {
+      "genre": [
+       "Educational"
+      ],
+      "mood": [
+       "relaxed",
+       "happy"
+      ]
+     },
+     "info": {
+      "year": "2013",
+      "released": "2013-11-06",
+      "label": "日本クラウン株式会社",
+      "album": "クリスマス・ソング ベスト",
+      "copyright": "℗ 2013 日本クラウン株式会社",
+      "src": [
        "apple"
       ]
      }
@@ -2219,7 +2269,7 @@
      "title": "愛をこめて花束を",
      "artist": "Superfly",
      "song_url": "https://www.joysound.com/web/search/song/113523",
-     "last_rank": 40,
+     "last_rank": 38,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/279691859",
@@ -2284,68 +2334,10 @@
     },
     {
      "rank": 39,
-     "title": "キセキ",
-     "artist": "GReeeeN",
-     "song_url": "https://www.joysound.com/web/search/song/117766",
-     "last_rank": 39,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1440780922",
-     "art": "Music124/v4/59/71/a5/5971a58d-9b81-1c64-195e-9e896c804d06/00044002897312.rgb.jpg",
-     "spotify": "2bzdhN6Y5AP1zRRf12QwJq",
-     "bpm": 90,
-     "range": {
-      "low": 60,
-      "high": 70,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.2,
-      3.83,
-      4.03,
-      4.0,
-      3.91
-     ],
-     "tags": {
-      "genre": [
-       "Pop Rock",
-       "Alternative Rock"
-      ],
-      "mood": [
-       "happy",
-       "party"
-      ],
-      "instrument": [
-       "electricguitar"
-      ]
-     },
-     "info": {
-      "year": "2008",
-      "released": "2008-05-28",
-      "label": "NAYUTAWAVE RECORDS",
-      "album": "キセキ - Single",
-      "copyright": "℗ 2008 NAYUTAWAVE RECORDS, a division of UNIVERSAL MUSIC LLC",
-      "mb": "6f8b21f1-aede-468e-9054-89b753461da8",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 40,
      "title": "ブルーアンバー",
      "artist": "back number",
      "song_url": "https://www.joysound.com/web/search/song/1094439",
-     "last_rank": 44,
+     "last_rank": 40,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1808852932",
@@ -2401,139 +2393,11 @@
      }
     },
     {
-     "rank": 41,
-     "title": "366日",
-     "artist": "HY",
-     "song_url": "https://www.joysound.com/web/search/song/115215",
-     "last_rank": 37,
-     "is_new": false,
-     "genre": "Rock",
-     "apple": "jp/820248910",
-     "art": "Music115/v4/36/42/35/3642352a-1d6d-75ef-255b-d0ee6ed397c0/HY_SUPER_BEST.jpg",
-     "spotify": "22aZD7yaGYfhgCYazL4nbc",
-     "bpm": 88,
-     "range": {
-      "low": 63,
-      "high": 72,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.31,
-      4.11,
-      4.21,
-      4.06,
-      4.0
-     ],
-     "tags": {
-      "genre": [
-       "Ballad",
-       "Cumbia"
-      ],
-      "mood": [
-       "sad",
-       "relaxed"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "仲宗根泉"
-      ],
-      "composer": [
-       "仲宗根泉"
-      ],
-      "year": "2008",
-      "released": "2008-12-10",
-      "label": "TV ASAHI MUSIC CO.,LTD",
-      "album": "HY SUPER BEST",
-      "isrc": "JPF780800209",
-      "copyright": "℗ 2014 TV ASAHI MUSIC CO.,LTD.",
-      "mb": "ccd088bc-e856-4c14-8251-ea3b06ff19df",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 42,
-     "title": "カブトムシ",
-     "artist": "aiko",
-     "song_url": "https://www.joysound.com/web/search/song/21012",
-     "last_rank": 38,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1109986324",
-     "art": "Music123/v4/bb/b1/26/bbb12681-ba77-f107-2a16-c684f685b464/dj.jqehhfti.jpg",
-     "spotify": "2Os0vzke5CakbU3dkSHckx",
-     "bpm": 75,
-     "range": {
-      "low": 56,
-      "high": 72,
-      "m": {
-       "v": "vhigh",
-       "key": 1,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.19,
-      3.9,
-      4.05,
-      3.88,
-      3.91
-     ],
-     "tags": {
-      "genre": [
-       "Ballad"
-      ],
-      "mood": [
-       "relaxed"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "aiko"
-      ],
-      "composer": [
-       "aiko"
-      ],
-      "year": "1999",
-      "released": "1999-11-17",
-      "label": "Pony Canyon Inc",
-      "album": "まとめⅠ",
-      "isrc": "JPPC01100003",
-      "copyright": "℗ Pony Canyon Inc.",
-      "mb": "2a14ed28-5ddf-4ea9-b75d-094c9ae88bbc",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 43,
+     "rank": 40,
      "title": "チェリー",
      "artist": "スピッツ",
      "song_url": "https://www.joysound.com/web/search/song/9905",
-     "last_rank": 26,
+     "last_rank": 43,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1440747285",
@@ -2591,11 +2455,11 @@
      }
     },
     {
-     "rank": 44,
+     "rank": 41,
      "title": "恋",
      "artist": "back number",
      "song_url": "https://www.joysound.com/web/search/song/223630",
-     "last_rank": 65,
+     "last_rank": 44,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1451577770",
@@ -2658,19 +2522,20 @@
      }
     },
     {
-     "rank": 45,
-     "title": "恋人がサンタクロース",
-     "artist": "松任谷由実",
-     "song_url": "https://www.joysound.com/web/search/song/2743",
-     "last_rank": 92,
+     "rank": 42,
+     "title": "366日",
+     "artist": "HY",
+     "song_url": "https://www.joysound.com/web/search/song/115215",
+     "last_rank": 41,
      "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1436009955",
-     "art": "Music124/v4/f1/83/a6/f183a6e0-65ce-f409-a714-e7b536ead695/00602567988304.rgb.jpg",
-     "spotify": "7K1w8pMu2MeXgU3FPqwxbR",
+     "genre": "Rock",
+     "apple": "jp/820248910",
+     "art": "Music115/v4/36/42/35/3642352a-1d6d-75ef-255b-d0ee6ed397c0/HY_SUPER_BEST.jpg",
+     "spotify": "22aZD7yaGYfhgCYazL4nbc",
+     "bpm": 88,
      "range": {
-      "low": 59,
-      "high": 71,
+      "low": 63,
+      "high": 72,
       "m": {
        "v": "vhigh",
        "key": 0,
@@ -2682,32 +2547,222 @@
       "fit": "f"
      },
      "aes": [
-      4.22,
-      3.92,
-      4.02,
-      3.91,
-      3.94
+      4.31,
+      4.11,
+      4.21,
+      4.06,
+      4.0
      ],
+     "tags": {
+      "genre": [
+       "Ballad",
+       "Cumbia"
+      ],
+      "mood": [
+       "sad",
+       "relaxed"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
      "info": {
       "lyricist": [
-       "松任谷由実"
+       "仲宗根泉"
       ],
       "composer": [
-       "松任谷由実"
+       "仲宗根泉"
       ],
-      "arranger": [
-       "松任谷正隆"
+      "year": "2008",
+      "released": "2008-12-10",
+      "label": "TV ASAHI MUSIC CO.,LTD",
+      "album": "HY SUPER BEST",
+      "isrc": "JPF780800209",
+      "copyright": "℗ 2014 TV ASAHI MUSIC CO.,LTD.",
+      "mb": "ccd088bc-e856-4c14-8251-ea3b06ff19df",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 43,
+     "title": "結び",
+     "artist": "Ayumu Imazu",
+     "song_url": "https://www.joysound.com/web/search/song/1210520",
+     "last_rank": 53,
+     "is_new": false,
+     "kkbox": "GmSfujDj7q4F5_nGws",
+     "genre": "J-Pop",
+     "apple": "jp/6817260751",
+     "art": "Music221/v4/aa/54/c5/aa54c5c6-e8e0-a701-6329-2c3a6fa228c2/26UM1IM20018.rgb.jpg",
+     "spotify": "2j0mQg77Ivev2aIksyiiqc",
+     "bpm": 106,
+     "range": {
+      "low": 50,
+      "high": 71,
+      "m": {
+       "v": "vhigh",
+       "key": -5,
+       "oct": 0
+      },
+      "f": {
+       "v": "low"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.15,
+      4.05,
+      3.88,
+      3.97,
+      3.95
+     ],
+     "tags": {
+      "genre": [
+       "Contemporary R&B"
       ],
-      "producer": [
-       "松任谷正隆"
+      "mood": [
+       "danceable"
+      ]
+     },
+     "info": {
+      "year": "2026",
+      "released": "2026-10-02",
+      "label": "A Capitol Records release; ℗ 2026 UNIVERSAL MUSIC LLC",
+      "album": "結び - Single",
+      "isrc": "JPPO02604160",
+      "copyright": "A Capitol Records release; ℗ 2026 UNIVERSAL MUSIC LLC",
+      "mb": "6ee58551-d0a6-41b6-a414-cfad87ab21f7",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 44,
+     "title": "アゲハ蝶",
+     "artist": "ポルノグラフィティ",
+     "song_url": "https://www.joysound.com/web/search/song/11598",
+     "last_rank": 47,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1537232442",
+     "art": "Music114/v4/63/35/c4/6335c4f4-7f1a-905f-29cb-aa9bd6d4c96f/jacket_SECL00238B00Z_550.jpg",
+     "spotify": "3u924ZVORBYBPETTj6P12m",
+     "bpm": 116,
+     "range": {
+      "low": 57,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.26,
+      4.01,
+      4.12,
+      4.04,
+      4.08
+     ],
+     "tags": {
+      "genre": [
+       "Euro House",
+       "House"
       ],
-      "year": "1980",
-      "released": "1980-12-01",
-      "label": "An EMI Records release; ℗ 1980 UNIVERSAL MUSIC LLC",
-      "album": "SURF & SNOW",
-      "isrc": "JPTO08010150",
-      "copyright": "An EMI Records release; ℗ 1980 UNIVERSAL MUSIC LLC",
-      "mb": "ea85a0f0-e2d7-4032-b79b-e48bee8a6a2c",
+      "mood": [
+       "danceable",
+       "happy"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "新藤晴一"
+      ],
+      "composer": [
+       "本間昭光"
+      ],
+      "year": "2001",
+      "released": "2001-06-27",
+      "label": "Sony Music Entertainment (Japan) Inc",
+      "album": "PORNO GRAFFITTI BEST BLUE'S",
+      "isrc": "JPSR00102661",
+      "copyright": "℗ 2004 Sony Music Entertainment (Japan) Inc.",
+      "mb": "6a30ccf9-5da1-4687-8202-fa675bd44e52",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 45,
+     "title": "カブトムシ",
+     "artist": "aiko",
+     "song_url": "https://www.joysound.com/web/search/song/21012",
+     "last_rank": 42,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1109986324",
+     "art": "Music123/v4/bb/b1/26/bbb12681-ba77-f107-2a16-c684f685b464/dj.jqehhfti.jpg",
+     "spotify": "2Os0vzke5CakbU3dkSHckx",
+     "bpm": 75,
+     "range": {
+      "low": 56,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 1,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.19,
+      3.9,
+      4.05,
+      3.88,
+      3.91
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "aiko"
+      ],
+      "composer": [
+       "aiko"
+      ],
+      "year": "1999",
+      "released": "1999-11-17",
+      "label": "Pony Canyon Inc",
+      "album": "まとめⅠ",
+      "isrc": "JPPC01100003",
+      "copyright": "℗ Pony Canyon Inc.",
+      "mb": "2a14ed28-5ddf-4ea9-b75d-094c9ae88bbc",
       "src": [
        "mb",
        "apple"
@@ -2716,10 +2771,54 @@
     },
     {
      "rank": 46,
+     "title": "愛のかたまり",
+     "artist": "KinKi Kids",
+     "song_url": "https://www.joysound.com/web/search/song/21558",
+     "last_rank": 52,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1810382629",
+     "art": "Music211/v4/19/4e/25/194e2593-b153-3547-5ac5-e78333b9f88c/4517331094562.jpg",
+     "spotify": "7zoAO4QNkXK8GPlURHn4iz",
+     "bpm": 100,
+     "aes": [
+      3.7,
+      3.48,
+      3.37,
+      3.36,
+      3.04
+     ],
+     "tags": {
+      "instrument": [
+       "piano"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "堂本剛"
+      ],
+      "composer": [
+       "堂本光一"
+      ],
+      "year": "2001",
+      "released": "2001-11-14",
+      "label": "ELOV-Label",
+      "album": "39",
+      "isrc": "JPJE00100420",
+      "copyright": "℗ 2007 ELOV-Label, a division of Storm Labels Inc.",
+      "mb": "d1dc2317-9000-4721-9b4f-b4b6255e132b",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 47,
      "title": "ハナミズキ",
      "artist": "一青窈",
      "song_url": "https://www.joysound.com/web/search/song/27215",
-     "last_rank": 35,
+     "last_rank": 46,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1444445589",
@@ -2784,71 +2883,6 @@
       "isrc": "JPPO01505930",
       "copyright": "℗ 2015 EMI Records, a division of UNIVERSAL MUSIC LLC.",
       "mb": "41b4f837-67c3-4dc2-906b-62cec8535ea3",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 47,
-     "title": "アゲハ蝶",
-     "artist": "ポルノグラフィティ",
-     "song_url": "https://www.joysound.com/web/search/song/11598",
-     "last_rank": 50,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1537232442",
-     "art": "Music114/v4/63/35/c4/6335c4f4-7f1a-905f-29cb-aa9bd6d4c96f/jacket_SECL00238B00Z_550.jpg",
-     "spotify": "3u924ZVORBYBPETTj6P12m",
-     "bpm": 116,
-     "range": {
-      "low": 57,
-      "high": 72,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.26,
-      4.01,
-      4.12,
-      4.04,
-      4.08
-     ],
-     "tags": {
-      "genre": [
-       "Euro House",
-       "House"
-      ],
-      "mood": [
-       "danceable",
-       "happy"
-      ],
-      "instrument": [
-       "synthesizer"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "新藤晴一"
-      ],
-      "composer": [
-       "本間昭光"
-      ],
-      "year": "2001",
-      "released": "2001-06-27",
-      "label": "Sony Music Entertainment (Japan) Inc",
-      "album": "PORNO GRAFFITTI BEST BLUE'S",
-      "isrc": "JPSR00102661",
-      "copyright": "℗ 2004 Sony Music Entertainment (Japan) Inc.",
-      "mb": "6a30ccf9-5da1-4687-8202-fa675bd44e52",
       "src": [
        "mb",
        "apple"
@@ -2921,148 +2955,18 @@
     },
     {
      "rank": 49,
-     "title": "ただ君に晴れ",
-     "artist": "ヨルシカ",
-     "song_url": "https://www.joysound.com/web/search/song/685161",
-     "last_rank": 62,
-     "is_new": false,
-     "genre": "Rock",
-     "apple": "jp/1648876333",
-     "art": "Music122/v4/e3/e5/7a/e3e57a00-ed2d-69d6-bf00-347d7c37f3bd/PA00074572_0_90261_jacket.jpg",
-     "spotify": "3wJHCry960drNlAUGrJLmz",
-     "bpm": 140,
-     "range": {
-      "low": 64,
-      "high": 74,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": 1,
-       "oct": -12
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.48,
-      4.29,
-      4.31,
-      4.22,
-      4.12
-     ],
-     "tags": {
-      "genre": [
-       "Pop Rock",
-       "Ballad"
-      ],
-      "mood": [
-       "party",
-       "energetic"
-      ],
-      "instrument": [
-       "drums",
-       "synthesizer",
-       "electricguitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "n-buna"
-      ],
-      "composer": [
-       "n-buna"
-      ],
-      "year": "2018",
-      "released": "2018-05-09",
-      "label": "U&R records",
-      "album": "負け犬にアンコールはいらない",
-      "copyright": "℗ 2018 U&R records",
-      "mb": "ec0c5278-0ee1-4ad6-80a1-c0204ba0b4d6",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
+     "title": "きよしこのよる",
+     "artist": "クリスマスソング",
+     "song_url": "https://www.joysound.com/web/search/song/104",
+     "last_rank": 30,
+     "is_new": false
     },
     {
      "rank": 50,
-     "title": "糸",
-     "artist": "中島みゆき",
-     "song_url": "https://www.joysound.com/web/search/song/7141",
-     "last_rank": 33,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1654000188",
-     "art": "Music122/v4/ad/d7/78/add7785f-da7a-26c9-2157-1c6057bca0bb/YCCI10481P000000.jpg",
-     "spotify": "06m8KKTa6rAYJ5I6l2gZgS",
-     "bpm": 72,
-     "range": {
-      "low": 53,
-      "high": 70,
-      "m": {
-       "v": "vhigh",
-       "key": -4,
-       "oct": 0
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.09,
-      4.02,
-      4.01,
-      3.84,
-      3.68
-     ],
-     "tags": {
-      "genre": [
-       "City Pop"
-      ],
-      "mood": [
-       "sad",
-       "relaxed"
-      ],
-      "instrument": [
-       "piano"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "中島みゆき"
-      ],
-      "composer": [
-       "中島みゆき"
-      ],
-      "arranger": [
-       "瀬尾一三"
-      ],
-      "year": "1992",
-      "released": "1992-10-07",
-      "label": "Yamaha Music Entertainment Holdings Inc",
-      "album": "命の別名 - Single",
-      "isrc": "JPPC09223720",
-      "copyright": "℗ 2002 Yamaha Music Entertainment Holdings Inc.",
-      "mb": "687a38df-d88d-4693-b1de-54509eb548e3",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 51,
      "title": "シンデレラボーイ",
      "artist": "Saucy Dog",
      "song_url": "https://www.joysound.com/web/search/song/891126",
-     "last_rank": 58,
+     "last_rank": 51,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1839433876",
@@ -3115,245 +3019,11 @@
      }
     },
     {
-     "rank": 52,
-     "title": "愛のかたまり",
-     "artist": "KinKi Kids",
-     "song_url": "https://www.joysound.com/web/search/song/21558",
-     "last_rank": 32,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1810382629",
-     "art": "Music211/v4/19/4e/25/194e2593-b153-3547-5ac5-e78333b9f88c/4517331094562.jpg",
-     "spotify": "7zoAO4QNkXK8GPlURHn4iz",
-     "bpm": 100,
-     "aes": [
-      3.7,
-      3.48,
-      3.37,
-      3.36,
-      3.04
-     ],
-     "tags": {
-      "instrument": [
-       "piano"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "堂本剛"
-      ],
-      "composer": [
-       "堂本光一"
-      ],
-      "year": "2001",
-      "released": "2001-11-14",
-      "label": "ELOV-Label",
-      "album": "39",
-      "isrc": "JPJE00100420",
-      "copyright": "℗ 2007 ELOV-Label, a division of Storm Labels Inc.",
-      "mb": "d1dc2317-9000-4721-9b4f-b4b6255e132b",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 53,
-     "title": "結び",
-     "artist": "Ayumu Imazu",
-     "song_url": "https://www.joysound.com/web/search/song/1210520",
-     "last_rank": 65,
-     "is_new": false,
-     "kkbox": "GmSfujDj7q4F5_nGws",
-     "genre": "J-Pop",
-     "apple": "jp/6817260751",
-     "art": "Music221/v4/aa/54/c5/aa54c5c6-e8e0-a701-6329-2c3a6fa228c2/26UM1IM20018.rgb.jpg",
-     "spotify": "2j0mQg77Ivev2aIksyiiqc",
-     "bpm": 106,
-     "range": {
-      "low": 50,
-      "high": 71,
-      "m": {
-       "v": "vhigh",
-       "key": -5,
-       "oct": 0
-      },
-      "f": {
-       "v": "low"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.15,
-      4.05,
-      3.88,
-      3.97,
-      3.95
-     ],
-     "tags": {
-      "genre": [
-       "Contemporary R&B"
-      ],
-      "mood": [
-       "danceable"
-      ]
-     },
-     "info": {
-      "year": "2026",
-      "released": "2026-10-02",
-      "label": "A Capitol Records release; ℗ 2026 UNIVERSAL MUSIC LLC",
-      "album": "結び - Single",
-      "isrc": "JPPO02604160",
-      "copyright": "A Capitol Records release; ℗ 2026 UNIVERSAL MUSIC LLC",
-      "mb": "6ee58551-d0a6-41b6-a414-cfad87ab21f7",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 54,
-     "title": "サンタが町にやってくる",
-     "artist": "クリスマスソング",
-     "song_url": "https://www.joysound.com/web/search/song/384",
-     "last_rank": null,
-     "is_new": true
-    },
-    {
-     "rank": 55,
-     "title": "アイノカタチ feat. HIDE (GReeeeN)",
-     "artist": "MISIA",
-     "song_url": "https://www.joysound.com/web/search/song/701876",
-     "last_rank": 45,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1538122206",
-     "art": "Music124/v4/b8/0d/73/b80d73a6-3519-9990-837b-d3f009fa55df/jacket_BVXX01113B00Z_550.jpg",
-     "spotify": "5gVYWnovOcEuIyNxkj2czF",
-     "bpm": 89,
-     "range": {
-      "low": 58,
-      "high": 71,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.48,
-      4.3,
-      4.39,
-      4.15,
-      4.13
-     ],
-     "tags": {
-      "genre": [
-       "Ballad"
-      ],
-      "mood": [
-       "relaxed",
-       "sad"
-      ],
-      "instrument": [
-       "piano"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "GRe4N BOYZ"
-      ],
-      "composer": [
-       "GRe4N BOYZ"
-      ],
-      "year": "2018",
-      "released": "2018-08-22",
-      "label": "Sony Music Entertainment (Japan) Inc",
-      "album": "アイノカタチ (feat. HIDE) - EP",
-      "isrc": "JPU901903598",
-      "copyright": "℗ 2018 Sony Music Entertainment (Japan) Inc.",
-      "mb": "5091201e-b72d-4dbe-99df-7eb5c9361161",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 56,
-     "title": "Story",
-     "artist": "AI",
-     "song_url": "https://www.joysound.com/web/search/song/18487",
-     "last_rank": 49,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1444118054",
-     "art": "Music221/v4/a6/e0/7e/a6e07e13-7bb3-2cc7-0f36-45ca28138d8e/06UMGIM42910.rgb.jpg",
-     "spotify": "0V2axJ946WH1vt9t5SGMLV",
-     "bpm": 126,
-     "range": {
-      "low": 54,
-      "high": 69,
-      "m": {
-       "v": "high",
-       "key": -3,
-       "oct": 0
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.5,
-      4.22,
-      4.38,
-      4.2,
-      4.09
-     ],
-     "tags": {
-      "genre": [
-       "Ballad"
-      ],
-      "mood": [
-       "relaxed",
-       "love"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "AI"
-      ],
-      "composer": [
-       "2 SOUL"
-      ],
-      "year": "2005",
-      "released": "2005-05-18",
-      "label": "UNIVERSAL SIGMA",
-      "album": "MIC-AーHOLIC A.I.",
-      "copyright": "℗ 2005 UNIVERSAL SIGMA, a division of UNIVERSAL MUSIC LLC",
-      "mb": "a5ff5d40-5898-4061-9733-4b39cfe9a624",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 57,
+     "rank": 51,
      "title": "ライラック",
      "artist": "Mrs. GREEN APPLE",
      "song_url": "https://www.joysound.com/web/search/song/1027580",
-     "last_rank": 55,
+     "last_rank": 57,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1739088799",
@@ -3422,66 +3092,69 @@
      }
     },
     {
-     "rank": 58,
-     "title": "3月9日",
-     "artist": "レミオロメン",
-     "song_url": "https://www.joysound.com/web/search/song/27341",
-     "last_rank": 70,
+     "rank": 52,
+     "title": "糸",
+     "artist": "中島みゆき",
+     "song_url": "https://www.joysound.com/web/search/song/7141",
+     "last_rank": 50,
      "is_new": false,
      "genre": "J-Pop",
-     "apple": "jp/1857509406",
-     "art": "Music221/v4/24/b9/88/24b9889f-70b9-d935-91da-3ab1ec876920/VEATP-44540.jpg",
-     "spotify": "2En3VzhIqIJ1NFInFnaaJM",
-     "bpm": 77,
+     "apple": "jp/1654000188",
+     "art": "Music122/v4/ad/d7/78/add7785f-da7a-26c9-2157-1c6057bca0bb/YCCI10481P000000.jpg",
+     "spotify": "06m8KKTa6rAYJ5I6l2gZgS",
+     "bpm": 72,
      "range": {
-      "low": 48,
-      "high": 67,
+      "low": 53,
+      "high": 70,
       "m": {
-       "v": "high",
-       "key": -1,
+       "v": "vhigh",
+       "key": -4,
        "oct": 0
       },
       "f": {
-       "v": "low",
-       "key": 5,
-       "oct": 0
+       "v": "ok"
       },
-      "fit": "m"
+      "fit": "f"
      },
      "aes": [
-      4.17,
-      3.98,
-      4.07,
-      3.85,
-      3.76
+      4.09,
+      4.02,
+      4.01,
+      3.84,
+      3.68
      ],
      "tags": {
       "genre": [
-       "Indie Rock",
-       "Alternative Rock"
+       "City Pop"
+      ],
+      "mood": [
+       "sad",
+       "relaxed"
       ],
       "instrument": [
-       "electricguitar"
+       "piano"
+      ],
+      "vocal": [
+       "female"
       ]
      },
      "info": {
       "lyricist": [
-       "藤巻亮太"
+       "中島みゆき"
       ],
       "composer": [
-       "藤巻亮太"
+       "中島みゆき"
       ],
       "arranger": [
-       "小林武史",
-       "レミオロメン"
+       "瀬尾一三"
       ],
-      "year": "2004",
-      "released": "2004-03-09",
-      "label": "OORONG-SHA",
-      "album": "3月9日 - Single",
-      "isrc": "JPVI00401750",
-      "copyright": "℗ OORONG-SHA",
-      "mb": "7a9f9b6a-ac2c-477f-9e22-446369546654",
+      "year": "1992",
+      "released": "1992-10-07",
+      "label": "Yamaha Music Entertainment Holdings Inc",
+      "album": "命の別名 - Single",
+      "isrc": "JPPC09223720",
+      "copyright": "℗ 2002 Yamaha Music Entertainment Holdings Inc.",
+      "mb": "687a38df-d88d-4693-b1de-54509eb548e3",
       "src": [
        "mb",
        "apple"
@@ -3489,11 +3162,203 @@
      }
     },
     {
-     "rank": 59,
+     "rank": 53,
+     "title": "恋人がサンタクロース",
+     "artist": "松任谷由実",
+     "song_url": "https://www.joysound.com/web/search/song/2743",
+     "last_rank": 45,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1436009955",
+     "art": "Music124/v4/f1/83/a6/f183a6e0-65ce-f409-a714-e7b536ead695/00602567988304.rgb.jpg",
+     "spotify": "7K1w8pMu2MeXgU3FPqwxbR",
+     "range": {
+      "low": 59,
+      "high": 71,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.22,
+      3.92,
+      4.02,
+      3.91,
+      3.94
+     ],
+     "info": {
+      "lyricist": [
+       "松任谷由実"
+      ],
+      "composer": [
+       "松任谷由実"
+      ],
+      "arranger": [
+       "松任谷正隆"
+      ],
+      "producer": [
+       "松任谷正隆"
+      ],
+      "year": "1980",
+      "released": "1980-12-01",
+      "label": "An EMI Records release; ℗ 1980 UNIVERSAL MUSIC LLC",
+      "album": "SURF & SNOW",
+      "isrc": "JPTO08010150",
+      "copyright": "An EMI Records release; ℗ 1980 UNIVERSAL MUSIC LLC",
+      "mb": "ea85a0f0-e2d7-4032-b79b-e48bee8a6a2c",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 54,
+     "title": "ただ君に晴れ",
+     "artist": "ヨルシカ",
+     "song_url": "https://www.joysound.com/web/search/song/685161",
+     "last_rank": 49,
+     "is_new": false,
+     "genre": "Rock",
+     "apple": "jp/1648876333",
+     "art": "Music122/v4/e3/e5/7a/e3e57a00-ed2d-69d6-bf00-347d7c37f3bd/PA00074572_0_90261_jacket.jpg",
+     "spotify": "3wJHCry960drNlAUGrJLmz",
+     "bpm": 140,
+     "range": {
+      "low": 64,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": 1,
+       "oct": -12
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.48,
+      4.29,
+      4.31,
+      4.22,
+      4.12
+     ],
+     "tags": {
+      "genre": [
+       "Pop Rock",
+       "Ballad"
+      ],
+      "mood": [
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "synthesizer",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "n-buna"
+      ],
+      "composer": [
+       "n-buna"
+      ],
+      "year": "2018",
+      "released": "2018-05-09",
+      "label": "U&R records",
+      "album": "負け犬にアンコールはいらない",
+      "copyright": "℗ 2018 U&R records",
+      "mb": "ec0c5278-0ee1-4ad6-80a1-c0204ba0b4d6",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 55,
+     "title": "アイノカタチ feat. HIDE (GReeeeN)",
+     "artist": "MISIA",
+     "song_url": "https://www.joysound.com/web/search/song/701876",
+     "last_rank": 55,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1538122206",
+     "art": "Music124/v4/b8/0d/73/b80d73a6-3519-9990-837b-d3f009fa55df/jacket_BVXX01113B00Z_550.jpg",
+     "spotify": "5gVYWnovOcEuIyNxkj2czF",
+     "bpm": 89,
+     "range": {
+      "low": 58,
+      "high": 71,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.48,
+      4.3,
+      4.39,
+      4.15,
+      4.13
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "instrument": [
+       "piano"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "GRe4N BOYZ"
+      ],
+      "composer": [
+       "GRe4N BOYZ"
+      ],
+      "year": "2018",
+      "released": "2018-08-22",
+      "label": "Sony Music Entertainment (Japan) Inc",
+      "album": "アイノカタチ (feat. HIDE) - EP",
+      "isrc": "JPU901903598",
+      "copyright": "℗ 2018 Sony Music Entertainment (Japan) Inc.",
+      "mb": "5091201e-b72d-4dbe-99df-7eb5c9361161",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 56,
      "title": "Lemon",
      "artist": "米津玄師",
      "song_url": "https://www.joysound.com/web/search/song/669975",
-     "last_rank": 56,
+     "last_rank": 59,
      "is_new": false,
      "kkbox": "Gl0SSwbJylVNHBg1G9",
      "genre": "J-Pop",
@@ -3567,62 +3432,59 @@
      }
     },
     {
-     "rank": 60,
-     "title": "Pretender",
-     "artist": "Official髭男dism",
-     "song_url": "https://www.joysound.com/web/search/song/746956",
-     "last_rank": 60,
+     "rank": 57,
+     "title": "Story",
+     "artist": "AI",
+     "song_url": "https://www.joysound.com/web/search/song/18487",
+     "last_rank": 56,
      "is_new": false,
      "genre": "J-Pop",
-     "apple": "jp/1479397873",
-     "art": "Music113/v4/9c/7d/88/9c7d883d-4477-bf68-f56f-a726030a63a2/PCCA_04822.jpg",
-     "spotify": "58dxGXavrcagRqA58fNB0Z",
-     "bpm": 96,
+     "apple": "jp/1444118054",
+     "art": "Music221/v4/a6/e0/7e/a6e07e13-7bb3-2cc7-0f36-45ca28138d8e/06UMGIM42910.rgb.jpg",
+     "spotify": "0V2axJ946WH1vt9t5SGMLV",
+     "bpm": 126,
      "range": {
-      "low": 53,
-      "high": 60,
+      "low": 54,
+      "high": 69,
       "m": {
-       "v": "ok"
+       "v": "high",
+       "key": -3,
+       "oct": 0
       },
       "f": {
        "v": "ok"
       },
-      "fit": "both"
+      "fit": "f"
      },
      "aes": [
-      4.17,
-      3.88,
-      3.9,
-      3.72,
-      3.81
+      4.5,
+      4.22,
+      4.38,
+      4.2,
+      4.09
      ],
      "tags": {
       "genre": [
-       "Alternative Rock",
-       "Indie Rock"
+       "Ballad"
       ],
-      "instrument": [
-       "synthesizer",
-       "electricguitar"
+      "mood": [
+       "relaxed",
+       "love"
       ]
      },
      "info": {
       "lyricist": [
-       "藤原聡"
+       "AI"
       ],
       "composer": [
-       "藤原聡"
+       "2 SOUL"
       ],
-      "arranger": [
-       "Official髭男dism"
-      ],
-      "year": "2019",
-      "released": "2019-05-15",
-      "label": "PONYCANYON",
-      "album": "Traveler",
-      "isrc": "JPPC01900265",
-      "copyright": "℗ 2019 PONYCANYON",
-      "mb": "665f6806-11bd-41c7-b2fc-daf4c153f906",
+      "year": "2005",
+      "released": "2005-05-18",
+      "label": "UNIVERSAL SIGMA",
+      "album": "MIC-AーHOLIC A.I.",
+      "copyright": "℗ 2005 UNIVERSAL SIGMA, a division of UNIVERSAL MUSIC LLC",
+      "mb": "a5ff5d40-5898-4061-9733-4b39cfe9a624",
       "src": [
        "mb",
        "apple"
@@ -3630,11 +3492,11 @@
      }
     },
     {
-     "rank": 61,
+     "rank": 58,
      "title": "シングルベッド",
      "artist": "シャ乱Q",
      "song_url": "https://www.joysound.com/web/search/song/12438",
-     "last_rank": 40,
+     "last_rank": 61,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1536896544",
@@ -3697,62 +3559,66 @@
      }
     },
     {
-     "rank": 62,
-     "title": "チャンカパーナ",
-     "artist": "NEWS",
-     "song_url": "https://www.joysound.com/web/search/song/231795",
-     "last_rank": 64,
+     "rank": 59,
+     "title": "3月9日",
+     "artist": "レミオロメン",
+     "song_url": "https://www.joysound.com/web/search/song/27341",
+     "last_rank": 58,
      "is_new": false,
      "genre": "J-Pop",
-     "apple": "jp/1769381056",
-     "art": "Music221/v4/7c/54/bc/7c54bc9f-634c-137b-5a0b-c2c1292f6a26/4517331089100.jpg",
-     "spotify": "7Eh12O6cdN02uLHGDqQGMC",
-     "bpm": 130,
+     "apple": "jp/1857509406",
+     "art": "Music221/v4/24/b9/88/24b9889f-70b9-d935-91da-3ab1ec876920/VEATP-44540.jpg",
+     "spotify": "2En3VzhIqIJ1NFInFnaaJM",
+     "bpm": 77,
      "range": {
-      "low": 52,
-      "high": 64,
+      "low": 48,
+      "high": 67,
       "m": {
-       "v": "ok"
+       "v": "high",
+       "key": -1,
+       "oct": 0
       },
       "f": {
        "v": "low",
-       "key": 1,
+       "key": 5,
        "oct": 0
       },
       "fit": "m"
      },
      "aes": [
-      4.14,
-      3.78,
-      3.82,
+      4.17,
       3.98,
-      3.92
+      4.07,
+      3.85,
+      3.76
      ],
      "tags": {
-      "mood": [
-       "danceable",
-       "party",
-       "energetic"
+      "genre": [
+       "Indie Rock",
+       "Alternative Rock"
       ],
       "instrument": [
-       "synthesizer",
        "electricguitar"
       ]
      },
      "info": {
       "lyricist": [
-       "Hacchin' Maya"
+       "藤巻亮太"
       ],
       "composer": [
-       "her0ism"
+       "藤巻亮太"
       ],
-      "year": "2012",
-      "released": "2012-07-18",
-      "label": "(2,5,9,12),2013(1,3-4,6-8,10-11,13-17) ELOV-Label",
-      "album": "NEWS",
-      "isrc": "JPJE01200520",
-      "copyright": "℗ 2012(2,5,9,12),2013(1,3-4,6-8,10-11,13-17) ELOV-Label, a division of Storm Labels Inc.",
-      "mb": "46abee96-bfaf-4031-89d1-c2e8b461cbd3",
+      "arranger": [
+       "小林武史",
+       "レミオロメン"
+      ],
+      "year": "2004",
+      "released": "2004-03-09",
+      "label": "OORONG-SHA",
+      "album": "3月9日 - Single",
+      "isrc": "JPVI00401750",
+      "copyright": "℗ OORONG-SHA",
+      "mb": "7a9f9b6a-ac2c-477f-9e22-446369546654",
       "src": [
        "mb",
        "apple"
@@ -3760,73 +3626,11 @@
      }
     },
     {
-     "rank": 63,
-     "title": "晩餐歌",
-     "artist": "tuki.",
-     "song_url": "https://www.joysound.com/web/search/song/993540",
-     "last_rank": 75,
-     "is_new": false,
-     "kkbox": "9XBRIdzi3wYrDq5D6G",
-     "genre": "J-Pop",
-     "apple": "tw/1781833058",
-     "art": "Music221/v4/f3/c0/47/f3c04781-71d4-1a2c-5a50-81e68bddcc5d/4582649401234.jpg",
-     "spotify": "2cxcqKwQtfKq7giphxjzOu",
-     "bpm": 103,
-     "range": {
-      "low": 56,
-      "high": 75,
-      "m": {
-       "v": "vhigh",
-       "key": 1,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -3,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.47,
-      4.36,
-      4.32,
-      4.21,
-      4.28
-     ],
-     "tags": {
-      "genre": [
-       "Ballad"
-      ],
-      "mood": [
-       "danceable"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "tuki."
-      ],
-      "composer": [
-       "tuki."
-      ],
-      "year": "2023",
-      "released": "2023-09-29",
-      "label": "月面着陸計画",
-      "album": "15",
-      "copyright": "℗ 2025 月面着陸計画",
-      "mb": "ae4a8dee-86c0-411e-b78b-e1e54f222c01",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 64,
+     "rank": 60,
      "title": "裸の心",
      "artist": "あいみょん",
      "song_url": "https://www.joysound.com/web/search/song/832478",
-     "last_rank": 76,
+     "last_rank": 64,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1508133095",
@@ -3888,795 +3692,12 @@
      }
     },
     {
-     "rank": 65,
-     "title": "大阪LOVER",
-     "artist": "DREAMS COME TRUE",
-     "song_url": "https://www.joysound.com/web/search/song/99587",
-     "last_rank": 52,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1444614244",
-     "art": "Music118/v4/0f/6b/5d/0f6b5dda-7da6-e1e1-2a8e-0642e730bbec/00044002557957.rgb.jpg",
-     "spotify": "2WpgKrUoWaZHQLTgT6aZBF",
-     "bpm": 130,
-     "range": {
-      "low": 62,
-      "high": 71,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      3.83,
-      3.59,
-      3.65,
-      3.67,
-      3.66
-     ],
-     "tags": {
-      "genre": [
-       "Synth-pop",
-       "House"
-      ],
-      "mood": [
-       "danceable",
-       "party",
-       "energetic"
-      ],
-      "instrument": [
-       "synthesizer"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "吉田美和"
-      ],
-      "composer": [
-       "吉田美和"
-      ],
-      "year": "2007",
-      "released": "2007-03-07",
-      "label": "Dct Records, Inc. Nayutawave Records",
-      "album": "大阪LOVER - Single",
-      "isrc": "JPPO00701060",
-      "copyright": "℗ 2007 Dct Records, Inc. Nayutawave Records",
-      "mb": "d169a95b-8e1f-4ba5-ad06-0a9b99283262",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 66,
-     "title": "ハッピーエンド",
-     "artist": "back number",
-     "song_url": "https://www.joysound.com/web/search/song/595366",
-     "last_rank": 79,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1451577754",
-     "art": "Music124/v4/f6/4c/e7/f64ce745-cb2a-c64c-2a18-6089665897ac/00602577303777.rgb.jpg",
-     "spotify": "0ssEfLe9aqPhMmLXKqBw6J",
-     "bpm": 87,
-     "range": {
-      "low": 53,
-      "high": 69,
-      "m": {
-       "v": "high",
-       "key": -3,
-       "oct": 0
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.17,
-      4.07,
-      4.11,
-      3.98,
-      4.16
-     ],
-     "tags": {
-      "genre": [
-       "Alternative Rock",
-       "Brit Pop"
-      ],
-      "mood": [
-       "love"
-      ],
-      "instrument": [
-       "electricguitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "清水依与吏"
-      ],
-      "composer": [
-       "清水依与吏"
-      ],
-      "year": "2016",
-      "released": "2016-11-16",
-      "label": "UNIVERSAL SIGMA",
-      "album": "アンコール",
-      "isrc": "JPPO01621209",
-      "copyright": "℗ 2016 UNIVERSAL SIGMA, a division of UNIVERSAL MUSIC LLC",
-      "mb": "2b324692-f203-4853-ab5a-3c369bd1eaec",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 67,
-     "title": "First Love",
-     "artist": "宇多田ヒカル",
-     "song_url": "https://www.joysound.com/web/search/song/19722",
-     "last_rank": 63,
-     "is_new": false,
-     "kkbox": "GpWk-Cju-IKc1FRrhp",
-     "genre": "J-Pop",
-     "apple": "jp/1445055008",
-     "art": "Music128/v4/d1/a6/81/d1a681b9-aa68-6148-5a50-69fd4c95cc37/00602567241966.rgb.jpg",
-     "spotify": "39HrUxcvKF3jtLz7fUDWXc",
-     "bpm": 90,
-     "range": {
-      "low": 55,
-      "high": 74,
-      "m": {
-       "v": "vhigh",
-       "key": 2,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -2,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.41,
-      4.38,
-      4.42,
-      4.34,
-      4.26
-     ],
-     "tags": {
-      "genre": [
-       "Ballad"
-      ],
-      "mood": [
-       "relaxed"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "宇多田ヒカル"
-      ],
-      "composer": [
-       "宇多田ヒカル"
-      ],
-      "year": "1999",
-      "released": "1999-01-01",
-      "label": "A Virgin Music release; ℗ 1999 UNIVERSAL MUSIC LLC",
-      "album": "First Love - EP",
-      "isrc": "JPTO00970120",
-      "copyright": "A Virgin Music release; ℗ 1999 UNIVERSAL MUSIC LLC",
-      "mb": "125fd884-c14b-49d0-b5e0-bab480b859dc",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 68,
-     "title": "津軽海峡・冬景色",
-     "artist": "石川さゆり",
-     "song_url": "https://www.joysound.com/web/search/song/929",
-     "last_rank": 53,
-     "is_new": false,
-     "kkbox": "4pIFIDDBiO7N6MHadn",
-     "genre": "Enka",
-     "apple": "jp/1838960470",
-     "art": "Music211/v4/fc/f9/5a/fcf95aee-2619-52fc-66a1-89682dec2008/cover.jpg",
-     "spotify": "4JKCSjtRkJ2TxwJ8jZUQzH",
-     "bpm": 101,
-     "range": {
-      "low": 62,
-      "high": 78,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "vhigh",
-       "key": 3,
-       "oct": -12
-      },
-      "fit": "f"
-     },
-     "aes": [
-      3.29,
-      3.16,
-      3.17,
-      3.13,
-      2.94
-     ],
-     "tags": {
-      "genre": [
-       "City Pop"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "阿久悠"
-      ],
-      "composer": [
-       "三木たかし"
-      ],
-      "year": "1977",
-      "released": "1977-01-01",
-      "label": "TEICHIKU ENTERTAINMENT,INC",
-      "album": "石川さゆり45周年盤, Vol. I",
-      "copyright": "℗ 2017 TEICHIKU ENTERTAINMENT,INC.",
-      "mb": "59b04427-9cff-4f24-a08d-1191685b7e75",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 69,
-     "title": "島人ぬ宝",
-     "artist": "BEGIN",
-     "song_url": "https://www.joysound.com/web/search/song/26392",
-     "last_rank": 46,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1838717027",
-     "art": "Music211/v4/7e/6d/3d/7e6d3d47-7259-8a9a-af6d-23ec89fe81f3/cover.jpg",
-     "spotify": "5WgCHXvD4eJbDuIKDLMLFm",
-     "bpm": 74,
-     "range": {
-      "low": 51,
-      "high": 65,
-      "m": {
-       "v": "ok"
-      },
-      "f": {
-       "v": "low",
-       "key": 2,
-       "oct": 0
-      },
-      "fit": "m"
-     },
-     "aes": [
-      4.09,
-      3.95,
-      3.85,
-      3.76,
-      3.61
-     ],
-     "tags": {
-      "genre": [
-       "Ballad"
-      ],
-      "mood": [
-       "relaxed",
-       "sad",
-       "love"
-      ],
-      "instrument": [
-       "acousticguitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "BEGIN"
-      ],
-      "composer": [
-       "BEGIN"
-      ],
-      "arranger": [
-       "BEGIN"
-      ],
-      "year": "2002",
-      "released": "2002-05-22",
-      "label": "TEICHIKU ENTERTAINMENT,INC",
-      "album": "ビギンの島唄 ～オモトタケオ2",
-      "isrc": "JPTE00202110",
-      "copyright": "℗ 2002 TEICHIKU ENTERTAINMENT,INC.",
-      "mb": "c4fba38c-6f29-4bbc-9c00-be2192825d47",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 70,
-     "title": "花束",
-     "artist": "back number",
-     "song_url": "https://www.joysound.com/web/search/song/167177",
-     "last_rank": 77,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1451577753",
-     "art": "Music124/v4/f6/4c/e7/f64ce745-cb2a-c64c-2a18-6089665897ac/00602577303777.rgb.jpg",
-     "spotify": "3QIAwtEEDOrv0g5NKCGrXZ",
-     "bpm": 80,
-     "range": {
-      "low": 54,
-      "high": 69,
-      "m": {
-       "v": "high",
-       "key": -3,
-       "oct": 0
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.33,
-      4.04,
-      4.17,
-      4.1,
-      4.01
-     ],
-     "tags": {
-      "genre": [
-       "Alternative Rock",
-       "Brit Pop"
-      ],
-      "mood": [
-       "happy"
-      ],
-      "instrument": [
-       "drums",
-       "bass",
-       "electricguitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "清水依与吏"
-      ],
-      "composer": [
-       "清水依与吏"
-      ],
-      "year": "2011",
-      "released": "2011-06-22",
-      "label": "UNIVERSAL SIGMA",
-      "album": "アンコール",
-      "isrc": "JPPO01131060",
-      "copyright": "℗ 2016 UNIVERSAL SIGMA, a division of UNIVERSAL MUSIC LLC",
-      "mb": "e780f805-2151-4354-9fdb-cfa384460275",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 70,
-     "title": "新宝島",
-     "artist": "サカナクション",
-     "song_url": "https://www.joysound.com/web/search/song/530711",
-     "last_rank": 54,
-     "is_new": false,
-     "genre": "Rock",
-     "apple": "jp/1358578633",
-     "art": "Music118/v4/73/c1/6b/73c16b4e-5601-422c-1148-1642561056e2/VICL-64991.jpg",
-     "spotify": "4a48lWUd64bZgHUDx0GZlj",
-     "bpm": 158,
-     "range": {
-      "low": 58,
-      "high": 70,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.07,
-      3.91,
-      3.96,
-      3.9,
-      3.89
-     ],
-     "tags": {
-      "mood": [
-       "danceable",
-       "happy",
-       "energetic"
-      ],
-      "instrument": [
-       "drums",
-       "bass",
-       "electricguitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "山口一郎"
-      ],
-      "composer": [
-       "山口一郎"
-      ],
-      "year": "2018",
-      "released": "2018-03-28",
-      "label": "Victor Entertainment",
-      "album": "魚図鑑",
-      "copyright": "℗ Victor Entertainment",
-      "mb": "f94fa26b-b946-4f2c-be35-99d9abf4df45",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 72,
-     "title": "ロマンスの神様",
-     "artist": "広瀬香美",
-     "song_url": "https://www.joysound.com/web/search/song/3203",
-     "last_rank": 81,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/162932332",
-     "art": "Music124/v4/05/a8/5e/05a85e73-8966-2079-acab-672bf5796812/mzi.zfbdqbgm.jpg",
-     "spotify": "0xYSgQHddr1lh6IfqWgn2W",
-     "bpm": 126,
-     "range": {
-      "low": 57,
-      "high": 75,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -3,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.07,
-      3.9,
-      3.86,
-      3.92,
-      3.77
-     ],
-     "tags": {
-      "genre": [
-       "Ballad",
-       "Synth-pop"
-      ],
-      "mood": [
-       "danceable",
-       "party"
-      ],
-      "instrument": [
-       "electricguitar",
-       "synthesizer"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "広瀬香美"
-      ],
-      "composer": [
-       "広瀬香美"
-      ],
-      "year": "1993",
-      "released": "1993-12-01",
-      "label": "Victor Entertainment, Inc",
-      "album": "SUCCESS  STORY",
-      "isrc": "JPVI09325430",
-      "copyright": "℗ Victor Entertainment, Inc.",
-      "mb": "0c430014-7ae7-4013-aa73-ccac18ab48a5",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 73,
-     "title": "気まぐれロマンティック",
-     "artist": "いきものがかり",
-     "song_url": "https://www.joysound.com/web/search/song/125233",
-     "last_rank": 68,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1536256436",
-     "art": "Music124/v4/49/82/a0/4982a066-6dbf-5482-d68b-aa154848ee6c/jacket_ESCL03139B00Z_550.jpg",
-     "spotify": "18H4zvdWwqVLf3m2iBuSln",
-     "bpm": 117,
-     "range": {
-      "low": 61,
-      "high": 73,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -1,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.32,
-      4.08,
-      4.23,
-      4.2,
-      4.05
-     ],
-     "tags": {
-      "mood": [
-       "happy"
-      ],
-      "instrument": [
-       "electricguitar"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "year": "2008",
-      "released": "2008-12-03",
-      "label": "Sony Music Entertainment (Japan) Inc",
-      "album": "気まぐれロマンティック - Single",
-      "copyright": "℗ 2008 Sony Music Entertainment (Japan) Inc.",
-      "mb": "037e7068-8907-48b8-b83c-457c31b3bcd3",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 74,
-     "title": "115万キロのフィルム",
-     "artist": "Official髭男dism",
-     "song_url": "https://www.joysound.com/web/search/song/686423",
-     "last_rank": 80,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1394013614",
-     "art": "Music124/v4/40/e8/2d/40e82dfb-55b4-7016-1127-357ab78d3f7f/jk.jpg",
-     "spotify": "278JqkBGkjDovOYAwE8TW7",
-     "bpm": 97,
-     "range": {
-      "low": 58,
-      "high": 70,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.28,
-      4.12,
-      4.24,
-      3.98,
-      3.92
-     ],
-     "tags": {
-      "genre": [
-       "Alternative Rock",
-       "Indie Rock"
-      ],
-      "mood": [
-       "happy",
-       "danceable",
-       "energetic"
-      ],
-      "instrument": [
-       "drums",
-       "bass",
-       "electricguitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "藤原聡"
-      ],
-      "composer": [
-       "藤原聡"
-      ],
-      "year": "2018",
-      "released": "2018-04-11",
-      "label": "LASTRUM Music Entertainment Inc",
-      "album": "エスカパレード",
-      "isrc": "JPPC01901988",
-      "copyright": "℗ 2018 LASTRUM Music Entertainment Inc.",
-      "mb": "b97c0b61-1d69-4fd6-bb96-4e3bc23ef3f8",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 75,
-     "title": "革命道中 - On The Way",
-     "artist": "アイナ・ジ・エンド",
-     "song_url": "https://www.joysound.com/web/search/song/1112241",
-     "last_rank": 74,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1821087731",
-     "art": "Music221/v4/0d/3a/cf/0d3acf31-2a58-aa41-f3f1-ea26926bbda6/ANTCD-A0000017039.jpg",
-     "spotify": "1oFqKeepmT5S8BCGqJl7Ar",
-     "bpm": 99,
-     "range": {
-      "low": 62,
-      "high": 72,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      3.77,
-      3.7,
-      3.75,
-      3.7,
-      3.61
-     ],
-     "tags": {
-      "genre": [
-       "Drum n Bass"
-      ],
-      "mood": [
-       "danceable",
-       "party"
-      ],
-      "instrument": [
-       "synthesizer"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "アイナ・ジ・エンド",
-       "Shin Sakiura"
-      ],
-      "composer": [
-       "アイナ・ジ・エンド",
-       "Shin Sakiura"
-      ],
-      "arranger": [
-       "Shin Sakiura"
-      ],
-      "year": "2025",
-      "released": "2025-07-02",
-      "label": "Avex Music Creative Inc",
-      "album": "革命道中 - On The Way - Single",
-      "isrc": "JPB602501972",
-      "copyright": "℗ 2025 Avex Music Creative Inc.",
-      "mb": "19e79d31-4a80-44ea-9d7c-bb014ba6cab8",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 76,
-     "title": "夢をかなえてドラえもん",
-     "artist": "mao",
-     "song_url": "https://www.joysound.com/web/search/song/104333",
-     "last_rank": 96,
-     "is_new": false,
-     "genre": "Anime",
-     "apple": "jp/938553963",
-     "art": "Music3/v4/ac/d3/20/acd3206f-2684-b149-8e82-1c6f52054217/COCC-16954.jpg",
-     "spotify": "6FEABJMKAHeFuz3OrKw5ix",
-     "bpm": 123,
-     "range": {
-      "low": 57,
-      "high": 73,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -1,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.58,
-      4.42,
-      4.58,
-      4.47,
-      4.37
-     ],
-     "tags": {
-      "mood": [
-       "happy"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "黒須克彦"
-      ],
-      "composer": [
-       "黒須克彦"
-      ],
-      "arranger": [
-       "大久保薫"
-      ],
-      "year": "2012",
-      "released": "2012-08-22",
-      "label": "Nippon Columbia Co., Ltd",
-      "album": "テレビ朝日系アニメ「ドラえもん」主題歌 夢をかなえてドラえもん - EP",
-      "isrc": "JPCO00711360",
-      "copyright": "℗ 2014 Nippon Columbia Co., Ltd.",
-      "mb": "56328df0-f22e-475c-9ac2-30a755754d63",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 76,
+     "rank": 61,
      "title": "スパークル [original ver.]",
      "artist": "RADWIMPS",
      "song_url": "https://www.joysound.com/web/search/song/593638",
-     "last_rank": null,
-     "is_new": true,
+     "last_rank": 76,
+     "is_new": false,
      "genre": "Rock",
      "apple": "tw/1434005924",
      "art": "Music221/v4/56/b3/8c/56b38c05-1728-402c-016c-c1e4b0635be8/4988031167618_cover.jpg",
@@ -4746,22 +3767,219 @@
      }
     },
     {
-     "rank": 78,
-     "title": "Love so sweet",
-     "artist": "嵐",
-     "song_url": "https://www.joysound.com/web/search/song/97159",
-     "last_rank": 69,
+     "rank": 62,
+     "title": "花束",
+     "artist": "back number",
+     "song_url": "https://www.joysound.com/web/search/song/167177",
+     "last_rank": 70,
      "is_new": false,
      "genre": "J-Pop",
-     "apple": "jp/1485857408",
-     "art": "Music113/v4/8e/10/2a/8e102abd-d981-e370-82db-2ae5c98baac3/194491537920.jpg",
-     "spotify": "10G6iBGzoMi9qXgDV9qyBy",
-     "bpm": 143,
+     "apple": "jp/1451577753",
+     "art": "Music124/v4/f6/4c/e7/f64ce745-cb2a-c64c-2a18-6089665897ac/00602577303777.rgb.jpg",
+     "spotify": "3QIAwtEEDOrv0g5NKCGrXZ",
+     "bpm": 80,
      "range": {
-      "low": 59,
+      "low": 54,
       "high": 69,
       "m": {
        "v": "high",
+       "key": -3,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.33,
+      4.04,
+      4.17,
+      4.1,
+      4.01
+     ],
+     "tags": {
+      "genre": [
+       "Alternative Rock",
+       "Brit Pop"
+      ],
+      "mood": [
+       "happy"
+      ],
+      "instrument": [
+       "drums",
+       "bass",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "清水依与吏"
+      ],
+      "composer": [
+       "清水依与吏"
+      ],
+      "year": "2011",
+      "released": "2011-06-22",
+      "label": "UNIVERSAL SIGMA",
+      "album": "アンコール",
+      "isrc": "JPPO01131060",
+      "copyright": "℗ 2016 UNIVERSAL SIGMA, a division of UNIVERSAL MUSIC LLC",
+      "mb": "e780f805-2151-4354-9fdb-cfa384460275",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 63,
+     "title": "ロマンスの神様",
+     "artist": "広瀬香美",
+     "song_url": "https://www.joysound.com/web/search/song/3203",
+     "last_rank": 72,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/162932332",
+     "art": "Music124/v4/05/a8/5e/05a85e73-8966-2079-acab-672bf5796812/mzi.zfbdqbgm.jpg",
+     "spotify": "0xYSgQHddr1lh6IfqWgn2W",
+     "bpm": 126,
+     "range": {
+      "low": 57,
+      "high": 75,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -3,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.07,
+      3.9,
+      3.86,
+      3.92,
+      3.77
+     ],
+     "tags": {
+      "genre": [
+       "Ballad",
+       "Synth-pop"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "electricguitar",
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "広瀬香美"
+      ],
+      "composer": [
+       "広瀬香美"
+      ],
+      "year": "1993",
+      "released": "1993-12-01",
+      "label": "Victor Entertainment, Inc",
+      "album": "SUCCESS  STORY",
+      "isrc": "JPVI09325430",
+      "copyright": "℗ Victor Entertainment, Inc.",
+      "mb": "0c430014-7ae7-4013-aa73-ccac18ab48a5",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 64,
+     "title": "Pretender",
+     "artist": "Official髭男dism",
+     "song_url": "https://www.joysound.com/web/search/song/746956",
+     "last_rank": 60,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1479397873",
+     "art": "Music113/v4/9c/7d/88/9c7d883d-4477-bf68-f56f-a726030a63a2/PCCA_04822.jpg",
+     "spotify": "58dxGXavrcagRqA58fNB0Z",
+     "bpm": 96,
+     "range": {
+      "low": 53,
+      "high": 60,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "both"
+     },
+     "aes": [
+      4.17,
+      3.88,
+      3.9,
+      3.72,
+      3.81
+     ],
+     "tags": {
+      "genre": [
+       "Alternative Rock",
+       "Indie Rock"
+      ],
+      "instrument": [
+       "synthesizer",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "藤原聡"
+      ],
+      "composer": [
+       "藤原聡"
+      ],
+      "arranger": [
+       "Official髭男dism"
+      ],
+      "year": "2019",
+      "released": "2019-05-15",
+      "label": "PONYCANYON",
+      "album": "Traveler",
+      "isrc": "JPPC01900265",
+      "copyright": "℗ 2019 PONYCANYON",
+      "mb": "665f6806-11bd-41c7-b2fc-daf4c153f906",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 65,
+     "title": "新宝島",
+     "artist": "サカナクション",
+     "song_url": "https://www.joysound.com/web/search/song/530711",
+     "last_rank": 70,
+     "is_new": false,
+     "genre": "Rock",
+     "apple": "jp/1358578633",
+     "art": "Music118/v4/73/c1/6b/73c16b4e-5601-422c-1148-1642561056e2/VICL-64991.jpg",
+     "spotify": "4a48lWUd64bZgHUDx0GZlj",
+     "bpm": 158,
+     "range": {
+      "low": 58,
+      "high": 70,
+      "m": {
+       "v": "vhigh",
        "key": 0,
        "oct": -12
       },
@@ -4771,38 +3989,37 @@
       "fit": "f"
      },
      "aes": [
-      4.57,
-      4.21,
-      4.4,
-      4.21,
-      4.16
+      4.07,
+      3.91,
+      3.96,
+      3.9,
+      3.89
      ],
      "tags": {
       "mood": [
-       "happy"
+       "danceable",
+       "happy",
+       "energetic"
       ],
       "instrument": [
-       "acousticguitar",
+       "drums",
+       "bass",
        "electricguitar"
       ]
      },
      "info": {
       "lyricist": [
-       "SPIN"
+       "山口一郎"
       ],
       "composer": [
-       "youth case"
+       "山口一郎"
       ],
-      "arranger": [
-       "mugen"
-      ],
-      "year": "2007",
-      "released": "2007-02-21",
-      "label": "Storm Labels Inc",
-      "album": "Love so sweet - Single",
-      "isrc": "JPQ400600740",
-      "copyright": "℗ 2007 Storm Labels Inc.",
-      "mb": "8362c4a6-b551-4718-8f97-de564d67bc89",
+      "year": "2018",
+      "released": "2018-03-28",
+      "label": "Victor Entertainment",
+      "album": "魚図鑑",
+      "copyright": "℗ Victor Entertainment",
+      "mb": "f94fa26b-b946-4f2c-be35-99d9abf4df45",
       "src": [
        "mb",
        "apple"
@@ -4810,11 +4027,530 @@
      }
     },
     {
-     "rank": 79,
+     "rank": 66,
+     "title": "夢をかなえてドラえもん",
+     "artist": "mao",
+     "song_url": "https://www.joysound.com/web/search/song/104333",
+     "last_rank": 76,
+     "is_new": false,
+     "genre": "Anime",
+     "apple": "jp/938553963",
+     "art": "Music3/v4/ac/d3/20/acd3206f-2684-b149-8e82-1c6f52054217/COCC-16954.jpg",
+     "spotify": "6FEABJMKAHeFuz3OrKw5ix",
+     "bpm": 123,
+     "range": {
+      "low": 57,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.58,
+      4.42,
+      4.58,
+      4.47,
+      4.37
+     ],
+     "tags": {
+      "mood": [
+       "happy"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "黒須克彦"
+      ],
+      "composer": [
+       "黒須克彦"
+      ],
+      "arranger": [
+       "大久保薫"
+      ],
+      "year": "2012",
+      "released": "2012-08-22",
+      "label": "Nippon Columbia Co., Ltd",
+      "album": "テレビ朝日系アニメ「ドラえもん」主題歌 夢をかなえてドラえもん - EP",
+      "isrc": "JPCO00711360",
+      "copyright": "℗ 2014 Nippon Columbia Co., Ltd.",
+      "mb": "56328df0-f22e-475c-9ac2-30a755754d63",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 67,
+     "title": "晩餐歌",
+     "artist": "tuki.",
+     "song_url": "https://www.joysound.com/web/search/song/993540",
+     "last_rank": 63,
+     "is_new": false,
+     "kkbox": "9XBRIdzi3wYrDq5D6G",
+     "genre": "J-Pop",
+     "apple": "tw/1781833058",
+     "art": "Music221/v4/f3/c0/47/f3c04781-71d4-1a2c-5a50-81e68bddcc5d/4582649401234.jpg",
+     "spotify": "2cxcqKwQtfKq7giphxjzOu",
+     "bpm": 103,
+     "range": {
+      "low": 56,
+      "high": 75,
+      "m": {
+       "v": "vhigh",
+       "key": 1,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -3,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.47,
+      4.36,
+      4.32,
+      4.21,
+      4.28
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "danceable"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "tuki."
+      ],
+      "composer": [
+       "tuki."
+      ],
+      "year": "2023",
+      "released": "2023-09-29",
+      "label": "月面着陸計画",
+      "album": "15",
+      "copyright": "℗ 2025 月面着陸計画",
+      "mb": "ae4a8dee-86c0-411e-b78b-e1e54f222c01",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 68,
+     "title": "島人ぬ宝",
+     "artist": "BEGIN",
+     "song_url": "https://www.joysound.com/web/search/song/26392",
+     "last_rank": 69,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1838717027",
+     "art": "Music211/v4/7e/6d/3d/7e6d3d47-7259-8a9a-af6d-23ec89fe81f3/cover.jpg",
+     "spotify": "5WgCHXvD4eJbDuIKDLMLFm",
+     "bpm": 74,
+     "range": {
+      "low": 51,
+      "high": 65,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 2,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      4.09,
+      3.95,
+      3.85,
+      3.76,
+      3.61
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed",
+       "sad",
+       "love"
+      ],
+      "instrument": [
+       "acousticguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "BEGIN"
+      ],
+      "composer": [
+       "BEGIN"
+      ],
+      "arranger": [
+       "BEGIN"
+      ],
+      "year": "2002",
+      "released": "2002-05-22",
+      "label": "TEICHIKU ENTERTAINMENT,INC",
+      "album": "ビギンの島唄 ～オモトタケオ2",
+      "isrc": "JPTE00202110",
+      "copyright": "℗ 2002 TEICHIKU ENTERTAINMENT,INC.",
+      "mb": "c4fba38c-6f29-4bbc-9c00-be2192825d47",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 69,
+     "title": "ハッピーエンド",
+     "artist": "back number",
+     "song_url": "https://www.joysound.com/web/search/song/595366",
+     "last_rank": 66,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1451577754",
+     "art": "Music124/v4/f6/4c/e7/f64ce745-cb2a-c64c-2a18-6089665897ac/00602577303777.rgb.jpg",
+     "spotify": "0ssEfLe9aqPhMmLXKqBw6J",
+     "bpm": 87,
+     "range": {
+      "low": 53,
+      "high": 69,
+      "m": {
+       "v": "high",
+       "key": -3,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.17,
+      4.07,
+      4.11,
+      3.98,
+      4.16
+     ],
+     "tags": {
+      "genre": [
+       "Alternative Rock",
+       "Brit Pop"
+      ],
+      "mood": [
+       "love"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "清水依与吏"
+      ],
+      "composer": [
+       "清水依与吏"
+      ],
+      "year": "2016",
+      "released": "2016-11-16",
+      "label": "UNIVERSAL SIGMA",
+      "album": "アンコール",
+      "isrc": "JPPO01621209",
+      "copyright": "℗ 2016 UNIVERSAL SIGMA, a division of UNIVERSAL MUSIC LLC",
+      "mb": "2b324692-f203-4853-ab5a-3c369bd1eaec",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 70,
+     "title": "ビリミリオン",
+     "artist": "優里",
+     "song_url": "https://www.joysound.com/web/search/song/961612",
+     "last_rank": null,
+     "is_new": true,
+     "genre": "Rock",
+     "apple": "jp/1658757540",
+     "art": "Music112/v4/2b/b8/c9/2bb8c92c-9d9a-9463-958c-ec0d6ce60fb5/4547366600032.jpg",
+     "spotify": "7KExqPOvjFzAI4d49mQxt9",
+     "bpm": 125,
+     "range": {
+      "low": 53,
+      "high": 67,
+      "m": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.71,
+      4.66,
+      4.62,
+      4.59,
+      4.5
+     ],
+     "tags": {
+      "instrument": [
+       "drums",
+       "bass",
+       "electricguitar"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "優里"
+      ],
+      "composer": [
+       "優里"
+      ],
+      "year": "2023",
+      "released": "2023-03-29",
+      "label": "Sony Music Labels Inc",
+      "album": "ビリミリオン - Single",
+      "isrc": "JPU902204939",
+      "copyright": "℗ 2023 Sony Music Labels Inc.",
+      "mb": "2c41837c-be11-40ae-a25e-1b06546ac3f4",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 71,
+     "title": "チャンカパーナ",
+     "artist": "NEWS",
+     "song_url": "https://www.joysound.com/web/search/song/231795",
+     "last_rank": 62,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1769381056",
+     "art": "Music221/v4/7c/54/bc/7c54bc9f-634c-137b-5a0b-c2c1292f6a26/4517331089100.jpg",
+     "spotify": "7Eh12O6cdN02uLHGDqQGMC",
+     "bpm": 130,
+     "range": {
+      "low": 52,
+      "high": 64,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 1,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      4.14,
+      3.78,
+      3.82,
+      3.98,
+      3.92
+     ],
+     "tags": {
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "synthesizer",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "Hacchin' Maya"
+      ],
+      "composer": [
+       "her0ism"
+      ],
+      "year": "2012",
+      "released": "2012-07-18",
+      "label": "(2,5,9,12),2013(1,3-4,6-8,10-11,13-17) ELOV-Label",
+      "album": "NEWS",
+      "isrc": "JPJE01200520",
+      "copyright": "℗ 2012(2,5,9,12),2013(1,3-4,6-8,10-11,13-17) ELOV-Label, a division of Storm Labels Inc.",
+      "mb": "46abee96-bfaf-4031-89d1-c2e8b461cbd3",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 72,
+     "title": "First Love",
+     "artist": "宇多田ヒカル",
+     "song_url": "https://www.joysound.com/web/search/song/19722",
+     "last_rank": 67,
+     "is_new": false,
+     "kkbox": "GpWk-Cju-IKc1FRrhp",
+     "genre": "J-Pop",
+     "apple": "jp/1445055008",
+     "art": "Music128/v4/d1/a6/81/d1a681b9-aa68-6148-5a50-69fd4c95cc37/00602567241966.rgb.jpg",
+     "spotify": "39HrUxcvKF3jtLz7fUDWXc",
+     "bpm": 90,
+     "range": {
+      "low": 55,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 2,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.41,
+      4.38,
+      4.42,
+      4.34,
+      4.26
+     ],
+     "tags": {
+      "genre": [
+       "Ballad"
+      ],
+      "mood": [
+       "relaxed"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "宇多田ヒカル"
+      ],
+      "composer": [
+       "宇多田ヒカル"
+      ],
+      "year": "1999",
+      "released": "1999-01-01",
+      "label": "A Virgin Music release; ℗ 1999 UNIVERSAL MUSIC LLC",
+      "album": "First Love - EP",
+      "isrc": "JPTO00970120",
+      "copyright": "A Virgin Music release; ℗ 1999 UNIVERSAL MUSIC LLC",
+      "mb": "125fd884-c14b-49d0-b5e0-bab480b859dc",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 73,
+     "title": "大阪LOVER",
+     "artist": "DREAMS COME TRUE",
+     "song_url": "https://www.joysound.com/web/search/song/99587",
+     "last_rank": 65,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1444614244",
+     "art": "Music118/v4/0f/6b/5d/0f6b5dda-7da6-e1e1-2a8e-0642e730bbec/00044002557957.rgb.jpg",
+     "spotify": "2WpgKrUoWaZHQLTgT6aZBF",
+     "bpm": 130,
+     "range": {
+      "low": 62,
+      "high": 71,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.83,
+      3.59,
+      3.65,
+      3.67,
+      3.66
+     ],
+     "tags": {
+      "genre": [
+       "Synth-pop",
+       "House"
+      ],
+      "mood": [
+       "danceable",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "synthesizer"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "吉田美和"
+      ],
+      "composer": [
+       "吉田美和"
+      ],
+      "year": "2007",
+      "released": "2007-03-07",
+      "label": "Dct Records, Inc. Nayutawave Records",
+      "album": "大阪LOVER - Single",
+      "isrc": "JPPO00701060",
+      "copyright": "℗ 2007 Dct Records, Inc. Nayutawave Records",
+      "mb": "d169a95b-8e1f-4ba5-ad06-0a9b99283262",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 74,
      "title": "日曜日",
      "artist": "back number",
      "song_url": "https://www.joysound.com/web/search/song/227787",
-     "last_rank": 99,
+     "last_rank": 79,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1451577775",
@@ -4876,12 +4612,78 @@
      }
     },
     {
-     "rank": 80,
+     "rank": 75,
+     "title": "世界が終るまでは…",
+     "artist": "WANDS",
+     "song_url": "https://www.joysound.com/web/search/song/4447",
+     "last_rank": 89,
+     "is_new": false,
+     "kkbox": "8oncpMjAlULSDc3No5",
+     "genre": "Anime",
+     "apple": "jp/75471729",
+     "art": "Music/y2005/m07/d18/h07/s05.hqmrextf.jpg",
+     "spotify": "3Kihz14e1cNkpl5PiJOiB7",
+     "bpm": 104,
+     "range": {
+      "low": 52,
+      "high": 65,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 1,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      4.32,
+      4.13,
+      4.12,
+      4.13,
+      4.03
+     ],
+     "tags": {
+      "genre": [
+       "AOR",
+       "Arena Rock"
+      ],
+      "instrument": [
+       "electricguitar",
+       "synthesizer"
+      ],
+      "vocal": [
+       "male"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "上杉昇"
+      ],
+      "composer": [
+       "織田哲郎"
+      ],
+      "year": "1996",
+      "released": "1996-03-20",
+      "label": "B-Gram RECORDS,INC",
+      "album": "TVアニメーション スラムダンク テーマソング集 - EP",
+      "isrc": "JPC400711038",
+      "copyright": "℗ 1996 B-Gram RECORDS,INC.",
+      "mb": "e71fd705-f9a1-40a9-bf08-a6c590ae3f75",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 76,
      "title": "トリセツ",
      "artist": "西野カナ",
      "song_url": "https://www.joysound.com/web/search/song/533366",
-     "last_rank": null,
-     "is_new": true,
+     "last_rank": 80,
+     "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/6810644213",
      "art": "Music221/v4/1d/ba/4b/1dba4be3-5eb7-6d98-b57c-1bcd6c6068ed/4547366854640.jpg",
@@ -4944,12 +4746,157 @@
      }
     },
     {
-     "rank": 81,
+     "rank": 77,
+     "title": "革命道中 - On The Way",
+     "artist": "アイナ・ジ・エンド",
+     "song_url": "https://www.joysound.com/web/search/song/1112241",
+     "last_rank": 75,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1821087731",
+     "art": "Music221/v4/0d/3a/cf/0d3acf31-2a58-aa41-f3f1-ea26926bbda6/ANTCD-A0000017039.jpg",
+     "spotify": "1oFqKeepmT5S8BCGqJl7Ar",
+     "bpm": 99,
+     "range": {
+      "low": 62,
+      "high": 72,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.77,
+      3.7,
+      3.75,
+      3.7,
+      3.61
+     ],
+     "tags": {
+      "genre": [
+       "Drum n Bass"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "アイナ・ジ・エンド",
+       "Shin Sakiura"
+      ],
+      "composer": [
+       "アイナ・ジ・エンド",
+       "Shin Sakiura"
+      ],
+      "arranger": [
+       "Shin Sakiura"
+      ],
+      "year": "2025",
+      "released": "2025-07-02",
+      "label": "Avex Music Creative Inc",
+      "album": "革命道中 - On The Way - Single",
+      "isrc": "JPB602501972",
+      "copyright": "℗ 2025 Avex Music Creative Inc.",
+      "mb": "19e79d31-4a80-44ea-9d7c-bb014ba6cab8",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 78,
+     "title": "サンタが町にやってくる",
+     "artist": "クリスマスソング",
+     "song_url": "https://www.joysound.com/web/search/song/384",
+     "last_rank": 54,
+     "is_new": false
+    },
+    {
+     "rank": 79,
+     "title": "虹",
+     "artist": "菅田将暉",
+     "song_url": "https://www.joysound.com/web/search/song/856017",
+     "last_rank": 94,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1537793754",
+     "art": "Music125/v4/2e/b0/3e/2eb03e07-08bf-df9e-2815-1b88f8146e79/4547366482928.jpg",
+     "spotify": "7AIj86wFWqm7X1TZ2hzHwS",
+     "bpm": 72,
+     "range": {
+      "low": 54,
+      "high": 69,
+      "m": {
+       "v": "high",
+       "key": -3,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.59,
+      4.32,
+      4.49,
+      4.36,
+      4.21
+     ],
+     "tags": {
+      "genre": [
+       "Alternative Rock",
+       "Pop Rock"
+      ],
+      "mood": [
+       "love"
+      ],
+      "instrument": [
+       "electricguitar",
+       "acousticguitar"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "石崎ひゅーい"
+      ],
+      "composer": [
+       "石崎ひゅーい"
+      ],
+      "arranger": [
+       "Tomi Yo"
+      ],
+      "year": "2020",
+      "released": "2020-11-25",
+      "label": "Sony Music Labels Inc",
+      "album": "虹 - Single",
+      "isrc": "JPU902002557",
+      "copyright": "℗ 2020 Sony Music Labels Inc.",
+      "mb": "49ce5f6e-0160-4e68-ba01-1b141b2dbb78",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 80,
      "title": "恋",
      "artist": "星野源",
      "song_url": "https://www.joysound.com/web/search/song/580836",
-     "last_rank": null,
-     "is_new": true,
+     "last_rank": 81,
+     "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1156375396",
      "art": "Music125/v4/bd/a2/fd/bda2fd49-c3cc-af75-d435-9d1e57de5759/VEATP-33775.jpg",
@@ -5012,80 +4959,11 @@
      }
     },
     {
-     "rank": 82,
-     "title": "KissHug",
-     "artist": "aiko",
-     "song_url": "https://www.joysound.com/web/search/song/120310",
-     "last_rank": 85,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1499615822",
-     "art": "Music123/v4/d7/b1/1b/d7b11b82-b4f2-02be-48e2-a73aba23d297/PCCA_02740.jpg",
-     "spotify": "5yov1XKIxqezj8Rg23SvdF",
-     "bpm": 77,
-     "range": {
-      "low": 61,
-      "high": 75,
-      "m": {
-       "v": "vhigh",
-       "key": 0,
-       "oct": -12
-      },
-      "f": {
-       "v": "high",
-       "key": -3,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.22,
-      3.99,
-      4.2,
-      4.08,
-      3.91
-     ],
-     "tags": {
-      "genre": [
-       "Pop Rock",
-       "Ballad"
-      ],
-      "instrument": [
-       "electricguitar"
-      ],
-      "vocal": [
-       "female"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "aiko"
-      ],
-      "composer": [
-       "aiko"
-      ],
-      "arranger": [
-       "島田昌典"
-      ],
-      "year": "2008",
-      "released": "2008-07-23",
-      "label": "PONY CANYON INC",
-      "album": "KissHug - EP",
-      "isrc": "JPPC00801152",
-      "copyright": "℗ 2008 PONY CANYON INC.",
-      "mb": "33961f57-d333-4fe4-a1d5-6806bb7d3ee1",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 83,
+     "rank": 81,
      "title": "最後の雨",
      "artist": "中西保志",
      "song_url": "https://www.joysound.com/web/search/song/4231",
-     "last_rank": 47,
+     "last_rank": 83,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1679687728",
@@ -5144,91 +5022,20 @@
      }
     },
     {
-     "rank": 84,
-     "title": "幸せ",
-     "artist": "back number",
-     "song_url": "https://www.joysound.com/web/search/song/220472",
-     "last_rank": null,
-     "is_new": true,
-     "genre": "J-Pop",
-     "apple": "jp/1451577950",
-     "art": "Music124/v4/f6/4c/e7/f64ce745-cb2a-c64c-2a18-6089665897ac/00602577303777.rgb.jpg",
-     "spotify": "7c5oRBKWjaGM77YY7tshxv",
-     "bpm": 74,
-     "range": {
-      "low": 52,
-      "high": 67,
-      "m": {
-       "v": "high",
-       "key": -1,
-       "oct": 0
-      },
-      "f": {
-       "v": "low",
-       "key": 1,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.33,
-      4.25,
-      4.38,
-      4.1,
-      4.14
-     ],
-     "tags": {
-      "genre": [
-       "Indie Rock",
-       "Brit Pop"
-      ],
-      "mood": [
-       "happy"
-      ],
-      "instrument": [
-       "drums",
-       "bass",
-       "electricguitar"
-      ],
-      "vocal": [
-       "male"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "清水依与吏"
-      ],
-      "composer": [
-       "清水依与吏"
-      ],
-      "year": "2011",
-      "released": "2011-10-26",
-      "label": "UNIVERSAL SIGMA",
-      "album": "アンコール",
-      "isrc": "JPPO01100260",
-      "copyright": "℗ 2016 UNIVERSAL SIGMA, a division of UNIVERSAL MUSIC LLC",
-      "mb": "14377a5a-e78e-414e-ae1a-60ebb4c7742c",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 85,
-     "title": "タッチ",
-     "artist": "岩崎良美",
-     "song_url": "https://www.joysound.com/web/search/song/968",
-     "last_rank": 59,
+     "rank": 81,
+     "title": "115万キロのフィルム",
+     "artist": "Official髭男dism",
+     "song_url": "https://www.joysound.com/web/search/song/686423",
+     "last_rank": 74,
      "is_new": false,
-     "genre": "Kayokyoku",
-     "apple": "jp/963626798",
-     "art": "Music125/v4/d6/4c/f3/d64cf3ec-62af-b7d0-c509-536bb6d4d452/dj.ogeqayav.jpg",
-     "spotify": "1EvVwqTga8655SrGAS6Zba",
-     "bpm": 162,
+     "genre": "J-Pop",
+     "apple": "jp/1394013614",
+     "art": "Music124/v4/40/e8/2d/40e82dfb-55b4-7016-1127-357ab78d3f7f/jk.jpg",
+     "spotify": "278JqkBGkjDovOYAwE8TW7",
+     "bpm": 97,
      "range": {
-      "low": 57,
-      "high": 71,
+      "low": 58,
+      "high": 70,
       "m": {
        "v": "vhigh",
        "key": 0,
@@ -5240,30 +5047,42 @@
       "fit": "f"
      },
      "aes": [
-      4.0,
-      3.73,
-      3.88,
-      3.56,
-      3.67
+      4.28,
+      4.12,
+      4.24,
+      3.98,
+      3.92
      ],
      "tags": {
       "genre": [
-       "Synth-pop"
+       "Alternative Rock",
+       "Indie Rock"
+      ],
+      "mood": [
+       "happy",
+       "danceable",
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "bass",
+       "electricguitar"
       ]
      },
      "info": {
       "lyricist": [
-       "康珍化"
+       "藤原聡"
       ],
       "composer": [
-       "芹澤廣明"
+       "藤原聡"
       ],
-      "year": "1985",
-      "released": "1985-03-21",
-      "label": "Pony Canyon Inc",
-      "album": "タッチ",
-      "copyright": "℗ Pony Canyon Inc.",
-      "mb": "736f881a-a0a1-4bae-8bab-565b8f9e2e47",
+      "year": "2018",
+      "released": "2018-04-11",
+      "label": "LASTRUM Music Entertainment Inc",
+      "album": "エスカパレード",
+      "isrc": "JPPC01901988",
+      "copyright": "℗ 2018 LASTRUM Music Entertainment Inc.",
+      "mb": "b97c0b61-1d69-4fd6-bb96-4e3bc23ef3f8",
       "src": [
        "mb",
        "apple"
@@ -5271,58 +5090,63 @@
      }
     },
     {
-     "rank": 85,
-     "title": "魔法の絨毯",
-     "artist": "川崎鷹也",
-     "song_url": "https://www.joysound.com/web/search/song/851919",
-     "last_rank": 88,
+     "rank": 83,
+     "title": "Love so sweet",
+     "artist": "嵐",
+     "song_url": "https://www.joysound.com/web/search/song/97159",
+     "last_rank": 78,
      "is_new": false,
      "genre": "J-Pop",
-     "apple": "jp/1573810335",
-     "art": "Music115/v4/af/1d/c2/af1dc23c-09fb-3f77-4288-27d15e60bb00/190296596384.jpg",
-     "spotify": "3PK5ERLCyMuQ5Cb89GbZVL",
-     "bpm": 74,
+     "apple": "jp/1485857408",
+     "art": "Music113/v4/8e/10/2a/8e102abd-d981-e370-82db-2ae5c98baac3/194491537920.jpg",
+     "spotify": "10G6iBGzoMi9qXgDV9qyBy",
+     "bpm": 143,
      "range": {
-      "low": 56,
-      "high": 65,
+      "low": 59,
+      "high": 69,
       "m": {
-       "v": "ok"
+       "v": "high",
+       "key": 0,
+       "oct": -12
       },
       "f": {
        "v": "ok"
       },
-      "fit": "both"
+      "fit": "f"
      },
      "aes": [
-      3.96,
-      3.94,
-      3.9,
-      3.86,
-      3.82
+      4.57,
+      4.21,
+      4.4,
+      4.21,
+      4.16
      ],
      "tags": {
-      "genre": [
-       "Acoustic"
-      ],
       "mood": [
-       "relaxed",
-       "love"
+       "happy"
       ],
       "instrument": [
-       "acousticguitar"
-      ],
-      "vocal": [
-       "male"
+       "acousticguitar",
+       "electricguitar"
       ]
      },
      "info": {
-      "year": "2018",
-      "released": "2018-07-25",
-      "label": "FLYING VOICE",
-      "album": "I believe in you",
-      "isrc": "JPWP02100678",
-      "copyright": "℗ 2018 FLYING VOICE",
-      "mb": "143dbba8-caec-4038-933c-f9c40dddd806",
+      "lyricist": [
+       "SPIN"
+      ],
+      "composer": [
+       "youth case"
+      ],
+      "arranger": [
+       "mugen"
+      ],
+      "year": "2007",
+      "released": "2007-02-21",
+      "label": "Storm Labels Inc",
+      "album": "Love so sweet - Single",
+      "isrc": "JPQ400600740",
+      "copyright": "℗ 2007 Storm Labels Inc.",
+      "mb": "8362c4a6-b551-4718-8f97-de564d67bc89",
       "src": [
        "mb",
        "apple"
@@ -5330,11 +5154,11 @@
      }
     },
     {
-     "rank": 85,
+     "rank": 84,
      "title": "ケセラセラ",
      "artist": "Mrs. GREEN APPLE",
      "song_url": "https://www.joysound.com/web/search/song/970963",
-     "last_rank": 86,
+     "last_rank": 85,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1681600508",
@@ -5403,73 +5227,55 @@
      }
     },
     {
-     "rank": 88,
-     "title": "もろびとこぞりて",
-     "artist": "クリスマスソング",
-     "song_url": "https://www.joysound.com/web/search/song/20657",
-     "last_rank": null,
-     "is_new": true
-    },
-    {
-     "rank": 89,
-     "title": "世界が終るまでは…",
-     "artist": "WANDS",
-     "song_url": "https://www.joysound.com/web/search/song/4447",
-     "last_rank": 51,
+     "rank": 85,
+     "title": "タッチ",
+     "artist": "岩崎良美",
+     "song_url": "https://www.joysound.com/web/search/song/968",
+     "last_rank": 85,
      "is_new": false,
-     "kkbox": "8oncpMjAlULSDc3No5",
-     "genre": "Anime",
-     "apple": "jp/75471729",
-     "art": "Music/y2005/m07/d18/h07/s05.hqmrextf.jpg",
-     "spotify": "3Kihz14e1cNkpl5PiJOiB7",
-     "bpm": 104,
+     "genre": "Kayokyoku",
+     "apple": "jp/963626798",
+     "art": "Music125/v4/d6/4c/f3/d64cf3ec-62af-b7d0-c509-536bb6d4d452/dj.ogeqayav.jpg",
+     "spotify": "1EvVwqTga8655SrGAS6Zba",
+     "bpm": 162,
      "range": {
-      "low": 52,
-      "high": 65,
+      "low": 57,
+      "high": 71,
       "m": {
-       "v": "ok"
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
       },
       "f": {
-       "v": "low",
-       "key": 1,
-       "oct": 0
+       "v": "ok"
       },
-      "fit": "m"
+      "fit": "f"
      },
      "aes": [
-      4.32,
-      4.13,
-      4.12,
-      4.13,
-      4.03
+      4.0,
+      3.73,
+      3.88,
+      3.56,
+      3.67
      ],
      "tags": {
       "genre": [
-       "AOR",
-       "Arena Rock"
-      ],
-      "instrument": [
-       "electricguitar",
-       "synthesizer"
-      ],
-      "vocal": [
-       "male"
+       "Synth-pop"
       ]
      },
      "info": {
       "lyricist": [
-       "上杉昇"
+       "康珍化"
       ],
       "composer": [
-       "織田哲郎"
+       "芹澤廣明"
       ],
-      "year": "1996",
-      "released": "1996-03-20",
-      "label": "B-Gram RECORDS,INC",
-      "album": "TVアニメーション スラムダンク テーマソング集 - EP",
-      "isrc": "JPC400711038",
-      "copyright": "℗ 1996 B-Gram RECORDS,INC.",
-      "mb": "e71fd705-f9a1-40a9-bf08-a6c590ae3f75",
+      "year": "1985",
+      "released": "1985-03-21",
+      "label": "Pony Canyon Inc",
+      "album": "タッチ",
+      "copyright": "℗ Pony Canyon Inc.",
+      "mb": "736f881a-a0a1-4bae-8bab-565b8f9e2e47",
       "src": [
        "mb",
        "apple"
@@ -5477,11 +5283,187 @@
      }
     },
     {
-     "rank": 90,
+     "rank": 86,
+     "title": "気まぐれロマンティック",
+     "artist": "いきものがかり",
+     "song_url": "https://www.joysound.com/web/search/song/125233",
+     "last_rank": 73,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1536256436",
+     "art": "Music124/v4/49/82/a0/4982a066-6dbf-5482-d68b-aa154848ee6c/jacket_ESCL03139B00Z_550.jpg",
+     "spotify": "18H4zvdWwqVLf3m2iBuSln",
+     "bpm": 117,
+     "range": {
+      "low": 61,
+      "high": 73,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.32,
+      4.08,
+      4.23,
+      4.2,
+      4.05
+     ],
+     "tags": {
+      "mood": [
+       "happy"
+      ],
+      "instrument": [
+       "electricguitar"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "year": "2008",
+      "released": "2008-12-03",
+      "label": "Sony Music Entertainment (Japan) Inc",
+      "album": "気まぐれロマンティック - Single",
+      "copyright": "℗ 2008 Sony Music Entertainment (Japan) Inc.",
+      "mb": "037e7068-8907-48b8-b83c-457c31b3bcd3",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 87,
+     "title": "津軽海峡・冬景色",
+     "artist": "石川さゆり",
+     "song_url": "https://www.joysound.com/web/search/song/929",
+     "last_rank": 68,
+     "is_new": false,
+     "kkbox": "4pIFIDDBiO7N6MHadn",
+     "genre": "Enka",
+     "apple": "jp/1838960470",
+     "art": "Music211/v4/fc/f9/5a/fcf95aee-2619-52fc-66a1-89682dec2008/cover.jpg",
+     "spotify": "4JKCSjtRkJ2TxwJ8jZUQzH",
+     "bpm": 101,
+     "range": {
+      "low": 62,
+      "high": 78,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "vhigh",
+       "key": 3,
+       "oct": -12
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.29,
+      3.16,
+      3.17,
+      3.13,
+      2.94
+     ],
+     "tags": {
+      "genre": [
+       "City Pop"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "阿久悠"
+      ],
+      "composer": [
+       "三木たかし"
+      ],
+      "year": "1977",
+      "released": "1977-01-01",
+      "label": "TEICHIKU ENTERTAINMENT,INC",
+      "album": "石川さゆり45周年盤, Vol. I",
+      "copyright": "℗ 2017 TEICHIKU ENTERTAINMENT,INC.",
+      "mb": "59b04427-9cff-4f24-a08d-1191685b7e75",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 88,
+     "title": "魔法の絨毯",
+     "artist": "川崎鷹也",
+     "song_url": "https://www.joysound.com/web/search/song/851919",
+     "last_rank": 85,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1573810335",
+     "art": "Music115/v4/af/1d/c2/af1dc23c-09fb-3f77-4288-27d15e60bb00/190296596384.jpg",
+     "spotify": "3PK5ERLCyMuQ5Cb89GbZVL",
+     "bpm": 74,
+     "range": {
+      "low": 56,
+      "high": 65,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "both"
+     },
+     "aes": [
+      3.96,
+      3.94,
+      3.9,
+      3.86,
+      3.82
+     ],
+     "tags": {
+      "genre": [
+       "Acoustic"
+      ],
+      "mood": [
+       "relaxed",
+       "love"
+      ],
+      "instrument": [
+       "acousticguitar"
+      ],
+      "vocal": [
+       "male"
+      ]
+     },
+     "info": {
+      "year": "2018",
+      "released": "2018-07-25",
+      "label": "FLYING VOICE",
+      "album": "I believe in you",
+      "isrc": "JPWP02100678",
+      "copyright": "℗ 2018 FLYING VOICE",
+      "mb": "143dbba8-caec-4038-933c-f9c40dddd806",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 89,
      "title": "夜に駆ける",
      "artist": "YOASOBI",
      "song_url": "https://www.joysound.com/web/search/song/817479",
-     "last_rank": 97,
+     "last_rank": 90,
      "is_new": false,
      "kkbox": "0ohjb6E3hv4OSNV4sZ",
      "genre": "J-Pop",
@@ -5547,23 +5529,94 @@
      }
     },
     {
-     "rank": 91,
-     "title": "ハレンチ",
-     "artist": "ちゃんみな",
-     "song_url": "https://www.joysound.com/web/search/song/895247",
-     "last_rank": 90,
+     "rank": 90,
+     "title": "幸せ",
+     "artist": "back number",
+     "song_url": "https://www.joysound.com/web/search/song/220472",
+     "last_rank": 84,
      "is_new": false,
-     "genre": "Hip-Hop/Rap",
-     "apple": "jp/1585848051",
-     "art": "Music125/v4/bd/c0/80/bdc08023-823d-b74c-0b58-e161fe8ae68b/190296458705.jpg",
-     "spotify": "0e1k2ptLJEtnlM4Fy8QVo6",
-     "bpm": 120,
+     "genre": "J-Pop",
+     "apple": "jp/1451577950",
+     "art": "Music124/v4/f6/4c/e7/f64ce745-cb2a-c64c-2a18-6089665897ac/00602577303777.rgb.jpg",
+     "spotify": "7c5oRBKWjaGM77YY7tshxv",
+     "bpm": 74,
      "range": {
-      "low": 58,
+      "low": 52,
       "high": 67,
       "m": {
        "v": "high",
-       "key": 0,
+       "key": -1,
+       "oct": 0
+      },
+      "f": {
+       "v": "low",
+       "key": 1,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.33,
+      4.25,
+      4.38,
+      4.1,
+      4.14
+     ],
+     "tags": {
+      "genre": [
+       "Indie Rock",
+       "Brit Pop"
+      ],
+      "mood": [
+       "happy"
+      ],
+      "instrument": [
+       "drums",
+       "bass",
+       "electricguitar"
+      ],
+      "vocal": [
+       "male"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "清水依与吏"
+      ],
+      "composer": [
+       "清水依与吏"
+      ],
+      "year": "2011",
+      "released": "2011-10-26",
+      "label": "UNIVERSAL SIGMA",
+      "album": "アンコール",
+      "isrc": "JPPO01100260",
+      "copyright": "℗ 2016 UNIVERSAL SIGMA, a division of UNIVERSAL MUSIC LLC",
+      "mb": "14377a5a-e78e-414e-ae1a-60ebb4c7742c",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 91,
+     "title": "Lovers Again",
+     "artist": "EXILE",
+     "song_url": "https://www.joysound.com/web/search/song/95621",
+     "last_rank": 96,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1007830771",
+     "art": "Music1/v4/68/b6/6e/68b66edd-da86-f055-7cbc-418ae9b50b48/ANTCD-15178.jpg",
+     "spotify": "4wLQr28uORriOx5rNM8by7",
+     "bpm": 92,
+     "range": {
+      "low": 56,
+      "high": 68,
+      "m": {
+       "v": "high",
+       "key": 1,
        "oct": -12
       },
       "f": {
@@ -5572,40 +5625,34 @@
       "fit": "f"
      },
      "aes": [
-      4.38,
-      4.3,
-      4.36,
+      4.4,
       4.27,
-      4.12
+      4.32,
+      4.21,
+      4.13
      ],
      "tags": {
-      "genre": [
-       "Dance-pop"
-      ],
       "mood": [
-       "danceable",
-       "party"
+       "danceable"
       ],
       "instrument": [
-       "drums",
        "synthesizer"
       ]
      },
      "info": {
       "lyricist": [
-       "ちゃんみな"
+       "松尾潔"
       ],
       "composer": [
-       "BENA",
-       "ちゃんみな"
+       "中村仁"
       ],
-      "year": "2021",
-      "released": "2021-10-13",
-      "label": "WARNER MUSIC JAPAN INC",
-      "album": "ハレンチ",
-      "isrc": "JPWP02100966",
-      "copyright": "℗ 2021 WARNER MUSIC JAPAN INC.",
-      "mb": "08fc1418-2f2c-4999-af91-e3bbbf7a7d3b",
+      "year": "2007",
+      "released": "2007-01-17",
+      "label": "AVEX MUSIC CREATIVE INC",
+      "album": "Lovers Again - EP",
+      "isrc": "JPB600669801",
+      "copyright": "℗ 2007 AVEX MUSIC CREATIVE INC.",
+      "mb": "22eda25f-dea7-4404-8e71-84218ab7b14c",
       "src": [
        "mb",
        "apple"
@@ -5617,7 +5664,7 @@
      "title": "メロディー",
      "artist": "玉置浩二",
      "song_url": "https://www.joysound.com/web/search/song/14128",
-     "last_rank": 57,
+     "last_rank": 92,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1536905491",
@@ -5677,19 +5724,19 @@
     },
     {
      "rank": 93,
-     "title": "君はロックを聴かない",
-     "artist": "あいみょん",
-     "song_url": "https://www.joysound.com/web/search/song/637674",
-     "last_rank": null,
-     "is_new": true,
+     "title": "KissHug",
+     "artist": "aiko",
+     "song_url": "https://www.joysound.com/web/search/song/120310",
+     "last_rank": 82,
+     "is_new": false,
      "genre": "J-Pop",
-     "apple": "jp/1261937430",
-     "art": "Music118/v4/16/43/fe/1643fec0-3f43-9bcb-83d4-04639f044a7b/190295759162.jpg",
-     "spotify": "01IZAuQsBO00iLKFO9LsFf",
-     "bpm": 100,
+     "apple": "jp/1499615822",
+     "art": "Music123/v4/d7/b1/1b/d7b11b82-b4f2-02be-48e2-a73aba23d297/PCCA_02740.jpg",
+     "spotify": "5yov1XKIxqezj8Rg23SvdF",
+     "bpm": 77,
      "range": {
-      "low": 64,
-      "high": 74,
+      "low": 61,
+      "high": 75,
       "m": {
        "v": "vhigh",
        "key": 0,
@@ -5697,28 +5744,24 @@
       },
       "f": {
        "v": "high",
-       "key": 1,
-       "oct": -12
+       "key": -3,
+       "oct": 0
       },
       "fit": "f"
      },
      "aes": [
-      4.63,
-      4.5,
-      4.59,
-      4.49,
-      4.41
+      4.22,
+      3.99,
+      4.2,
+      4.08,
+      3.91
      ],
      "tags": {
       "genre": [
        "Pop Rock",
        "Ballad"
       ],
-      "mood": [
-       "happy"
-      ],
       "instrument": [
-       "drums",
        "electricguitar"
       ],
       "vocal": [
@@ -5727,18 +5770,21 @@
      },
      "info": {
       "lyricist": [
-       "あいみょん"
+       "aiko"
       ],
       "composer": [
-       "あいみょん"
+       "aiko"
       ],
-      "year": "2017",
-      "released": "2017-08-01",
-      "label": "WARNER MUSIC JAPAN INC",
-      "album": "君はロックを聴かない - EP",
-      "isrc": "JPWP01771557",
-      "copyright": "℗ 2017 WARNER MUSIC JAPAN INC.",
-      "mb": "e4e09575-a997-4fcf-bc65-b4233194682a",
+      "arranger": [
+       "島田昌典"
+      ],
+      "year": "2008",
+      "released": "2008-07-23",
+      "label": "PONY CANYON INC",
+      "album": "KissHug - EP",
+      "isrc": "JPPC00801152",
+      "copyright": "℗ 2008 PONY CANYON INC.",
+      "mb": "33961f57-d333-4fe4-a1d5-6806bb7d3ee1",
       "src": [
        "mb",
        "apple"
@@ -5747,248 +5793,10 @@
     },
     {
      "rank": 94,
-     "title": "虹",
-     "artist": "菅田将暉",
-     "song_url": "https://www.joysound.com/web/search/song/856017",
-     "last_rank": 82,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1537793754",
-     "art": "Music125/v4/2e/b0/3e/2eb03e07-08bf-df9e-2815-1b88f8146e79/4547366482928.jpg",
-     "spotify": "7AIj86wFWqm7X1TZ2hzHwS",
-     "bpm": 72,
-     "range": {
-      "low": 54,
-      "high": 69,
-      "m": {
-       "v": "high",
-       "key": -3,
-       "oct": 0
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.59,
-      4.32,
-      4.49,
-      4.36,
-      4.21
-     ],
-     "tags": {
-      "genre": [
-       "Alternative Rock",
-       "Pop Rock"
-      ],
-      "mood": [
-       "love"
-      ],
-      "instrument": [
-       "electricguitar",
-       "acousticguitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "石崎ひゅーい"
-      ],
-      "composer": [
-       "石崎ひゅーい"
-      ],
-      "arranger": [
-       "Tomi Yo"
-      ],
-      "year": "2020",
-      "released": "2020-11-25",
-      "label": "Sony Music Labels Inc",
-      "album": "虹 - Single",
-      "isrc": "JPU902002557",
-      "copyright": "℗ 2020 Sony Music Labels Inc.",
-      "mb": "49ce5f6e-0160-4e68-ba01-1b141b2dbb78",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 95,
-     "title": "I LOVE YOU",
-     "artist": "尾崎豊",
-     "song_url": "https://www.joysound.com/web/search/song/1087",
-     "last_rank": 71,
-     "is_new": false,
-     "genre": "Rock",
-     "apple": "jp/1537531003",
-     "art": "Music124/v4/6c/6a/4d/6c6a4d8b-c0c9-7d3b-c9c0-1a9c0c7c5f4b/jacket_SRXX01408B00Z_550.jpg",
-     "spotify": "0HMSTmDVXtCSauJvu8nnfs",
-     "bpm": 75,
-     "range": {
-      "low": 56,
-      "high": 67,
-      "m": {
-       "v": "high",
-       "key": -1,
-       "oct": 0
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.13,
-      4.01,
-      3.98,
-      3.9,
-      3.87
-     ],
-     "info": {
-      "year": "2006",
-      "released": "2006-04-19",
-      "label": "Sony Music Entertainment (Japan) Inc",
-      "album": "ALL TIME BEST",
-      "copyright": "℗ 2013 Sony Music Entertainment (Japan) Inc.",
-      "mb": "049bc77c-41b4-481d-8b09-878729de946a",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 96,
-     "title": "Lovers Again",
-     "artist": "EXILE",
-     "song_url": "https://www.joysound.com/web/search/song/95621",
-     "last_rank": 91,
-     "is_new": false,
-     "genre": "J-Pop",
-     "apple": "jp/1007830771",
-     "art": "Music1/v4/68/b6/6e/68b66edd-da86-f055-7cbc-418ae9b50b48/ANTCD-15178.jpg",
-     "spotify": "4wLQr28uORriOx5rNM8by7",
-     "bpm": 92,
-     "range": {
-      "low": 56,
-      "high": 68,
-      "m": {
-       "v": "high",
-       "key": 1,
-       "oct": -12
-      },
-      "f": {
-       "v": "ok"
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.4,
-      4.27,
-      4.32,
-      4.21,
-      4.13
-     ],
-     "tags": {
-      "mood": [
-       "danceable"
-      ],
-      "instrument": [
-       "synthesizer"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "松尾潔"
-      ],
-      "composer": [
-       "中村仁"
-      ],
-      "year": "2007",
-      "released": "2007-01-17",
-      "label": "AVEX MUSIC CREATIVE INC",
-      "album": "Lovers Again - EP",
-      "isrc": "JPB600669801",
-      "copyright": "℗ 2007 AVEX MUSIC CREATIVE INC.",
-      "mb": "22eda25f-dea7-4404-8e71-84218ab7b14c",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 97,
-     "title": "チェックのワンピース",
-     "artist": "back number",
-     "song_url": "https://www.joysound.com/web/search/song/421460",
-     "last_rank": null,
-     "is_new": true,
-     "genre": "J-Pop",
-     "apple": "jp/1440984088",
-     "art": "Music116/v4/34/fe/02/34fe0265-c2b8-6975-0368-92b9ab477074/11UMGIM34574.rgb.jpg",
-     "spotify": "3TpD7kfsRSbXYzYvug4yey",
-     "bpm": 79,
-     "range": {
-      "low": 51,
-      "high": 68,
-      "m": {
-       "v": "high",
-       "key": -2,
-       "oct": 0
-      },
-      "f": {
-       "v": "low",
-       "key": 2,
-       "oct": 0
-      },
-      "fit": "f"
-     },
-     "aes": [
-      4.32,
-      4.17,
-      4.24,
-      4.12,
-      3.99
-     ],
-     "tags": {
-      "genre": [
-       "Alternative Rock",
-       "Pop Rock"
-      ],
-      "mood": [
-       "love"
-      ],
-      "instrument": [
-       "electricguitar"
-      ]
-     },
-     "info": {
-      "lyricist": [
-       "清水依与吏"
-      ],
-      "composer": [
-       "清水依与吏"
-      ],
-      "year": "2011",
-      "released": "2011-10-26",
-      "label": "UNIVERSAL SIGMA",
-      "album": "スーパースター",
-      "copyright": "℗ 2011 UNIVERSAL SIGMA, a division of UNIVERSAL MUSIC LLC",
-      "mb": "403965cd-71fc-494c-ae0f-c9403682b5a3",
-      "src": [
-       "mb",
-       "apple"
-      ]
-     }
-    },
-    {
-     "rank": 98,
      "title": "イケナイ太陽",
      "artist": "ORANGE RANGE",
      "song_url": "https://www.joysound.com/web/search/song/106491",
-     "last_rank": 73,
+     "last_rank": 98,
      "is_new": false,
      "genre": "J-Pop",
      "apple": "jp/1537392624",
@@ -6051,11 +5859,77 @@
      }
     },
     {
-     "rank": 99,
+     "rank": 94,
+     "title": "ハレンチ",
+     "artist": "ちゃんみな",
+     "song_url": "https://www.joysound.com/web/search/song/895247",
+     "last_rank": 91,
+     "is_new": false,
+     "genre": "Hip-Hop/Rap",
+     "apple": "jp/1585848051",
+     "art": "Music125/v4/bd/c0/80/bdc08023-823d-b74c-0b58-e161fe8ae68b/190296458705.jpg",
+     "spotify": "0e1k2ptLJEtnlM4Fy8QVo6",
+     "bpm": 120,
+     "range": {
+      "low": 58,
+      "high": 67,
+      "m": {
+       "v": "high",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.38,
+      4.3,
+      4.36,
+      4.27,
+      4.12
+     ],
+     "tags": {
+      "genre": [
+       "Dance-pop"
+      ],
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "drums",
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "ちゃんみな"
+      ],
+      "composer": [
+       "BENA",
+       "ちゃんみな"
+      ],
+      "year": "2021",
+      "released": "2021-10-13",
+      "label": "WARNER MUSIC JAPAN INC",
+      "album": "ハレンチ",
+      "isrc": "JPWP02100966",
+      "copyright": "℗ 2021 WARNER MUSIC JAPAN INC.",
+      "mb": "08fc1418-2f2c-4999-af91-e3bbbf7a7d3b",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 96,
      "title": "シルエット",
      "artist": "KANA-BOON",
      "song_url": "https://www.joysound.com/web/search/song/414532",
-     "last_rank": 93,
+     "last_rank": 99,
      "is_new": false,
      "kkbox": "5abUosKTyKyO5FKwgO",
      "genre": "Rock",
@@ -6121,11 +5995,11 @@
      }
     },
     {
-     "rank": 100,
+     "rank": 97,
      "title": "怪獣",
      "artist": "サカナクション",
      "song_url": "https://www.joysound.com/web/search/song/1058418",
-     "last_rank": 83,
+     "last_rank": 100,
      "is_new": false,
      "genre": "Rock",
      "apple": "jp/1795905600",
@@ -6182,11 +6056,184 @@
        "apple"
       ]
      }
+    },
+    {
+     "rank": 98,
+     "title": "さくらんぼ",
+     "artist": "大塚 愛",
+     "song_url": "https://www.joysound.com/web/search/song/27150",
+     "last_rank": null,
+     "is_new": true,
+     "genre": "J-Pop",
+     "apple": "jp/250610845",
+     "art": "Music125/v4/68/3f/b9/683fb922-8df7-99a9-e9b9-ee60a8e57ef4/mzi.tiiutkky.jpg",
+     "spotify": "5U1xJmlRimUm6DtRd0kM6f",
+     "bpm": 170,
+     "range": {
+      "low": 55,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 2,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.74,
+      3.59,
+      3.67,
+      3.6,
+      3.6
+     ],
+     "tags": {
+      "mood": [
+       "happy",
+       "party",
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "year": "2003",
+      "released": "2003-12-17",
+      "label": "AVEX ENTERTAINMENT INC",
+      "album": "愛 am BEST",
+      "copyright": "℗ 2007 AVEX ENTERTAINMENT INC.",
+      "mb": "4cb7823d-c4ab-484e-b0d3-239b5748ee36",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 99,
+     "title": "I LOVE YOU",
+     "artist": "尾崎豊",
+     "song_url": "https://www.joysound.com/web/search/song/1087",
+     "last_rank": 95,
+     "is_new": false,
+     "genre": "Rock",
+     "apple": "jp/1537531003",
+     "art": "Music124/v4/6c/6a/4d/6c6a4d8b-c0c9-7d3b-c9c0-1a9c0c7c5f4b/jacket_SRXX01408B00Z_550.jpg",
+     "spotify": "0HMSTmDVXtCSauJvu8nnfs",
+     "bpm": 75,
+     "range": {
+      "low": 56,
+      "high": 67,
+      "m": {
+       "v": "high",
+       "key": -1,
+       "oct": 0
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.13,
+      4.01,
+      3.98,
+      3.9,
+      3.87
+     ],
+     "info": {
+      "year": "2006",
+      "released": "2006-04-19",
+      "label": "Sony Music Entertainment (Japan) Inc",
+      "album": "ALL TIME BEST",
+      "copyright": "℗ 2013 Sony Music Entertainment (Japan) Inc.",
+      "mb": "049bc77c-41b4-481d-8b09-878729de946a",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
+    },
+    {
+     "rank": 100,
+     "title": "君はロックを聴かない",
+     "artist": "あいみょん",
+     "song_url": "https://www.joysound.com/web/search/song/637674",
+     "last_rank": 93,
+     "is_new": false,
+     "genre": "J-Pop",
+     "apple": "jp/1261937430",
+     "art": "Music118/v4/16/43/fe/1643fec0-3f43-9bcb-83d4-04639f044a7b/190295759162.jpg",
+     "spotify": "01IZAuQsBO00iLKFO9LsFf",
+     "bpm": 100,
+     "range": {
+      "low": 64,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": 1,
+       "oct": -12
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.63,
+      4.5,
+      4.59,
+      4.49,
+      4.41
+     ],
+     "tags": {
+      "genre": [
+       "Pop Rock",
+       "Ballad"
+      ],
+      "mood": [
+       "happy"
+      ],
+      "instrument": [
+       "drums",
+       "electricguitar"
+      ],
+      "vocal": [
+       "female"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "あいみょん"
+      ],
+      "composer": [
+       "あいみょん"
+      ],
+      "year": "2017",
+      "released": "2017-08-01",
+      "label": "WARNER MUSIC JAPAN INC",
+      "album": "君はロックを聴かない - EP",
+      "isrc": "JPWP01771557",
+      "copyright": "℗ 2017 WARNER MUSIC JAPAN INC.",
+      "mb": "e4e09575-a997-4fcf-bc65-b4233194682a",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     }
    ],
-   "period_key": "2026-12-24",
+   "period_key": "2026-12-25",
    "rank_change": "history",
-   "fetched_at": "2026-12-25T18:47:36+08:00",
+   "fetched_at": "2026-12-26T18:13:36+08:00",
    "stale": false
   },
   {
@@ -12625,7 +12672,7 @@
    ],
    "period_key": "2026-12-14_2026-12-20",
    "rank_change": "history",
-   "fetched_at": "2026-12-25T18:47:38+08:00",
+   "fetched_at": "2026-12-26T18:13:37+08:00",
    "stale": false
   },
   {
@@ -19079,7 +19126,7 @@
    ],
    "period_key": "2026-11",
    "rank_change": "history",
-   "fetched_at": "2026-12-25T18:47:39+08:00",
+   "fetched_at": "2026-12-26T18:13:39+08:00",
    "stale": false
   },
   {
@@ -25650,7 +25697,7 @@
    ],
    "period_key": "2026-12-14_2026-12-20",
    "rank_change": "history",
-   "fetched_at": "2026-12-25T18:47:41+08:00",
+   "fetched_at": "2026-12-26T18:13:40+08:00",
    "stale": false
   },
   {
@@ -31727,7 +31774,7 @@
    ],
    "period_key": "2026-12-14_2026-12-20",
    "rank_change": "history",
-   "fetched_at": "2026-12-25T18:47:43+08:00",
+   "fetched_at": "2026-12-26T18:13:41+08:00",
    "stale": false
   },
   {
@@ -37392,7 +37439,7 @@
    ],
    "period_key": "2026-12-14_2026-12-20",
    "rank_change": "history",
-   "fetched_at": "2026-12-25T18:47:44+08:00",
+   "fetched_at": "2026-12-26T18:13:43+08:00",
    "stale": false
   },
   {
@@ -43992,7 +44039,7 @@
    ],
    "period_key": "2026-12-14_2026-12-20",
    "rank_change": "history",
-   "fetched_at": "2026-12-25T18:47:46+08:00",
+   "fetched_at": "2026-12-26T18:13:45+08:00",
    "stale": false
   }
  ]
