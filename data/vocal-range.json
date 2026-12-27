@@ -83,6 +83,20 @@
   "v": 1,
   "voiced": 17.9
  },
+ "1991|米津玄師": {
+  "checked": "2026-12-27",
+  "dropped": 2,
+  "high": 72,
+  "high_name": "C5",
+  "low": 58,
+  "low_name": "A#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 66,
+  "status": "ok",
+  "track": "tw/1844275014",
+  "v": 1,
+  "voiced": 22.4
+ },
  "2002|annemarie": {
   "checked": "2026-11-25",
   "dropped": 10,
@@ -1624,7 +1638,7 @@
   "voiced": 23.8
  },
  "calc|ジミーサムpfeat初音ミク": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-27",
   "model": "game-small-1.0.3+kim-vocal-2",
   "reason": "few_notes",
   "status": "none",
@@ -2738,6 +2752,20 @@
   "status": "none",
   "track": "tw/1440842122",
   "v": 1
+ },
+ "enough|周深": {
+  "checked": "2026-12-27",
+  "dropped": 3,
+  "high": 73,
+  "high_name": "C#5",
+  "low": 46,
+  "low_name": "A#2",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 75,
+  "status": "ok",
+  "track": "tw/6849938034",
+  "v": 1,
+  "voiced": 26.3
  },
  "episodex|ado": {
   "checked": "2026-12-06",
@@ -5969,6 +5997,20 @@
   "track": "tw/1598731059",
   "v": 1
  },
+ "midnightflightひとりぼっちのクリスマスイブ|浜田省吾": {
+  "checked": "2026-12-27",
+  "dropped": 1,
+  "high": 61,
+  "high_name": "C#4",
+  "low": 49,
+  "low_name": "C#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 60,
+  "status": "ok",
+  "track": "jp/1537259653",
+  "v": 1,
+  "voiced": 26.6
+ },
  "mirrormirror|ive": {
   "checked": "2026-11-08",
   "dropped": 5,
@@ -6500,6 +6542,20 @@
   "track": "tw/1707058046",
   "v": 1,
   "voiced": 27.1
+ },
+ "oholynight|natkingcole": {
+  "checked": "2026-12-27",
+  "dropped": 1,
+  "high": 58,
+  "high_name": "A#3",
+  "low": 45,
+  "low_name": "A2",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 30,
+  "status": "ok",
+  "track": "tw/716169962",
+  "v": 1,
+  "voiced": 22.6
  },
  "onelasttime|arianagrande": {
   "checked": "2026-11-30",
@@ -8469,6 +8525,20 @@
   "v": 1,
   "voiced": 26.5
  },
+ "thechristmassong|natkingcole": {
+  "checked": "2026-12-27",
+  "dropped": 1,
+  "high": 61,
+  "high_name": "C#4",
+  "low": 43,
+  "low_name": "G2",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 38,
+  "status": "ok",
+  "track": "tw/1435551062",
+  "v": 1,
+  "voiced": 22.4
+ },
  "theemperror|sasakureuk": {
   "checked": "2026-12-14",
   "dropped": 3,
@@ -9065,6 +9135,20 @@
   "v": 1,
   "voiced": 23.7
  },
+ "vampy|himehina": {
+  "checked": "2026-12-27",
+  "dropped": 3,
+  "high": 77,
+  "high_name": "F5",
+  "low": 58,
+  "low_name": "A#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 89,
+  "status": "ok",
+  "track": "jp/6833337857",
+  "v": 1,
+  "voiced": 26.5
+ },
  "viitherustaa|茅原実里": {
   "checked": "2026-12-15",
   "dropped": 3,
@@ -9585,6 +9669,20 @@
   "v": 1,
   "voiced": 22.3
  },
+ "wish|嵐": {
+  "checked": "2026-12-27",
+  "dropped": 0,
+  "high": 67,
+  "high_name": "G4",
+  "low": 59,
+  "low_name": "B3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 58,
+  "status": "ok",
+  "track": "jp/1485858696",
+  "v": 1,
+  "voiced": 25.2
+ },
  "with|rescene": {
   "checked": "2026-11-12",
   "dropped": 2,
@@ -9626,6 +9724,20 @@
   "track": "tw/895127012",
   "v": 1,
   "voiced": 21.3
+ },
+ "worldexecute|mili": {
+  "checked": "2026-12-27",
+  "dropped": 7,
+  "high": 65,
+  "high_name": "F4",
+  "low": 57,
+  "low_name": "A3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 60,
+  "status": "ok",
+  "track": "tw/1158609134",
+  "v": 1,
+  "voiced": 21.6
  },
  "wowwartonight時には起こせよムーヴメント|hjunglewitht": {
   "checked": "2026-11-28",
@@ -10654,7 +10766,7 @@
   "voiced": 8.6
  },
  "ここに幸あり|大津美子": {
-  "checked": "2026-11-15",
+  "checked": "2026-12-27",
   "model": "game-small-1.0.3+kim-vocal-2",
   "reason": "few_notes",
   "status": "none",
@@ -10900,6 +11012,20 @@
   "track": "tw/1647112151",
   "v": 1,
   "voiced": 26.7
+ },
+ "すてきなホリデイ|竹内まりや": {
+  "checked": "2026-12-27",
+  "dropped": 3,
+  "high": 61,
+  "high_name": "C#4",
+  "low": 49,
+  "low_name": "C#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 23,
+  "status": "ok",
+  "track": "jp/1541673416",
+  "v": 1,
+  "voiced": 12.6
  },
  "ずうっといっしょ|キタニタツヤ": {
   "checked": "2026-11-30",
@@ -11265,6 +11391,20 @@
   "v": 1,
   "voiced": 26.2
  },
+ "なごり雪|イルカ": {
+  "checked": "2026-12-27",
+  "dropped": 0,
+  "high": 60,
+  "high_name": "C4",
+  "low": 53,
+  "low_name": "F3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 15,
+  "status": "ok",
+  "track": "jp/552241762",
+  "v": 1,
+  "voiced": 9.8
+ },
  "なんもねえ|忘れらんねえよ": {
   "checked": "2026-11-14",
   "dropped": 1,
@@ -11531,6 +11671,20 @@
   "v": 1,
   "voiced": 24.2
  },
+ "また逢う日まで|平井大": {
+  "checked": "2026-12-27",
+  "dropped": 4,
+  "high": 71,
+  "high_name": "B4",
+  "low": 56,
+  "low_name": "G#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 62,
+  "status": "ok",
+  "track": "jp/985977425",
+  "v": 1,
+  "voiced": 26.1
+ },
  "まつり|北島三郎": {
   "checked": "2026-12-23",
   "model": "game-small-1.0.3+kim-vocal-2",
@@ -11744,6 +11898,20 @@
   "track": "jp/1436031227",
   "v": 1,
   "voiced": 22.1
+ },
+ "ゆめうつつ|米津玄師": {
+  "checked": "2026-12-27",
+  "dropped": 1,
+  "high": 69,
+  "high_name": "A4",
+  "low": 50,
+  "low_name": "D3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 78,
+  "status": "ok",
+  "track": "tw/1568993238",
+  "v": 1,
+  "voiced": 28.4
  },
  "らしさ|official髭男dism": {
   "checked": "2026-11-27",
@@ -12277,6 +12445,20 @@
   "v": 1,
   "voiced": 26.3
  },
+ "オーバード|鷹嶺ルイ": {
+  "checked": "2026-12-27",
+  "dropped": 11,
+  "high": 74,
+  "high_name": "D5",
+  "low": 58,
+  "low_name": "A#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 97,
+  "status": "ok",
+  "track": "jp/1630729059",
+  "v": 1,
+  "voiced": 21.3
+ },
  "オーバーライド|吉田夜世": {
   "checked": "2026-11-20",
   "dropped": 6,
@@ -12606,6 +12788,20 @@
   "track": "jp/1804230388",
   "v": 1,
   "voiced": 21.5
+ },
+ "クリスマスイブrap|kickthecancrew": {
+  "checked": "2026-12-27",
+  "dropped": 5,
+  "high": 63,
+  "high_name": "D#4",
+  "low": 54,
+  "low_name": "F#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 63,
+  "status": "ok",
+  "track": "jp/1300650481",
+  "v": 1,
+  "voiced": 17.9
  },
  "クリスマスイブ|優里": {
   "checked": "2026-12-14",
@@ -13104,6 +13300,20 @@
   "track": "jp/1746256096",
   "v": 1,
   "voiced": 24.0
+ },
+ "シンデレラクリスマス|kinkikids": {
+  "checked": "2026-12-27",
+  "dropped": 6,
+  "high": 61,
+  "high_name": "C#4",
+  "low": 52,
+  "low_name": "E3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 15,
+  "status": "ok",
+  "track": "jp/1810394887",
+  "v": 1,
+  "voiced": 7.0
  },
  "シンデレラボーイ|saucydog": {
   "checked": "2026-11-19",
@@ -13700,6 +13910,20 @@
   "track": "jp/6810644213",
   "v": 1,
   "voiced": 17.3
+ },
+ "トンデモワンダーズ|sasakureuk": {
+  "checked": "2026-12-27",
+  "dropped": 12,
+  "high": 74,
+  "high_name": "D5",
+  "low": 55,
+  "low_name": "G3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 118,
+  "status": "ok",
+  "track": "jp/1573196669",
+  "v": 1,
+  "voiced": 26.1
  },
  "ドラえもん|星野源": {
   "checked": "2026-11-29",
@@ -18512,7 +18736,7 @@
   "voiced": 27.3
  },
  "南部蝉しぐれ|福田こうへい": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-27",
   "model": "game-small-1.0.3+kim-vocal-2",
   "reason": "few_notes",
   "status": "none",
@@ -18757,6 +18981,20 @@
   "v": 1,
   "voiced": 24.6
  },
+ "名もなき詩|mrchildren": {
+  "checked": "2026-12-27",
+  "dropped": 2,
+  "high": 69,
+  "high_name": "A4",
+  "low": 54,
+  "low_name": "F#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 69,
+  "status": "ok",
+  "track": "jp/1374910673",
+  "v": 1,
+  "voiced": 26.9
+ },
  "向山野|譚維維": {
   "checked": "2026-11-17",
   "dropped": 1,
@@ -18982,7 +19220,7 @@
   "voiced": 11.5
  },
  "命くれない|瀬川瑛子": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-27",
   "model": "game-small-1.0.3+kim-vocal-2",
   "reason": "few_notes",
   "status": "none",
@@ -19822,6 +20060,20 @@
   "track": "jp/1838704988",
   "v": 1,
   "voiced": 20.0
+ },
+ "夜鷹|米津玄師": {
+  "checked": "2026-12-27",
+  "dropped": 3,
+  "high": 68,
+  "high_name": "G#4",
+  "low": 47,
+  "low_name": "B2",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 83,
+  "status": "ok",
+  "track": "tw/6785367852",
+  "v": 1,
+  "voiced": 23.2
  },
  "夢をかなえてドラえもん|mao": {
   "checked": "2026-11-11",
@@ -21043,6 +21295,20 @@
   "v": 1,
   "voiced": 23.8
  },
+ "小指の想い出|伊東ゆかり": {
+  "checked": "2026-12-27",
+  "dropped": 0,
+  "high": 71,
+  "high_name": "B4",
+  "low": 58,
+  "low_name": "A#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 47,
+  "status": "ok",
+  "track": "jp/1658453046",
+  "v": 1,
+  "voiced": 25.0
+ },
  "小樽のひとよ|鶴岡雅義と東京ロマンチカ": {
   "checked": "2026-11-15",
   "dropped": 3,
@@ -21436,6 +21702,20 @@
   "track": "jp/1715782987",
   "v": 1,
   "voiced": 15.1
+ },
+ "彗星|星街すいせい": {
+  "checked": "2026-12-27",
+  "dropped": 3,
+  "high": 75,
+  "high_name": "D#5",
+  "low": 59,
+  "low_name": "B3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 97,
+  "status": "ok",
+  "track": "jp/1857845142",
+  "v": 1,
+  "voiced": 26.8
  },
  "彩色復活券|黃齡": {
   "checked": "2026-12-02",
@@ -27349,6 +27629,20 @@
   "v": 1,
   "voiced": 11.7
  },
+ "白い雪のプリンセスは|のぼるfeat初音ミク": {
+  "checked": "2026-12-27",
+  "dropped": 5,
+  "high": 68,
+  "high_name": "G#4",
+  "low": 59,
+  "low_name": "B3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 46,
+  "status": "ok",
+  "track": "jp/1336798053",
+  "v": 1,
+  "voiced": 12.8
+ },
  "白い雲のように|猿岩石": {
   "checked": "2026-11-22",
   "dropped": 3,
@@ -28891,6 +29185,20 @@
   "v": 1,
   "voiced": 14.7
  },
+ "苦瓜|陳奕迅": {
+  "checked": "2026-12-27",
+  "dropped": 4,
+  "high": 66,
+  "high_name": "F#4",
+  "low": 50,
+  "low_name": "D3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 58,
+  "status": "ok",
+  "track": "tw/1443711694",
+  "v": 1,
+  "voiced": 20.1
+ },
  "莎浪嘿|蕭玉芬": {
   "checked": "2026-11-14",
   "dropped": 3,
@@ -29670,6 +29978,20 @@
   "track": "tw/914677891",
   "v": 1,
   "voiced": 20.3
+ },
+ "超次元エンカウント|にじさんじ": {
+  "checked": "2026-12-27",
+  "dropped": 4,
+  "high": 74,
+  "high_name": "D5",
+  "low": 59,
+  "low_name": "B3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 75,
+  "status": "ok",
+  "track": "jp/6818212029",
+  "v": 1,
+  "voiced": 19.3
  },
  "越冬つばめ|森昌子": {
   "checked": "2026-11-28",
