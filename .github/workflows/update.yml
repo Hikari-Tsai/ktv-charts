@@ -48,6 +48,8 @@ jobs:
       # The VTuber cover playlist is read with the YouTube Data API (about 62 quota units a
       # day of the free 10,000). Without the secret only that tab keeps yesterday's data.
       # New cover titles are identified with iTunes for up to 10 minutes of this step.
+      # Holiday has ignored GitHub's runners since 2026-12-23: after its first chart times out
+      # the other eight are skipped, and a Mac in Taiwan keeps them current (scripts/update-holiday.sh).
       - name: Fetch rankings
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}

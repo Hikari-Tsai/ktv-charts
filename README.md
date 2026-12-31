@@ -51,7 +51,7 @@
 ```
 GitHub Actions（每天 03:17 UTC，台灣時間 11:17）
   ├─ 跑單元測試
-  ├─ python -m scraper        抓五個來源的資料
+  ├─ python -m scraper        抓六個來源的資料（好樂迪連不上時改由台灣的 Mac 抓，見下方）
   │    ├─ site/data/*.json    網頁讀取的最新資料
   │    └─ data/history/       每張榜每一期的快照
   ├─ python -m scraper.enrich 查詢新歌的曲風與 Apple Music 曲目，每次最多 300 首
@@ -80,6 +80,28 @@ GitHub Actions（每天 03:17 UTC，台灣時間 11:17）
 - `data/itunes.json` 與 `data/kkbox-ids.json` 是永久快取，只增不減：已找到的歌不會再查，也不會被之後的查詢結果降級；快取檔讀不出來時程式會停止查詢，不會覆寫它。所有版本也都保留在 git 歷史裡。
 
 各家端點、參數與頁面結構的細節見 [docs/KTV-chart-api.md](docs/KTV-chart-api.md)。
+
+### 好樂迪改在本機抓取
+
+2026-12-23 起，好樂迪的伺服器不再回應 GitHub Actions 的機器（連線逾時，9 張榜每天全部失敗），但從台灣的網路連線一切正常，推測是擋掉了國外或雲端機房的連線。因此好樂迪改由一台在台灣的 Mac 抓取：
+
+```
+Mac 上的 launchd（每天 10:30；睡眠中則醒來後補跑，關機則當天略過）
+  └─ scripts/update-holiday.sh
+       ├─ 在專用 clone（~/Library/Application Support/ktv-charts-holiday/repo）重設到最新 main
+       ├─ python -m scraper holiday
+       ├─ 榜單內容沒變（只有抓取時間不同）就結束，不 commit
+       └─ 有變（約每週一次）就只 commit site/data/holiday.json 與 data/history/holiday/ 並推送
+            └─ 推送觸發 GitHub Actions：查新歌的曲風、試聽與分析，然後部署
+```
+
+- 專用 clone 與平常編輯的工作目錄分開，排程不會動到你正在改的檔案。推送用的是這台 Mac 的 GitHub SSH 金鑰。
+- GitHub Actions 仍會先試抓好樂迪的第一張榜（國語點播）。失敗就跳過其餘 8 張，直接進入錢櫃，只多花約 1.5 分鐘（原本 9 張各等一次逾時，約 15 分鐘）。哪天 GitHub 又連得上，Action 就會照常抓全部。
+- Action 抓失敗時保留 Mac 抓到的資料。榜單每週更新，所以 8 天內抓到的資料不算過期；超過 8 天（例如 Mac 長期關機）才標成「資料過期」。這兩項設定是 `scraper/sources/holiday.py` 的 `fail_fast` 與 `stale_days`。
+- 安裝或更新排程：`scripts/install-holiday-job.sh`；移除：`scripts/install-holiday-job.sh --uninstall`。
+- 立即執行一次：`launchctl kickstart gui/$(id -u)/io.github.hikari-tsai.ktv-charts.holiday`；只看會改什麼不推送：`scripts/update-holiday.sh --dry-run`。
+- 記錄檔：`~/Library/Logs/ktv-charts-holiday.log`。
+- 若之後 GitHub 又穩定連得上好樂迪，移除排程即可，Action 會自己接手。
 
 ## 曲風標籤與試聽連結的來源
 
@@ -815,6 +837,7 @@ data/vtuber-songs.json  翻唱標題的 iTunes 辨識快取
 data/vtuber-overrides.json VTuber 翻唱例外表（人工指定曲目）
 requirements-bpm.txt   BPM、hashtag、音域與美學評分需要的套件
 tests/                 離線單元測試
+scripts/               好樂迪本機抓取（update-holiday.sh）與 launchd 排程安裝（install-holiday-job.sh）
 docs/                  API 手冊
 .github/workflows/     每日排程與部署
 ```

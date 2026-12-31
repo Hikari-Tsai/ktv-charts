@@ -327,6 +327,37 @@ class FallbackTest(unittest.TestCase):
             self.assertEqual(data["charts"][0]["rows"][0]["title"], "x")
             self.assertIn("site down", data["errors"][0])
 
+    def test_fail_fast_skips_the_rest_and_keeps_recent_charts_fresh(self):
+        calls = []
+
+        def boom():
+            calls.append("a")
+            raise RuntimeError("timed out")
+
+        def never():
+            calls.append("b")
+            return []
+
+        recent = (dt.datetime.now(main.TZ) - dt.timedelta(days=2)).isoformat(timespec="seconds")
+        fake = mock.Mock()
+        fake.SOURCE = {"id": "fake", "name": {"zh": "假"}, "region": "tw", "site_url": "https://example.com/",
+                       "fail_fast": True, "stale_days": 8}
+        fake.JOBS = [{"name": "a", "charts": ["a"], "fetch": boom},
+                     {"name": "b", "charts": ["b"], "fetch": never}]
+        with tempfile.TemporaryDirectory() as tmp:
+            site, hist = Path(tmp) / "site", Path(tmp) / "hist"
+            site.mkdir()
+            (site / "fake.json").write_text(json.dumps({"charts": [
+                {"id": "a", "rows": [], "fetched_at": recent, "stale": False},
+                {"id": "b", "rows": [], "fetched_at": "2026-01-01T00:00:00+08:00", "stale": False},
+            ]}), encoding="utf-8")
+            with mock.patch.object(main, "SITE_DATA", site), mock.patch("sys.stderr"):
+                data, ok, total = main.run_source(fake, History(hist))
+        self.assertEqual(calls, ["a"])
+        self.assertEqual((ok, total), (0, 2))
+        self.assertEqual([c["stale"] for c in data["charts"]], [False, True])
+        self.assertIn("skipped after a failed", data["errors"][1])
+
 
 class HashtagTest(unittest.TestCase):
     def entry(self, **over):

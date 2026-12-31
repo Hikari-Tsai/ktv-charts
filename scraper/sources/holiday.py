@@ -15,6 +15,11 @@ SOURCE = {
     "name": {"zh": "好樂迪", "en": "Holiday", "ja": "好樂迪 (Holiday)"},
     "region": "tw",
     "site_url": "https://www.holiday.com.tw/",
+    # Since 2026-12-23 the server ignores GitHub's runners (every request times out), so the
+    # Action gives up after the first chart and a Mac in Taiwan fetches the charts instead
+    # (scripts/update-holiday.sh). The charts are weekly, so a copy up to 8 days old is current.
+    "fail_fast": True,
+    "stale_days": 8,
 }
 
 CHARTS = [
