@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "streaming",
  "site_url": "https://kma.kkbox.com/charts/?terr=tw&lang=tc",
- "checked_at": "2027-01-01T00:17:23+08:00",
+ "checked_at": "2027-01-01T00:27:00+08:00",
  "errors": [],
  "charts": [
   {
@@ -3053,7 +3053,7 @@
    ],
    "period_key": "2026-12-30",
    "rank_change": "site",
-   "fetched_at": "2027-01-01T00:17:02+08:00",
+   "fetched_at": "2027-01-01T00:26:39+08:00",
    "stale": false
   },
   {
@@ -6277,7 +6277,7 @@
    ],
    "period_key": "2026-12-18_2026-12-24",
    "rank_change": "site",
-   "fetched_at": "2027-01-01T00:17:04+08:00",
+   "fetched_at": "2027-01-01T00:26:41+08:00",
    "stale": false
   },
   {
@@ -9754,7 +9754,7 @@
    ],
    "period_key": "2026-12-30",
    "rank_change": "site",
-   "fetched_at": "2027-01-01T00:17:05+08:00",
+   "fetched_at": "2027-01-01T00:26:43+08:00",
    "stale": false
   },
   {
@@ -13198,7 +13198,7 @@
    ],
    "period_key": "2026-12-18_2026-12-24",
    "rank_change": "site",
-   "fetched_at": "2027-01-01T00:17:07+08:00",
+   "fetched_at": "2027-01-01T00:26:45+08:00",
    "stale": false
   },
   {
@@ -16429,7 +16429,7 @@
    ],
    "period_key": "2026-12-30",
    "rank_change": "site",
-   "fetched_at": "2027-01-01T00:17:09+08:00",
+   "fetched_at": "2027-01-01T00:26:46+08:00",
    "stale": false
   },
   {
@@ -19653,7 +19653,7 @@
    ],
    "period_key": "2026-12-18_2026-12-24",
    "rank_change": "site",
-   "fetched_at": "2027-01-01T00:17:11+08:00",
+   "fetched_at": "2027-01-01T00:26:48+08:00",
    "stale": false
   },
   {
@@ -22260,12 +22260,35 @@
       ]
      },
      "info": {
+      "lyricist": [
+       "米津玄師"
+      ],
+      "composer": [
+       "米津玄師"
+      ],
+      "arranger": [
+       "米津玄師"
+      ],
+      "producer": [
+       "米津玄師"
+      ],
+      "mix": [
+       "小森雅仁"
+      ],
+      "recording": [
+       "石井翔一朗",
+       "小森雅仁",
+       "鶴田真之"
+      ],
       "year": "2018",
       "released": "2018-03-14",
       "label": "Sony Music Entertainment (Japan) Inc",
       "album": "Lemon - Single",
+      "isrc": "JPU901800568",
       "copyright": "℗ 2018 Sony Music Entertainment (Japan) Inc.",
+      "mb": "39e021c2-53e2-4365-a87f-7d88a253a4ac",
       "src": [
+       "mb",
        "apple"
       ]
      }
@@ -22826,7 +22849,7 @@
    ],
    "period_key": "2026-12-30",
    "rank_change": "site",
-   "fetched_at": "2027-01-01T00:17:13+08:00",
+   "fetched_at": "2027-01-01T00:26:49+08:00",
    "stale": false
   },
   {
@@ -25940,7 +25963,7 @@
    ],
    "period_key": "2026-12-18_2026-12-24",
    "rank_change": "site",
-   "fetched_at": "2027-01-01T00:17:14+08:00",
+   "fetched_at": "2027-01-01T00:26:51+08:00",
    "stale": false
   },
   {
@@ -28980,8 +29003,11 @@
       "released": "2025-07-08",
       "label": "SM Entertainment",
       "album": "Super Junior25 - The 12th Album",
+      "isrc": "KRA302500312",
       "copyright": "℗ 2025 SM Entertainment",
+      "mb": "987ae450-d2df-406d-9ac5-a6dd7d1b35bb",
       "src": [
+       "mb",
        "apple"
       ]
      }
@@ -29047,7 +29073,7 @@
    ],
    "period_key": "2026-12-30",
    "rank_change": "site",
-   "fetched_at": "2027-01-01T00:17:16+08:00",
+   "fetched_at": "2027-01-01T00:26:53+08:00",
    "stale": false
   },
   {
@@ -32136,7 +32162,7 @@
    ],
    "period_key": "2026-12-18_2026-12-24",
    "rank_change": "site",
-   "fetched_at": "2027-01-01T00:17:18+08:00",
+   "fetched_at": "2027-01-01T00:26:55+08:00",
    "stale": false
   },
   {
@@ -35201,7 +35227,7 @@
    ],
    "period_key": "2026-12-30",
    "rank_change": "site",
-   "fetched_at": "2027-01-01T00:17:19+08:00",
+   "fetched_at": "2027-01-01T00:26:57+08:00",
    "stale": false
   },
   {
@@ -38268,7 +38294,7 @@
    ],
    "period_key": "2026-12-18_2026-12-24",
    "rank_change": "site",
-   "fetched_at": "2027-01-01T00:17:21+08:00",
+   "fetched_at": "2027-01-01T00:26:59+08:00",
    "stale": false
   },
   {
@@ -41234,7 +41260,7 @@
    ],
    "period_key": "2026-12-18_2026-12-24",
    "rank_change": "site",
-   "fetched_at": "2027-01-01T00:17:23+08:00",
+   "fetched_at": "2027-01-01T00:27:00+08:00",
    "stale": false
   }
  ]

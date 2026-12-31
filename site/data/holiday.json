@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "ktv",
  "site_url": "https://www.holiday.com.tw/",
- "checked_at": "2027-01-01T00:16:33+08:00",
+ "checked_at": "2027-01-01T00:26:12+08:00",
  "errors": [
   "tc: POST https://www.holiday.com.tw/Ashx/SongInfo.ashx failed: <urlopen error timed out>",
   "tt: skipped after tc failed",
@@ -3790,7 +3790,64 @@
      "song_no": "80700",
      "kkbox": "Or7g-CYVf78HUYCF89",
      "last_rank": 34,
-     "is_new": false
+     "is_new": false,
+     "genre": "Indie Rock",
+     "apple": "tw/1602224037",
+     "art": "Music116/v4/92/1f/02/921f02b0-6300-3558-9c97-0ae9d3f8274c/4711099676934.jpg",
+     "spotify": "5PpuqQ7vLG2e66SUpjUVYg",
+     "bpm": 114,
+     "range": {
+      "low": 50,
+      "high": 64,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 3,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      4.26,
+      3.87,
+      4.12,
+      4.04,
+      3.99
+     ],
+     "tags": {
+      "genre": [
+       "Alternative Rock",
+       "Indie Rock"
+      ],
+      "instrument": [
+       "bass",
+       "electricguitar",
+       "drums"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "冠佑"
+      ],
+      "composer": [
+       "冠佑"
+      ],
+      "year": "2021",
+      "released": "2021-10-08",
+      "label": "滾石移動股份有限公司",
+      "album": "多色寶山大王",
+      "isrc": "TWU712103432",
+      "maker": "火玄火包股份有限公司",
+      "type": "國語流行專輯",
+      "copyright": "℗ 2021 AmazingShow CO., LTD.",
+      "ncl": 383252,
+      "src": [
+       "ncl",
+       "apple"
+      ]
+     }
     },
     {
      "rank": 29,
@@ -3863,7 +3920,37 @@
      "song_no": "81188",
      "kkbox": "Op2NcFcgzUmSaxsSXT",
      "last_rank": 36,
-     "is_new": false
+     "is_new": false,
+     "spotify": "5Xq7rqurMq98fcfezsR5ds",
+     "sp_art": "ab67616d00001e0290ec7c2b15c66449a8ae3a6b",
+     "info": {
+      "lyricist": [
+       "陳皓宇",
+       "廖建至",
+       "洪瑜鴻"
+      ],
+      "composer": [
+       "陳皓宇",
+       "廖建至",
+       "洪瑜鴻"
+      ],
+      "arranger": [
+       "蔣希謙 Johnpiz"
+      ],
+      "producer": [
+       "潘信維 Lil Pan"
+      ],
+      "year": "2023",
+      "released": "2023-07-14",
+      "label": "混血兒娛樂股份有限公司",
+      "album": "一生只督妳一人",
+      "isrc": "TWDJ52300017",
+      "type": "國語流行專輯",
+      "ncl": 467118,
+      "src": [
+       "ncl"
+      ]
+     }
     }
    ],
    "period_key": "2026-12-22_2026-12-28",
@@ -5600,7 +5687,48 @@
      "song_no": "19065",
      "kkbox": "KmjLUuB4R1boPo0Ma8",
      "last_rank": 33,
-     "is_new": false
+     "is_new": false,
+     "genre": "Cantopop",
+     "apple": "tw/544851552",
+     "art": "Music/v4/38/19/90/3819902b-d190-21f5-45b7-1e23c0afd30c/EEG1113V1.jpg",
+     "spotify": "2OAlkSTfHRBzSKpbDcaia5",
+     "bpm": 84,
+     "range": {
+      "low": 53,
+      "high": 65,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "ok"
+      },
+      "fit": "both"
+     },
+     "aes": [
+      4.18,
+      3.91,
+      4.07,
+      3.94,
+      3.89
+     ],
+     "tags": {
+      "genre": [
+       "Soul"
+      ],
+      "instrument": [
+       "guitar"
+      ]
+     },
+     "info": {
+      "year": "2004",
+      "released": "2004-12-10",
+      "label": "英皇娛樂 (Emperor Entertainment Group)",
+      "album": "Eric Kwok Collection",
+      "copyright": "℗ 英皇娛樂 (Emperor Entertainment Group)",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
      "rank": 30,
@@ -7179,7 +7307,70 @@
      "song_no": "04216",
      "kkbox": "XYGAyCRCJrx2HxxWaG",
      "last_rank": 40,
-     "is_new": false
+     "is_new": false,
+     "genre": "K-Pop",
+     "apple": "tw/1737962891",
+     "art": "Music221/v4/fb/68/85/fb68856f-4965-5d30-78ea-fe6bb261f4ff/3000px.jpg",
+     "spotify": "7GDgpad2BQVuDUzaxHFakc",
+     "bpm": 102,
+     "range": {
+      "low": 57,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.19,
+      4.21,
+      4.29,
+      4.12,
+      3.93
+     ],
+     "tags": {
+      "mood": [
+       "danceable",
+       "party"
+      ],
+      "instrument": [
+       "synthesizer"
+      ]
+     },
+     "info": {
+      "lyricist": [
+       "Choice37",
+       "Count Baldor",
+       "Jacob Kasher",
+       "Charlie Puth"
+      ],
+      "arranger": [
+       "Count Baldor",
+       "Charlie Puth"
+      ],
+      "producer": [
+       "Count Baldor",
+       "Charlie Puth"
+      ],
+      "year": "2024",
+      "released": "2024-04-01",
+      "label": "YG Entertainment",
+      "album": "BABYMONS7ER - EP",
+      "isrc": "KRA402400017",
+      "copyright": "℗ 2024 YG Entertainment",
+      "mb": "0913a3d9-ec76-4e03-bbcb-4a7a93ecda9c",
+      "src": [
+       "mb",
+       "apple"
+      ]
+     }
     },
     {
      "rank": 24,
@@ -11322,6 +11513,7 @@
      "is_new": false,
      "genre": "K-Pop",
      "apple": "tw/1860255674",
+     "art": "Music211/v4/c1/eb/70/c1eb701a-8150-7893-a1d5-218e8a6bdf97/4711548135166.png",
      "bpm": 73,
      "range": {
       "low": 51,
@@ -13938,7 +14130,50 @@
      "song_no": "04325",
      "kkbox": "_ZeNtKjFncpGPdkgRS",
      "last_rank": null,
-     "is_new": true
+     "is_new": true,
+     "genre": "Pop",
+     "apple": "tw/1817491600",
+     "art": "Music211/v4/d4/68/8c/d4688c3a-8e5f-2499-c137-48bb341bbf68/8721253976998.png",
+     "bpm": 124,
+     "range": {
+      "low": 51,
+      "high": 65,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 2,
+       "oct": 0
+      },
+      "fit": "m"
+     },
+     "aes": [
+      4.31,
+      4.03,
+      4.17,
+      4.05,
+      3.84
+     ],
+     "tags": {
+      "mood": [
+       "relaxed",
+       "sad"
+      ],
+      "instrument": [
+       "piano"
+      ]
+     },
+     "info": {
+      "year": "2025",
+      "released": "2025-04-24",
+      "label": "北京万象星云文化有限公司",
+      "album": "當初我們不認識就好了 - EP",
+      "copyright": "℗ 2025 北京万象星云文化有限公司",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
      "rank": 29,
@@ -13947,7 +14182,49 @@
      "song_no": "04332",
      "kkbox": "SsMUgcOfDXYxZplIrs",
      "last_rank": null,
-     "is_new": true
+     "is_new": true,
+     "genre": "Pop",
+     "apple": "tw/6785864545",
+     "art": "Music211/v4/5f/09/f7/5f09f728-50d7-2ca4-c97c-ce95e19ab2cc/8721466657516.png",
+     "bpm": 68,
+     "range": {
+      "low": 47,
+      "high": 57,
+      "m": {
+       "v": "ok"
+      },
+      "f": {
+       "v": "low",
+       "key": 0,
+       "oct": 12
+      },
+      "fit": "m"
+     },
+     "aes": [
+      4.3,
+      4.07,
+      4.22,
+      3.94,
+      3.91
+     ],
+     "tags": {
+      "mood": [
+       "relaxed"
+      ],
+      "instrument": [
+       "guitar"
+      ]
+     },
+     "info": {
+      "year": "2026",
+      "released": "2026-05-08",
+      "label": "万象星云",
+      "album": "我從不後悔愛過你 (深情版) - Single",
+      "copyright": "℗ 2026 万象星云",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
      "rank": 30,
@@ -13956,7 +14233,59 @@
      "song_no": "04333",
      "kkbox": "Os7Sq_908Utsw_vyIa",
      "last_rank": null,
-     "is_new": true
+     "is_new": true,
+     "genre": "Mandopop",
+     "apple": "tw/6762933516",
+     "art": "Music221/v4/b5/a6/30/b5a6303a-ff2d-895d-fdcf-53e463ffcbb6/cover.jpg",
+     "bpm": 117,
+     "range": {
+      "low": 60,
+      "high": 74,
+      "m": {
+       "v": "vhigh",
+       "key": 0,
+       "oct": -12
+      },
+      "f": {
+       "v": "high",
+       "key": -2,
+       "oct": 0
+      },
+      "fit": "f"
+     },
+     "aes": [
+      4.15,
+      3.88,
+      3.89,
+      3.97,
+      3.92
+     ],
+     "tags": {
+      "genre": [
+       "Pop Rock",
+       "Pop Punk"
+      ],
+      "mood": [
+       "party",
+       "happy",
+       "energetic"
+      ],
+      "instrument": [
+       "drums",
+       "synthesizer",
+       "guitar"
+      ]
+     },
+     "info": {
+      "year": "2025",
+      "released": "2025-12-12",
+      "label": "开枝散叶",
+      "album": "言不由衷 (往後做個薄情的鬼) - Single",
+      "copyright": "℗ 2025 开枝散叶",
+      "src": [
+       "apple"
+      ]
+     }
     }
    ],
    "period_key": "2026-12-22_2026-12-28",
@@ -15311,7 +15640,47 @@
      "song_no": "04335",
      "kkbox": "Wnf5SyZTwvj1wM967Q",
      "last_rank": null,
-     "is_new": true
+     "is_new": true,
+     "genre": "Tai-Pop",
+     "apple": "tw/6843878845",
+     "art": "Music211/v4/f1/cd/e1/f1cde13f-0834-f96c-46a4-e523842f93f0/4713833124541.jpg",
+     "bpm": 120,
+     "range": {
+      "low": 49,
+      "high": 73,
+      "m": {
+       "v": "vhigh"
+      },
+      "f": {
+       "v": "wide"
+      },
+      "fit": "f"
+     },
+     "aes": [
+      3.9,
+      3.66,
+      3.71,
+      3.77,
+      3.8
+     ],
+     "tags": {
+      "mood": [
+       "happy"
+      ],
+      "instrument": [
+       "electricguitar"
+      ]
+     },
+     "info": {
+      "year": "2026",
+      "released": "2026-12-11",
+      "label": "Hao Chi Video & Record Co., Ltd. (豪記影視唱片有限公司)",
+      "album": "正港男子漢",
+      "copyright": "℗ Hao Chi Video & Record Co., Ltd. (豪記影視唱片有限公司)",
+      "src": [
+       "apple"
+      ]
+     }
     },
     {
      "rank": 25,
@@ -15565,6 +15934,7 @@
      "is_new": true,
      "genre": "Tai-Pop",
      "apple": "tw/6817715056",
+     "art": "Music211/v4/87/d1/70/87d170f5-d85d-6e90-69f3-2072e6e44881/885288730456.jpg",
      "spotify": "4XouC5cjyluplSVyBKOtPD",
      "bpm": 123,
      "range": {
