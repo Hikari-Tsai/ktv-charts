@@ -8,8 +8,18 @@
  "region": "tw",
  "kind": "ktv",
  "site_url": "https://www.holiday.com.tw/",
- "checked_at": "2027-01-01T00:14:45+08:00",
- "errors": [],
+ "checked_at": "2027-01-01T00:16:33+08:00",
+ "errors": [
+  "tc: POST https://www.holiday.com.tw/Ashx/SongInfo.ashx failed: <urlopen error timed out>",
+  "tt: skipped after tc failed",
+  "ct: skipped after tc failed",
+  "et: skipped after tc failed",
+  "jt: skipped after tc failed",
+  "kt: skipped after tc failed",
+  "vt: skipped after tc failed",
+  "nc: skipped after tc failed",
+  "nt: skipped after tc failed"
+ ],
  "charts": [
   {
    "id": "tc",
