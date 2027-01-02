@@ -3979,6 +3979,20 @@
   "v": 1,
   "voiced": 19.7
  },
+ "hotlimit|tmrevolution": {
+  "checked": "2027-01-02",
+  "dropped": 6,
+  "high": 68,
+  "high_name": "G#4",
+  "low": 54,
+  "low_name": "F#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 97,
+  "status": "ok",
+  "track": "jp/1536257305",
+  "v": 1,
+  "voiced": 25.7
+ },
  "hotsauce|babymonster": {
   "checked": "2026-11-21",
   "dropped": 11,
@@ -6003,6 +6017,20 @@
   "v": 1,
   "voiced": 23.4
  },
+ "maria|華莎": {
+  "checked": "2027-01-02",
+  "dropped": 3,
+  "high": 72,
+  "high_name": "C5",
+  "low": 57,
+  "low_name": "A3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 82,
+  "status": "ok",
+  "track": "tw/1521222426",
+  "v": 1,
+  "voiced": 24.8
+ },
  "masterpiece|lngshot": {
   "checked": "2026-11-26",
   "dropped": 4,
@@ -7502,6 +7530,20 @@
   "track": "jp/1716066225",
   "v": 1,
   "voiced": 4.2
+ },
+ "rowdatboat|wnky": {
+  "checked": "2027-01-02",
+  "dropped": 4,
+  "high": 75,
+  "high_name": "D#5",
+  "low": 53,
+  "low_name": "F3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 87,
+  "status": "ok",
+  "track": "tw/6845737764",
+  "v": 1,
+  "voiced": 25.4
  },
  "rpg|sekainoowari": {
   "checked": "2026-11-12",
@@ -25219,6 +25261,20 @@
   "v": 1,
   "voiced": 24.9
  },
+ "明仔載|盧廣仲": {
+  "checked": "2027-01-02",
+  "dropped": 1,
+  "high": 63,
+  "high_name": "D#4",
+  "low": 49,
+  "low_name": "C#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 44,
+  "status": "ok",
+  "track": "tw/1271275151",
+  "v": 1,
+  "voiced": 23.0
+ },
  "明年今日|陳奕迅": {
   "checked": "2026-11-18",
   "dropped": 1,
@@ -27243,6 +27299,20 @@
   "v": 1,
   "voiced": 24.9
  },
+ "淚橋|伍佰chinablue": {
+  "checked": "2027-01-02",
+  "dropped": 2,
+  "high": 67,
+  "high_name": "G4",
+  "low": 52,
+  "low_name": "E3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 61,
+  "status": "ok",
+  "track": "tw/808110752",
+  "v": 1,
+  "voiced": 24.9
+ },
  "淚海|徐暐翔": {
   "checked": "2026-12-12",
   "dropped": 1,
@@ -27482,7 +27552,7 @@
   "voiced": 27.9
  },
  "演歌兄弟|北島三郎鳥羽一郎": {
-  "checked": "2026-12-03",
+  "checked": "2027-01-02",
   "model": "game-small-1.0.3+kim-vocal-2",
   "reason": "few_notes",
   "status": "none",
@@ -28076,6 +28146,20 @@
   "track": "jp/6784576679",
   "v": 1,
   "voiced": 26.7
+ },
+ "獨自去偷歡|劉德華": {
+  "checked": "2027-01-02",
+  "dropped": 2,
+  "high": 65,
+  "high_name": "F4",
+  "low": 51,
+  "low_name": "D#3",
+  "model": "game-small-1.0.3+kim-vocal-2",
+  "notes": 66,
+  "status": "ok",
+  "track": "tw/892611018",
+  "v": 1,
+  "voiced": 21.1
  },
  "玉蝴蝶|謝霆鋒": {
   "checked": "2026-11-13",

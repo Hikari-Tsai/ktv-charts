@@ -8,7 +8,7 @@
  "region": "tw",
  "kind": "ktv",
  "site_url": "https://www.holiday.com.tw/",
- "checked_at": "2027-01-01T19:06:16+08:00",
+ "checked_at": "2027-01-02T18:25:23+08:00",
  "errors": [
   "tc: POST https://www.holiday.com.tw/Ashx/SongInfo.ashx failed: <urlopen error timed out>",
   "tt: skipped after tc failed",
@@ -5720,12 +5720,30 @@
       ]
      },
      "info": {
+      "lyricist": [
+       "黃偉文"
+      ],
+      "composer": [
+       "Eric Kwok"
+      ],
+      "arranger": [
+       "Eric Kwok"
+      ],
+      "producer": [
+       "Eric Kwok"
+      ],
+      "mix": [
+       "Frankie Hung"
+      ],
       "year": "2004",
       "released": "2004-12-10",
       "label": "英皇娛樂 (Emperor Entertainment Group)",
       "album": "Eric Kwok Collection",
+      "isrc": "HKD250411302",
       "copyright": "℗ 英皇娛樂 (Emperor Entertainment Group)",
+      "mb": "da9c1ac7-a7c2-4428-9bee-69c0d20b94ff",
       "src": [
+       "mb",
        "apple"
       ]
      }
